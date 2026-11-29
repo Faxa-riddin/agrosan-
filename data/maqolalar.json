@@ -1,5 +1,95 @@
 [
   {
+    "id": "bodring-ildiz-chirishi",
+    "tur": "kasallik",
+    "sana": "29-noyabr, 2026",
+    "sarlavha": "Issiqxona bodringida ildiz chirishi (pitium): sovuq va botqoq tuproq xavfli",
+    "qisqa": "Pitium sovuq yoki juda iliq, suvga to'yingan tuproqda bodring ildizi va poya asosini chiritadi. Sug'orishni me'yorlash, iliq suv va tozalik asosiy himoya.",
+    "matn": [
+      "Pitium (Pythium) tuproq va suvda yashovchi \"suv mog'ori\" bo'lib, issiqxonada bodring, pomidor va qalampirda ildiz va ildiz bo'g'zi chirishini keltirib chiqaradi. Britaniya Kolumbiyasi (Kanada) qishloq xo'jaligi vazirligi ma'lumotiga ko'ra, ortiqcha sug'orish, ildizga havo yetmasligi, ildiz zonasidagi noto'g'ri harorat va ildiz jarohati o'simlikni zaiflashtirib, kasallikni qo'zg'atadi. Suvga to'yingan tuproq yoki substrat juda sovuq ham, juda iliq ham bo'lsa, pitium ko'payadi.",
+      "Oregon shtat universiteti qo'llanmasi (PNW Handbook) yozishicha, sovuq suv bilan sug'orish o'simlik o'sishini har safar bir necha soatga sekinlashtiradi va uning kasallikka moyil davrini uzaytiradi. Ortiqcha o'g'itdan tuzlar ko'payib ketsa yoki tuproq qisqa muddat bo'lsa ham qurib qolsa, jarohatlangan ildizga pitium osonroq kiradi.",
+      "Belgilari (Britaniya Kolumbiyasi qo'llanmasi):",
+      [
+        "Kunduzi, ayniqsa havo iliq va quyoshli bo'lganda, yuqori barglar so'liydi, kechasi o'ziga keladi. Vaqt o'tib o'simlik nobud bo'ladi.",
+        "Ko'pincha birinchi og'ir hosil tugilganda keskin so'lish kuzatiladi.",
+        "Ildiz uchlari va mayda ildizlarda qo'ng'ir, keyin to'q qo'ng'ir dog'lar paydo bo'ladi. Keyinroq ildizlar yumshab, qo'ng'ir va kalta bo'lib qoladi, mayda ildizlar yo'qoladi.",
+        "Yo'g'onroq ildizning ustki qavati sidirilib, ichidan ipsimon o'zak qoladi.",
+        "Bodringda ildiz bo'g'zi to'q sarg'ish-qo'ng'ir tusga kiradi, asosi yumshab chiriydi. Qo'ng'ir dog' poya bo'ylab 10 sm gacha ko'tarilishi mumkin."
+      ],
+      "Nima qilish kerak:",
+      [
+        "So'lgan tuplarni va issiqxonaning nam joylarini muntazam tekshiring, bodringda poya asosiga qarang.",
+        "Tuproq yoki substrat suvni yaxshi o'tkazsin, botqoqlanmasin. Sug'orishni ertalab qiling, kechasi o'simlik nam turmasin.",
+        "Britaniya Kolumbiyasi qo'llanmasi iliq, havoga boy sug'orish suvini (18–22°C) tavsiya qiladi. Hovuz, ariq yoki daryo suvi pitium olib kirishi mumkin.",
+        "Faqat sog'lom ko'chat eking, ko'chirishda ildizni shikastlamang.",
+        "Kasal tupni substrati bilan birga plastik qopga solib, issiqxonadan uzoqda yo'qoting.",
+        "Asbob, shlang, yo'lak va idishlarni tozalab, dezinfeksiya qiling. Pitiumni tarqatadigan mayda pashsha (zamburug' chivini va qirg'oq pashshasi) bilan kurashing.",
+        "Pitiumga chidamli bodring navi yo'q, ba'zi navlar faqat biroz bardoshliroq (Britaniya Kolumbiyasi)."
+      ],
+      "Ildiz chirishini boshqa kasalliklardan ko'z bilan ajratish qiyin, shuning uchun aniq tashxis uchun namunani o'simliklarni himoya qilish laboratoriyasiga yuborish tavsiya qilinadi. Kimyoviy preparat oxirgi chora sifatida, kasallik boshlanganda ishlatiladi. Preparat O'zbekistonda ruxsat etilganini va me'yorini agronom yoki o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlov paytida qo'lqop, niqob va ko'zoynak taqing."
+    ],
+    "manbalar": [
+      {
+        "nom": "British Columbia Ministry of Agriculture: Pythium Diseases of Greenhouse Vegetables (2024)",
+        "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/disease-factsheets/greenhouse-vegetables/pythium_diseases_of_greenhouse_vegetables.pdf"
+      },
+      {
+        "nom": "PNW Plant Disease Handbook (Oregon State University): Pythium Root Rot in Greenhouse",
+        "url": "https://pnwhandbooks.org/plantdisease/host-disease/greenhouse-plants-ornamental-pythium-seed-rot-damping-root-rot"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bodring-ildiz-chirishi.jpg",
+      "alt": "Pitium bilan zararlangan, qo'ng'ir tusga kirib chirigan ildizlar",
+      "muallif": "Howard F. Schwartz, Colorado State University, Bugwood.org",
+      "litsenziya": "CC BY 3.0 us",
+      "url": "https://commons.wikimedia.org/wiki/File:Pythium_5361373.jpg"
+    }
+  },
+  {
+    "id": "pechka-kuli",
+    "tur": "layfxak",
+    "sana": "29-noyabr, 2026",
+    "sarlavha": "Pechka kulini bog'ga sepishdan oldin tuproq pH'ini bilib oling",
+    "qisqa": "Yog'och kuli kaliy va kalsiyga boy, lekin tuproqni ishqoriy qiladi. pH 7 dan yuqori tuproqqa solmang, me'yordan oshirmang.",
+    "matn": [
+      "Qishda pechka yoqilsa, ko'p kul yig'iladi. Oregon shtat universiteti (OSU) va Viskonsin universiteti qo'llanmalariga ko'ra, yog'och kulida kalsiy (20% va undan ko'p), kaliy (5% gacha), shuningdek magniy, fosfor va mikroelementlar bor. Kuldagi karbonatlar ohak kabi tuproq pH'ini oshiradi, ya'ni nordon tuproqni neytrallaydi.",
+      "Shuning uchun kul hamma joyga ham foyda bermaydi. OSU olimi Linda Brewer kulni quyidagi hollarda ishlatmaslikni maslahat beradi:",
+      [
+        "Tuproq pH'i 7,0 dan yuqori bo'lsa.",
+        "Nordon tuproqni yoqtiradigan o'simliklar (ko'k meva – golubika, paporotnik, azaliya) ostiga.",
+        "Urug' ekayotgan paytda: kuldagi tuzlar nozik maysa ildizini kuydirishi mumkin."
+      ],
+      "To'g'ri ishlatish uchun:",
+      [
+        "Avval tuproq pH'ini aniqlang: laboratoriya tahlili, pH-metr yoki do'kondagi oddiy test to'plami bilan (OSU).",
+        "Faqat toza yog'och kulini ishlating. Ko'mir, axlat, karton, plastmassa, bo'yalgan yoki maxsus ishlov berilgan yog'och kuli zararli moddalarga ega bo'lishi mumkin.",
+        "Kulni elakdan o'tkazib, yirik ko'mir bo'laklari va hali o'chmagan cho'g'larni ajrating.",
+        "Me'yordan oshirmang. Viskonsin universiteti yiliga ko'pi bilan 1000 kv. futga (taxminan 93 m²) 15–20 funt (7–9 kg) kul, ya'ni 1 m² ga taxminan 70–100 g ni chegara deb ko'rsatadi. Aniq miqdorni tuproq tahlili asosida belgilash kerak.",
+        "Kulni bir joyga uyib, \"kul tashlanadigan burchak\" qilmang: tuzlar to'planib, tuproqni yaroqsiz holga keltirishi mumkin (OSU).",
+        "Qachon solish haqida fikrlar farq qiladi: Viskonsin universiteti qishda sepishga ruxsat beradi, OSU esa qishda sepmaslikni aytadi, chunki fosfor va kaliy suvda oson eriydi va o'simlik o'sishni boshlamasdan yuvilib ketishi mumkin. OSU ekishdan taxminan 2 hafta oldin solishni tavsiya qiladi. Ehtiyot uchun kulni yomg'ir tegmaydigan joyda saqlab, bahorda ishlatish mumkin."
+      ],
+      "Kul kuchli ishqoriy modda. U bilan ishlaganda qo'lqop, ko'zoynak, chang niqobi va yopiq poyabzal kiying, shamolli kunda sepmang va kulni nam tuproqqa sepib, yengil aralashtiring (OSU)."
+    ],
+    "manbalar": [
+      {
+        "nom": "Oregon State University Extension: Use fireplace ash sparingly to boost garden soil",
+        "url": "https://extension.oregonstate.edu/news/sweep-wood-ash-fireplace-garden-0"
+      },
+      {
+        "nom": "Wisconsin Horticulture (UW-Madison): Using Wood Ash in the Home Garden",
+        "url": "https://hort.extension.wisc.edu/articles/using-wood-ash-in-the-home-garden"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pechka-kuli.jpg",
+      "alt": "Yoqilgan yog'ochdan qolgan kul uyumi",
+      "muallif": "Laurentius",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wood_ash.jpg"
+    }
+  },
+  {
     "id": "pomidor-fitoftoroz",
     "tur": "kasallik",
     "sana": "28-noyabr, 2026",
