@@ -1,5 +1,92 @@
 [
   {
+    "id": "tuz-osimlikka-zarar",
+    "tur": "layfxak",
+    "sana": "30-noyabr, 2026",
+    "sarlavha": "Muzga tuz sepsangiz, o'simlikdan uzoqroq: tuzni kamaytirib, qum bilan aralashtiring",
+    "qisqa": "Yo'lak va ko'chaga sepilgan tuz daraxt va butalarga sekin zarar qiladi. Kam tuz, qum aralashmasi va tuzli qorni gul-butaga uyib qo'ymaslik ularni asraydi.",
+    "matn": [
+      "Qishda muzlagan yo'lakka tuz sepish odatiy hol, lekin bu tuz yonidagi o'simliklarga ham tushadi. Illinoys universiteti ekstenshn xizmati yozishicha, natriy va xlor tuproq tuzilishini buzadi, suv va havo harakatini kamaytiradi, o'simlikning boshqa oziq moddalarni olishiga to'sqinlik qiladi. Tuz tuproqdagi suvni o'ziga tortib oladi, shuning uchun tuproq nam bo'lsa ham o'simlik qurg'oqchilikdagidek qiynaladi.",
+      "Zarar ikki yo'l bilan keladi (Purdue universiteti):",
+      [
+        "Mashinadan sachragan tuzli suv kurtak va shox uchlarini quritadi. Ko'pincha daraxtning yo'lga qaragan tomoni zararlanadi.",
+        "Yo'lakdan surib tashlangan tuzli qor tuproqda to'planadi. Bu zarar sekin, ba'zan bir necha oydan keyin bilinadi: o'sish sekinlashadi, barg cheti kuyadi, shox uchlari quriydi."
+      ],
+      "Belgilari ko'pincha qish oxiri va bahorda ko'rinadi: doim yashil o'simliklarda ignabarg och yashil, sariq yoki qo'ng'ir tusga kiradi, bargini to'kadigan daraxtlarda kurtak nobud bo'lib, gul kam ochiladi (Illinoys).",
+      "Nima qilish kerak:",
+      [
+        "Avval qorni kurab tozalang, tuzni faqat zinapoya, qiya yo'lak kabi xavfli joylarga oz miqdorda seping (Illinoys).",
+        "Tuzni qum yoki kul bilan aralashtiring. Sirpanmaslik uchun toza qum yoki qipiq ham ishlatsa bo'ladi (Illinoys, Purdue).",
+        "Erigandan keyin qolgan tuzni supurib oling. Tuzli qor va yo'lak qoldig'ini gul, buta va daraxt tagiga uymang (Purdue).",
+        "Yo'l bo'yidagi qimmatli butalarni qop matosi (meshkovina) yoki plastik to'siq bilan sachrashdan to'sing (Illinoys, Purdue).",
+        "Tuzli suv sachragan o'simlikni imkon bo'lishi bilan suv bilan yuving. Bahorda ko'p tuz tushgan tuproqni mo'l sug'orib, tuzni ildiz zonasidan yuvib yuboring (Illinoys).",
+        "Kalsiy xlorid, magniy xlorid kabi muz eritgichlar o'simlik uchun kamroq zararli, lekin qimmatroq va ular ham zarar berishi mumkin (Illinoys)."
+      ],
+      "Yangi daraxt ekayotganda yo'l yoqasiga tuzga chidamliroq turlarni tanlash ham tavsiya qilinadi, masalan, archa (juniperus) turlari (Purdue, Illinoys)."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Illinois Extension: Deicing salt and plants (2025)",
+        "url": "https://extension.illinois.edu/blogs/good-growing/2025-12-05-deicing-salt-and-plants-how-prevent-damage-your-landscape"
+      },
+      {
+        "nom": "Purdue University: Deicing Salts Harmful to Plants",
+        "url": "https://www.purdue.edu/hla/sites/yardandgarden/deicing-salts-harmful-to-plants/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/tuz-osimlikka-zarar.jpg",
+      "alt": "Yo'lakka sepilgan muz eritadigan tuz donachalari",
+      "muallif": "Gogerr",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Road_Salt_on_a_Sidewalk_in_Canada.jpg"
+    }
+  },
+  {
+    "id": "bodring-un-shudring",
+    "tur": "kasallik",
+    "sana": "30-noyabr, 2026",
+    "sarlavha": "Issiqxona bodringida un-shudring: bargdagi oq g'ubor quruq havoda ham tarqaladi",
+    "qisqa": "Un-shudring bodring bargini oq unsimon g'ubor bilan qoplab, sarg'aytirib quritadi. Haftalik ko'rik, kasal qoldiqlarni yo'qotish, shamollatish va erta ishlov asosiy himoya.",
+    "matn": [
+      "Un-shudring (oidium) qovoqdoshlar, jumladan bodringda keng tarqalgan zamburug' kasalligi. Meyn universiteti ma'lumotiga ko'ra, barglar to'kilib ketishi sababli hosil yo'qotishi 50% gacha yetishi mumkin. Uning asosiy belgisi bargdagi oq unsimon qatlam.",
+      "Ko'p zamburug'lardan farqli ravishda un-shudring sporasi barg ustida suv tomchisi bo'lishini talab qilmaydi, aksincha suv uni to'xtatadi. Infeksiya havo namligi 50% dan past bo'lganda ham kuzatilgan, yuqori namlik esa yuqtirgandan keyin zamburug' o'sishini tezlashtiradi. Spora taxminan 10°C dan yuqorida unib chiqadi, eng qulay harorat 27°C atrofida (Meyn universiteti). Shuning uchun isitiladigan qishki issiqxona unga qulay.",
+      "Belgilari:",
+      [
+        "Avval, ayniqsa soyada qolgan barglarda, och sariq dog'lar paydo bo'ladi, keyin ular ustida oq unsimon g'ubor hosil bo'ladi (Meyn universiteti).",
+        "G'ubor butun bargni qoplaydi, barg sarg'ayadi, qo'ng'ir tusga kirib quriydi va uvalanadi.",
+        "Bitta kasal barg o'n millionlab spora chiqaradi, ular havo orqali tez tarqaladi."
+      ],
+      "Nima qilish kerak:",
+      [
+        "Haftada bir marta barglarning ustini ham, ostini ham ko'zdan kechiring. Ishlov kasallik tarqalmasidan oldin boshlanishi kerak (Yuta shtat universiteti).",
+        "Hosil yig'ib bo'lingach, kasal o'simlik qoldiqlarini issiqxonadan chiqarib yo'qoting: zamburug' qoldiqlarda qishlaydi (Yuta).",
+        "Issiqxonani shamollating, ko'chatlarni juda zich ekmang: havo aylanishi barg orasidagi namlikni kamaytiradi (Yuta).",
+        "Keyingi ekishda un-shudringga chidamli bodring navlarini tanlang (Meyn, Yuta).",
+        "Oltingugurtli preparatlar yaxshi natija beradi, lekin birinchi oq dog'lar ko'ringanda qo'llanadi. Barg butunlay qoplanib bo'lgach, kimyoviy kurash endi samara bermaydi (Yuta).",
+        "Oltingugurtni 32°C (90°F) dan issiqda qo'llamang, bargni kuydiradi (Yuta). Issiqxonada kunduzgi haroratni hisobga oling."
+      ],
+      "Preparat O'zbekistonda ruxsat etilganini, me'yori va ishlov oralig'ini agronom yoki o'simliklarni himoya qilish mutaxassisi bilan aniqlang, yorliqdagi ko'rsatmaga amal qiling. Ishlov paytida qo'lqop, niqob va ko'zoynak taqing."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Maine Cooperative Extension: Powdery Mildew of Cucurbits (Fact Sheet #5085)",
+        "url": "https://extension.umaine.edu/ipm/?p=4613"
+      },
+      {
+        "nom": "Utah State University Extension: Powdery Mildew (Utah Vegetable Production Guide)",
+        "url": "https://extension.usu.edu/vegetableguide/cucurbits/powdery-mildew.php"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bodring-un-shudring.jpg",
+      "alt": "Un-shudringning oq g'ubori bilan qoplangan qovoqdosh o'simlik barglari",
+      "muallif": "Rasbak",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sphaerotheca_fusca_on_Cucumber_leaves.jpg"
+    }
+  },
+  {
     "id": "bodring-ildiz-chirishi",
     "tur": "kasallik",
     "sana": "29-noyabr, 2026",
