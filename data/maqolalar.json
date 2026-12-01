@@ -1,5 +1,87 @@
 [
   {
+    "id": "qishki-ekin-moyi",
+    "tur": "layfxak",
+    "sana": "1-dekabr, 2026",
+    "sarlavha": "Qishki ekin moyi: daraxtlarda qishlab qolgan zararkunandalarni yo'qoting",
+    "qisqa": "Ekin moyi qishda zararkunanda va tuxumlarni bo'g'ib yo'qotadi. Uni daraxt uyqu davomida, havo harorati 0°C dan yuqori bo'lgan kuni purkash kerak.",
+    "matn": [
+      "Meva daraxtlarida qizil o't kana, o't biti (bit), yaproqqushcha (leafhopper), yolg'on un biti (mealybug) va olmaning kodling kuyasi qish bo'yi po'stloq yoriqlarida, kurtaklar tagida yoki novdalarda tuxum yoki qo'ng'irchoq shaklida yashab qoladi. Bahorda ular tez ko'payib, hosil va bargga zarar yetkazishni boshlaydi. Ularni qishda, endigina boshlanishida yo'qotish ancha oson va samarali (Oregon shtat universiteti, 2024).",
+      "Ekin moyi (horticultural oil, superior oil) nafis tayyorlangan moy bo'lib, suv bilan aralashtiriladi. Purkalganda u zararkunandalar va tuxumlarini o'rab, nafas olishini to'xtatib nobud qiladi — kimyoviy zahar emas, mexanik ta'sir. Foydali hasharotlar kuzda va qishda daraxtlarda deyarli bo'lmaydi, shuning uchun ekin moyi ularni kamdan-kam zararlaydi (OSU, 2024).",
+      "Qachon purkash kerak:",
+      [
+        "Daraxt to'liq uyquida bo'lsin: barglar to'kilgandan keyin, kurtaklar ochilishidan oldin (OSU).",
+        "Havo harorati 0°C dan yuqori bo'lsin va keyingi 24 soatda ham muzlamasligiga ishonch hosil qiling.",
+        "Dekabr oxiri — yanvar purkash uchun qulay. Kurtaklar ochilishiga yaqin (fevral-mart) ikkinchi qochirib purkaganingiz ham bo'ladi (OSU).",
+        "Ekin moyini oltingugurtli preparat bilan bir aralashtirib purkaymang — bu daraxtga zarar beradi. Mis bilan ham bir tankovkada aralashtirilmaydi (OSU)."
+      ],
+      "Qanday purkash kerak:",
+      [
+        "Preparatni suv bilan yorliqdagi me'yorda aralashtiring. Butun tanani, novdalar va po'stloq tirqishlarini bir tekis namlang.",
+        "Ba'zi meva turlari (shaftoli, o'rik kabi) ekin moyiga sezgir bo'lishi mumkin — yorliqni o'qing yoki tur shu yerda yozilganligini tekshiring (OSU).",
+        "Daraxt ostini tozalang: kodling kuyasi, kana va boshqa zararkunandalar barglar va meva qoldiqlari ostida qishlaydi. Qoldiqlini kuz oxirida yig'ib yo'qotsangiz, purkash samarasi oshadi (OSU)."
+      ],
+      "O'zbekistonda ruxsat etilgan preparatni agronom yoki do'konda so'rang va yorliqdagi ko'rsatmaga so'zsiz rioya qiling. Purkash paytida qo'lqop, ko'zoynak va niqob taqing (OSU)."
+    ],
+    "manbalar": [
+      {
+        "nom": "Oregon State University Extension: Winter sprays help fruit trees stay healthy (2024)",
+        "url": "https://extension.oregonstate.edu/news/winter-sprays-help-fruit-trees-stay-healthy"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/qishki-ekin-moyi.jpg",
+      "alt": "Fermer meva daraxtlariga suv bilan aralashgan ekin moyini purkayapti",
+      "muallif": "Archives New Zealand",
+      "litsenziya": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fog_Spraying_fruit_trees,_Upper_Moutere.jpg"
+    }
+  },
+  {
+    "id": "qalamir-fitoftoroz",
+    "tur": "kasallik",
+    "sana": "1-dekabr, 2026",
+    "sarlavha": "Issiqxona qalampirida fitoftoroz: ortiqcha sug'orishdan poya asosi qorayib so'laydi",
+    "qisqa": "Phytophthora capsici tuproq botqoqlanganda qalampir ildizi va poya asosini chiritadi. Kasallangan o'simlik botir-botir so'lib nobud bo'ladi; tomchi sug'orish va nam qoldirmaslik asosiy himoya.",
+    "matn": [
+      "Phytophthora capsici zamburug'simon mikroorganizm (oomitseta) bo'lib, qalampirda, pomidorda va qovoqdoshlarda ildiz va poya asosi chirishini keltirib chiqaradi. Bu kasallik tuproqda 10 yildan ortiq yashab qoluvchi sporalar (oospora) hosil qiladi. Infeksiya tuproq botqoqlangan paytda — ayniqsa issiqxona sharoitida ortiqcha sug'orishdan keyin — tez rivojlanadi (North Carolina davlat universiteti, 2023).",
+      "Kasallik belgilari:",
+      [
+        "Birinchi ko'rinadigan belgi: namli sharoitda o'simlik so'lib qoladi, keyin tez nobud bo'ladi.",
+        "Poya asosi (crown) va ildizda avval qoramtir, suv simirilgandek dog'lar paydo bo'ladi, so'ngra ular qo'ng'ir tusga kiradi.",
+        "Dog' poya bo'ylab yuqoriga ko'tarilib poyani o'rab olsa, o'simlikning ustki qismi tez nobud bo'ladi.",
+        "Mevalarda ham: sug'orish suvi tuproqni sachratsa, meva yuzasida suvga simirilgandek, keyin oqish mog'orli dog'lar paydo bo'ladi (NC State, 2023)."
+      ],
+      "Nima xavf tug'diradi:",
+      [
+        "Ortiqcha sug'orish va tuproq botqoqligi — tuproq qisqa muddat suv bilan to'yinishi ham infeksiya uchun yetarli (NC State, 2023).",
+        "Issiqxona sharoitida kunduzgi harorat 24-32°C ga yetsa, kasallik rivojlanishi tezlashadi.",
+        "Kasallik sporasi ariq, kanal yoki hovuzdagi sug'orish suvida ham bo'lishi mumkin (NC State)."
+      ],
+      "Nima qilish kerak:",
+      [
+        "Tomchi sug'orish qo'llang; yuqoridan (yelkadan) sug'ormang. Sug'orishni erta tongda amalga oshiring, o'simlik kechasi nam turmasin (NC State).",
+        "Tuproq yoki substrat yaxshi suv o'tkazsin va botqoqlanmasin. Zarar ko'rgan o'simliklarning atrofidagi tuplarni kuzatib boring.",
+        "Kasallangan o'simlikni ildizi bilan kovlab, qopga solib yo'qoting; tuproqni ajratib tashlang va asboblarni dezinfeksiya qiling (NC State).",
+        "Keyingi ekishda chidamli navlarni tanlang va ko'tarma joyak (gryadka) qo'llang (NC State)."
+      ],
+      "Kimyoviy himoya: faqat ekilish paytida drip orqali qo'llaniladigan preparatlar ancha samarali. O'zbekistonda ruxsat etilgan preparat va me'yorni agronom bilan aniqlang, yorliqdagi ko'rsatmaga rioya qiling. Uy sharoitida kimyoviy vosita kam natija beradi — agrotexnik choralar asosiy himoya bo'lsin (NC State, 2023)."
+    ],
+    "manbalar": [
+      {
+        "nom": "NC State Extension: Phytophthora Blight of Peppers (2023)",
+        "url": "https://content.ces.ncsu.edu/phytophthora-blight-of-peppers"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/qalamir-fitoftoroz.jpg",
+      "alt": "Phytophthora capsici bilan zararlangan qalamir o'simligi so'lib qolgan",
+      "muallif": "Don Ferrin, Louisiana State University Agricultural Center, Bugwood.org",
+      "litsenziya": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:5411484-PPT-Phytophthora_blight_(Phytophthora_capsici).jpg"
+    }
+  },
+  {
     "id": "tuz-osimlikka-zarar",
     "tur": "layfxak",
     "sana": "30-noyabr, 2026",
