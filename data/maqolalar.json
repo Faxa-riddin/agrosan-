@@ -1,5 +1,80 @@
 [
   {
+    "id": "olma-butash-vaqti",
+    "tur": "layfxak",
+    "sana": "2-dekabr, 2026",
+    "sarlavha": "Olma daraxtini hoziroq butashga shoshilmang: eng yaxshi payt — kech qish",
+    "qisqa": "Qattiq sovuq hali oldinda bo'lganda kesilgan joy sovuqdan zararlanishi mumkin. Oregon shtat universiteti kech qishni — sovuqning asosiy qismi o'tgach — eng maqbul payt deb hisoblaydi.",
+    "matn": [
+      "Oregon shtat universiteti (OSU) bog'dorchilik mutaxassisi Nicole Sanchez ma'lumotiga ko'ra, olma daraxtini butash uchun eng yaxshi payt — kech qish, bahor boshlanishidan sal oldin. Daraxt hali uyquda bo'lsa-yu, sovuqning asosiy qismi orqada qolgan bo'lsa, yangi kesim joyi sovuqdan zararlanish xavfi kamayadi, shu bilan birga bahorgi o'sishni ham boshqarish imkoni bo'ladi (OSU, 2025).",
+      "Shuning uchun hozir, sovuq hali oldinda turgan paytda og'ir butashga shoshilmang: bu kesim joyini sovuqqa ochiq qoldiradi.",
+      "Butashda e'tiborga olinadigan narsalar (OSU):",
+      [
+        "Markaziy tanaga nisbatan filiz (yon shox) burchagi taxminan 60 gradus bo'lsin. Tor burchakli shoxlar keyinchalik og'irlik ostida yorilib ketishi mumkin.",
+        "Keng burchakli, tik o'sgan 'suv nihollari' (hosilsiz, tez o'sadigan yon novdalar) tuzilishi zaif bo'ladi — ularni har yili yoz oyida kesib olib tashlang.",
+        "Hosili past yoki noto'g'ri yo'nalishda o'sayotgan novdani yoz davomida rangli lenta bilan belgilab qo'ying, keyin qishda xotirjam kesib tashlang.",
+        "Kasal yoki shikastlangan shoxni esa bu qoidaga qaramay, payqagan zahoti kesib tashlash kerak — buni yozda ham qilish mumkin.",
+        "Daraxt kerakli bo'yga yetganda, markaziy 'lider' novdani bir yon shoxga qarab kesib qisqartirib, o'sishini to'xtatish mumkin.",
+        "Yosh daraxtdan birinchi 4-5 yil katta hosil kutmang; voyaga yetgan daraxtda esa har bir yangi shox taxminan 3-5 yil eng yaxshi hosil beradi, keyin kamayadi."
+      ],
+      "Eslatma: bu maslahat AQSh, Oregon sharoiti uchun yozilgan. O'zbekistonda mintaqa va havo haroratiga qarab muddat farq qilishi mumkin — asosiysi, kesimdan keyin uzoq davom etadigan qattiq sovuq kutilmasligiga ishonch hosil qiling."
+    ],
+    "manbalar": [
+      {
+        "nom": "Oregon State University Extension: Prune apple trees in late winter for stronger growth and better fruit (2025)",
+        "url": "https://extension.oregonstate.edu/news/prune-apple-trees-late-winter-stronger-growth-better-fruit"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/olma-butash-vaqti.jpg",
+      "alt": "Talabalar qishki bog'da meva daraxtlarini narvonda turib butamoqda",
+      "muallif": "State Government Photographer, SA",
+      "litsenziya": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Urrbrae_Agricultural_College_showing_students_pruning_fruit_trees(GN13401).jpg"
+    }
+  },
+  {
+    "id": "bugdoy-qor-mogori",
+    "tur": "kasallik",
+    "sana": "2-dekabr, 2026",
+    "sarlavha": "Qor ostida qolgan bug'doyda qor mog'ori: qor erigach oq-kulrang parda ko'rinadi",
+    "qisqa": "Uzoq vaqt qor bosib turgan kuzgi bug'doy, arpa va javdarda uch xil zamburug' qor mog'orini keltirib chiqaradi. Ildiz bo'g'zi omon qolsa ko'pchilik tup tiklanadi; chidamli nav va ekin almashlab ekish asosiy himoya.",
+    "matn": [
+      "Yuta shtat universiteti (USU) ma'lumotiga ko'ra, kuzgi bug'doy, arpa va javdarda qor mog'orini uch xil zamburug' keltirib chiqaradi: pushti qor mog'ori (Microdochium nivale), kulrang qor mog'ori (Typhula turlari) va sklerotiniya qor mog'ori (Sclerotinia borealis). Ular ko'pincha bitta tupda birga uchraydi (USU).",
+      "Belgilari — qor erigandan keyin ko'rinadi:",
+      [
+        "Pushti qor mog'ori: barglar sarg'ish-rangsiz va quruq (nekrozlangan) bo'ladi, qor eriy boshlaganda ustida pushti rangli mitseliy (zamburug' to'ri) paydo bo'ladi. Bu tur sovuq haroratga kamroq bog'liq, shuning uchun unga qor qoplami shart emas (USU).",
+        "Kulrang qor mog'ori: zich kulrang-oq mitseliy hosil bo'ladi, barglar mo'rt bo'lib, qo'l tegsa osongina sinadi. Mitseliy orasida mayda qora donachalar (sklerotsiya) 'sepkil' ko'rinish beradi. Bu tur, aksincha, qor qoplamiga ko'proq bog'liq (USU).",
+        "Sklerotiniya qor mog'ori: odatda alohida dog'-dog' joylarda, bahorda ko'rinadi — o'simlik nobud bo'lib, barglari 'ip-ip kulrang' tusga kiradi, ko'p sondagi qora donacha hosil bo'ladi (USU)."
+      ],
+      "Qor mog'orini qishki sovuq zararidan ajratish uchun joylashishiga qarang: qor mog'ori qor uzoq turgan joylarda ko'rinadi, qishki sovuq zarari esa tepalik, muzlagan yoki qor yelib ketgan ochiq joylarda ko'proq uchraydi (USU).",
+      "Agar ildiz bo'g'zi (crown) zararlanmagan bo'lsa, barglarda ko'rinadigan zarar katta bo'lsa ham, ko'pchilik tup tiklanib, qoniqarli hosil beradi (USU).",
+      "Nima qilish kerak (USU):",
+      [
+        "Chidamli nav tanlash — eng samarali va arzon usul, ammo hech bir nav qor mog'origa to'liq chidamli emas.",
+        "Ertaroq ekish tupni kattaroq va chidamliroq qilib ulgurtiradi; kech ekilgan kichik tup zararlansa, ko'pincha nobud bo'ladi.",
+        "Kulrang qor mog'origa qarshi eng yaxshi usul — dukkakli ekinlar bilan almashlab ekish.",
+        "Sklerotsiya tuproqda uzoq yashaydi, shuning uchun ba'zan kamida 3 mavsum davomida qishki don ekinlaridan boshqa ekin bilan almashlab ekish kerak bo'lishi mumkin.",
+        "Begona o'tlarni yo'qotib boring: ko'p o't turi qor mog'origa moyil bo'lib, keyingi ekin uchun infeksiya manbai bo'lib qolishi mumkin."
+      ],
+      "Pushti qor mog'ori urug'lik orqali ham o'tadi va unuvchanlikni 50 foizgacha kamaytirishi mumkin (USU), shuning uchun sifatli va sog'lom urug'lik tanlash muhim.",
+      "Eslatma: ma'lumotlar AQSh, Yuta shtati sharoiti uchun. O'zbekistonda qor ostida qolgan kuzgi don ekinlarini qor erigach ko'zdan kechiring: ildiz bo'g'zi tirik bo'lsa, tup odatda o'zi tiklanadi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Utah State University Extension: Snow Mold on Small Grains",
+        "url": "https://extension.usu.edu/crops/research/snow-mold-on-small-grains.php"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bugdoy-qor-mogori.jpg",
+      "alt": "Qishki don ekini dalasi, ortda tepalikda hali erimagan qor",
+      "muallif": "M J Richardson",
+      "litsenziya": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Winter_cereals_at_Woodhead_-_geograph.org.uk_-_6378648.jpg"
+    }
+  },
+  {
     "id": "qishki-ekin-moyi",
     "tur": "layfxak",
     "sana": "1-dekabr, 2026",
