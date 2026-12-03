@@ -1,5 +1,70 @@
 [
   {
+    "id": "anor-saqlash-chirishi",
+    "tur": "kasallik",
+    "sana": "3-dekabr, 2026",
+    "sarlavha": "Saqlashda yotgan anorda kulrang chirish: namlik oshsa meva butunlay chirib ketadi",
+    "qisqa": "Botrytis cinerea zamburug'i gullash davrida anor ichiga kirib, meva pishgach va saqlashda uyg'onadi; namlik va issiqlik oshsa tez chirib ketadi. Sovuqroq, quruqroq saqlash va g'amlashdan oldin mevani saralash asosiy himoya.",
+    "matn": [
+      "Kaliforniya universiteti IPM (UC IPM, AQSh) ma'lumotiga ko'ra, anorda kulrang chirishni Botrytis cinerea zamburug'i keltirib chiqaradi. Bu zamburug' gullash davrida gul qismlariga (ayniqsa so'lib qolgan changchilarga) joylashib, meva pishib yetilgunicha \"tinch\" (quiescent) holatda yashiringan holda qoladi (UC IPM).",
+      "Meva terilgach yuvilsa yoki namlik yuqori joyda saqlansa, mevaning gul tomonidagi namlik zamburug'ni uyg'otadi va chirish boshlanadi. 18-24 gradus haroratda chirish juda tez rivojlanadi; namlik yuqori bo'lsa, zararlangan meva to'liq chirib, ustida kulrang zamburug' to'ri (mitseliy) paydo bo'ladi. Chirish ba'zan mevaning band olib tashlangan joyidan ham boshlanadi (UC IPM).",
+      "UC IPM tavsiyasiga ko'ra, uzoq saqlash uchun eng yaxshi sharoit: harorat 5 gradus (ikki oygacha) yoki 7 gradus (ikki oydan uzoqroq saqlashda), namlik 90-95 foiz. Omborda bundan issiqroq va nam bo'lsa, chirish xavfi ortadi.",
+      "Yana bitta keng tarqalgan chirish turi — Aspergillus niger (qora chirish). UC IPM ma'lumotiga ko'ra, bu zamburug' ko'pincha hasharot teshigi, qush cho'qishi, quyoshda kuyish yoki yorilgan mevadagi jarohat orqali kiradi; tashqaridan meva po'sti sal oqarib, ichida esa qora changsimon zamburug' va jigarrang chirish ko'rinadi (UC IPM).",
+      "Nima qilish kerak (UC IPM):",
+      [
+        "G'amlashdan oldin har bir mevani diqqat bilan ko'zdan kechiring: yorilgan, teshilgan, qush cho'qigan yoki quyoshda kuygan mevani alohida ajrating va ularni uzoq saqlashga qo'ymasdan tezroq iste'mol qiling.",
+        "Omborni iloji boricha sovuq va shamollatiladigan qilib tashkil eting; namlik juda yuqori bo'lib ketmasligiga, lekin meva butunlay qurib qolmasligiga e'tibor bering.",
+        "Saqlangan mevani muntazam ochib ko'zdan kechirib turing — chirigan meva topilsa, boshqalariga yuqmasligi uchun darhol ajratib oling.",
+        "Bog'da yerda qolgan eski meva va quruq shoxlarni tozalab turish keyingi yilgi infeksiya manbaini kamaytiradi."
+      ],
+      "Eslatma: bu ma'lumotlar AQSh sharoiti uchun UC IPM tomonidan ishlab chiqilgan. O'zbekistonda ombor harorati, namligi va saqlash muddatini mahalliy sharoitga qarab agronom bilan maslahatlashib belgilang; chirishga qarshi kimyoviy vositani faqat mutaxassis tavsiyasi va yorliqdagi me'yor asosida, himoya vositalarida qo'llang."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM: Pomegranate Pest Management Guidelines — Gray Mold (Botrytis Fruit Rot)",
+        "url": "https://ipm.ucanr.edu/agriculture/pomegranate/gray-mold-botrytis-fruit-rot"
+      },
+      {
+        "nom": "UC IPM: Pomegranate Pest Management Guidelines — Aspergillus Fruit Rot",
+        "url": "https://ipm.ucanr.edu/agriculture/pomegranate/aspergillus-fruit-rot"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/anor-saqlash-chirishi.jpg",
+      "alt": "Kuzda hosili pishgan anor bog'i, shoxlarda qizil anor mevalari",
+      "muallif": "Mahdikarimi70",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%86%D8%A7%D8%B1-%D8%A8%D8%A7%D8%BA_%D8%A7%D9%86%D8%A7%D8%B1-Pomegranate-Pomegranate_garden_02.jpg"
+    }
+  },
+  {
+    "id": "sovuq-soat-mevali",
+    "tur": "layfxak",
+    "sana": "3-dekabr, 2026",
+    "sarlavha": "Qishning sovug'i behuda emas: mevali daraxtga kerakli sovuq soat qancha?",
+    "qisqa": "Mevali daraxt va tokning qishki chuqur uyqusi (dormantlik) tugashi uchun ma'lum miqdorda sovuqda turishi kerak (sovuq soat). Yetarli sovuq to'planmasa kurtak notekis uyg'onadi; shuning uchun issiq iqlimda faqat sovuqqa talabi kam nav yaxshi natija beradi.",
+    "matn": [
+      "Minnesota universiteti (University of Minnesota) agrotexnika bo'limi ma'lumotiga ko'ra, mevali daraxt va butalar qishda chuqur uyqu (endodormantlik) holatiga o'tadi va bu holat ma'lum miqdorda sovuqqa duch kelgunicha davom etadi. Harorat 0 gradusdan (32°F) 7 gradusgacha (45°F) bo'lgan vaqt \"sovuq soat\" sifatida hisoblanadi; bu oraliqdan past yoki yuqori harorat sovuqni to'plash jarayonini susaytiradi (UMN).",
+      "Agar o'simlik yetarli sovuq soat to'play olmasa, kurtak notekis uyg'onadi — ayrim shoxda barg chiqadi, ayrim shoxda chiqmaydi. Shu sababli issiq iqlimli hududlarda faqat sovuqqa talabi kam bo'lgan nav yaxshi natija beradi (UMN).",
+      "Chuqur uyqu holati o'simlikni qish o'rtasida tasodifan issib ketgan kunlarda erta uyg'onib qolishdan ham himoya qiladi: kurtak qancha ko'proq rivojlansa, sovuqqa shuncha chidamsiz bo'lib boradi — shuning uchun sovuq soat juda tez to'planib ketishi ham xavotirli hisoblanadi (UMN).",
+      "Turli mevalarning sovuq soat talabi juda farq qiladi: masalan, sovuqqa chidamsiz uzum navlari atigi 250 soat atrofida sovuqqa qanoatlansa, sovuq iqlimga moslashgan ba'zi navlarga 1000 soatdan ortiq sovuq kerak bo'ladi (UMN).",
+      "Amaliy xulosa: agar bog'ingizdagi ayrim daraxt yoki tok navi har yili kechikib yoki notekis gullasa, sababi mahalliy qishda yetarli sovuq soat to'planmaganida bo'lishi mumkin. Yangi ko'chat olishda mahalliy qishga mos (sovuqqa talabi mos) nav tanlang va har yili kurtak qachon uyg'onayotganini kuzatib, yozib boring — shu orqali o'z bog'ingiz uchun taxminiy me'yorni bilib olasiz (UMN)."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Minnesota Extension: Understanding dormancy and chilling hours in perennial fruit crops",
+        "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/11/understanding-dormancy-and-chilling.html"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/sovuq-soat-mevali.jpg",
+      "alt": "Qor bosgan bog'da barglarini to'kib, tinch (dormant) holatda turgan mevali daraxtlar",
+      "muallif": "Muffet",
+      "litsenziya": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nagog_Hill_Orchard_in_winter.jpg"
+    }
+  },
+  {
     "id": "olma-butash-vaqti",
     "tur": "layfxak",
     "sana": "2-dekabr, 2026",
