@@ -1,5 +1,72 @@
 [
   {
+    "id": "limon-fitoftoroz-gummoz",
+    "tur": "kasallik",
+    "sana": "4-dekabr, 2026",
+    "sarlavha": "Ko'chatli va issiqxona limonida fitoftoroz: tanadan saqich oqishi va ildiz chirishi",
+    "qisqa": "Phytophthora citrophthora va P. parasitica zamburug'lari sitrusda ham tana gummozini (saqich oqishi), ham ildiz chirishini keltirib chiqaradi. UC IPM (AQSh) ma'lumotiga ko'ra, nam tuproq va ortiqcha sug'orish asosiy xavf omili.",
+    "matn": [
+      "Kaliforniya universiteti IPM dasturi (UC IPM, AQSh) ma'lumotiga ko'ra, sitrus daraxtlarida Phytophthora citrophthora va Phytophthora parasitica zamburug'lari deyarli barcha bog'larda uchraydi va ikki xil shaklda zarar yetkazadi: tana gummozi (po'stloq kasalligi) va ildiz chirishi (UC IPM).",
+      "Phytophthora citrophthora qishda ham, yozda ham ildiz chirishini keltirib chiqaradi va sitrus ildizi faolligi past (tinim holatida) bo'lgan davrda — ayni qishda — eng xavfli hisoblanadi, chunki bu paytda ildizning infeksiyaga qarshiligi pasayadi. Phytophthora parasitica esa, aksincha, ildiz o'sayotgan issiq davrda faolroq bo'ladi (UC IPM).",
+      "Tana gummozining birinchi belgisi — po'stloqdagi mayda yoriqlardan saqich (sap) oqib, daraxt \"qon oqayotgandek\" ko'rinish olishi. Keyin po'stloq qattiqlashib quriydi, yoriladi va ko'chadi; zararlanish tana atrofini aylanib, daraxtni asta-sekin bo'g'adi. Qulay (nam, salqin) sharoitda daraxt bir yil ichida, noqulay sharoitda bir necha yil ichida nobud bo'lishi mumkin (UC IPM).",
+      "Ildiz chirishida barglar och yashil yoki sarg'ish tusga kirib to'kiladi, mayda ildiz tomirlarining po'stlog'i yumshab, markaziy qismidan ajraladi — natijada o'simlik asta so'lib, hosil kamayadi. Bu belgilar tuz yoki suv bosishi zararidan tashqi ko'rinishda farq qilmasligi mumkin, shuning uchun aniq tashxisni faqat laboratoriya tahlili beradi (UC IPM).",
+      "Yuqish yo'li: zamburug' nam tuproqda harakatlanuvchi spora (zoospora) hosil qiladi, bu sporalar sug'orish yoki yomg'ir suvi bilan sachrab, tana va ildizlarga tushadi (UC IPM).",
+      "Oldini olish (UC IPM):",
+      [
+        "Ko'chat ekishda payvand bo'g'zi (payvandlangan joy) tuproq yuzasidan biroz balandroqda, tepalik (berm) ustida qolishini ta'minlang — sug'orish yoki tuproq to'planishi payvand bo'g'zini bosib qolmasin.",
+        "Ortiqcha sug'orishdan saqlaning, tuproq drenaji (suv oqib ketishi) yaxshi bo'lsin.",
+        "Tana va ildiz bo'ynini yiliga bir necha marta ko'zdan kechiring: saqich chiqishi yoki tuproq to'planib qolganini payqasangiz, sug'orish tartibi va drenajni qayta ko'rib chiqing.",
+        "Kasallangan po'stloq topilsa, uni sog'lom to'qimagacha tozalab olib tashlang va quritib qo'ying; tozalangan joyga mis (copper) asosidagi vositani bo'yash yoki purkash gumozga qarshi qo'shimcha himoya beradi.",
+        "Agar tana yoki ildiz bo'ynining yarmidan ko'pi zararlangan bo'lsa, daraxtni almashtirish ko'proq tejamli bo'lishi mumkin."
+      ],
+      "Eslatma: bu ma'lumotlar AQSh, Kaliforniya sharoitida, asosan ochiq dalada o'stiriladigan katta sitrus daraxtlari uchun yozilgan. Asosiy tamoyil — ortiqcha namlik va past joylashgan payvand bo'g'zi xavf tug'dirishi — ko'chatli yoki issiqxonada idishda o'stiriladigan limonga ham mantiqan tegishli: idishning drenaj teshigi berkilib qolmasligiga va tuproqni haddan tashqari sug'ormaslikka e'tibor bering. Aniq tashxis va kimyoviy vosita (masalan mis asosidagi preparat) me'yorini faqat mutaxassis bilan maslahatlashib, yorliqdagi ko'rsatmaga va himoya vositalarida qo'llang."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM: Citrus Pest Management Guidelines — Phytophthora Gummosis",
+        "url": "https://ipm.ucanr.edu/agriculture/citrus/phytophthora-gummosis/"
+      },
+      {
+        "nom": "UC IPM: Citrus Pest Management Guidelines — Phytophthora Root Rot",
+        "url": "https://ipm.ucanr.edu/agriculture/citrus/phytophthora-root-rot/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/limon-fitoftoroz-gummoz.jpg",
+      "alt": "Hosilga kirgan limon bog'i, shoxlarda sarg'ish limon mevalari",
+      "muallif": "ליזי שאנן",
+      "litsenziya": "CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:103786_moshav_tlamim_-_lemon_orchard_PikiWiki_Israel.jpg"
+    }
+  },
+  {
+    "id": "payvand-qalamchasi-qish",
+    "tur": "layfxak",
+    "sana": "4-dekabr, 2026",
+    "sarlavha": "Bahorgi payvand uchun qalamchani kech qishda kesib, sovuqda saqlang",
+    "qisqa": "Payvand qalamchasi kurtaklari payvandlash vaqtida hali uyqu holatida bo'lishi kerak. Missuri universiteti (AQSh) tavsiyasiga ko'ra, buni fevral atrofida kesib, muzlatmasdan 0 gradusda saqlash yaxshi natija beradi.",
+    "matn": [
+      "AQShning Missuri universiteti (University of Missouri) ma'lumotiga ko'ra, olma va yong'oqli daraxtlarni bahorda payvand qilish uchun qalamcha (scion wood) kesib olishning qulay vaqti — fevral oyi, chunki payvandlash paytida qalamchadagi kurtaklar hali to'liq uyqu (dormant) holatida bo'lishi shart (Missuri universiteti).",
+      "Qalamcha uchun kasalliksiz, o'tgan yili o'sgan, tik (uchki) bir yillik novdalar tanlanadi; ularning diametri payvand qilinadigan ko'chat yoki shoxga mos kelishi kerak — odatda taxminan 0,6-1,3 santimetr (chorak-yarim dyum) yo'g'onlikda va 30-45 santimetr (12-18 dyum) uzunlikda bo'ladi (Missuri universiteti).",
+      "Novdada vegetativ (barg) kurtagi ingichka va uchli bo'ladi; dumaloq va do'mboq ko'rinishdagi gul kurtagini esa payvand uchun ishlatish tavsiya etilmaydi — bunday kurtakdan yangi novda o'smaydi. O'tgan mavsumda quyosh yaxshi tushgan novdalar odatda yaxshi natija beradi; novdaning uchki qismidagi kurtaklar esa hali yetarlicha oziq to'plamagani uchun novdaning uchidan emas, pastki ikki qismidan foydalanish tavsiya etiladi (Missuri universiteti).",
+      "Kesib olingan qalamchaning namligini saqlab qolish uchun uni politelin paketga solib, muzlatkichda emas, muzlash nuqtasiga yaqin (0 gradus atrofida) sovutgichda saqlash kerak — shunda u taxminan uch oygacha yaroqli turadi. Juda past haroratda (masalan, uy muzlatkichining -18 gradusida) kurtaklar shikastlanadi, iliqroq haroratda esa saqlash muddati qisqaradi. Agar qalamcha saqlashda erta uyg'onib, kurtak o'sa boshlasa, payvand muvaffaqiyatsiz chiqadi (Missuri universiteti).",
+      "Eslatma: bu tavsiya AQSh, Missuri shtati sharoiti va olma/yong'oqli daraxtlar uchun yozilgan. O'zbekistonda payvandlash odatda bahorda (mart-aprel atrofida) qilinadi; qalamchani juda erta (hozir, dekabrda) kesib olsangiz, uning uch oylik saqlash muddati bahorgacha yetmasligi mumkin. Shuning uchun qalamchani qish oxiriga — kurtaklar hali bo'rtmagan, lekin bahorga yaqin paytga (fevral atrofiga) — rejalashtirib kesish maqsadga muvofiq. Aniq muddat va o'lcham mahalliy nav va iqlimga qarab farq qilishi mumkin, zarur bo'lsa agronom bilan maslahatlashing."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Missouri IPM: Collecting and Handling Scion Wood for Grafting Apple and Nut Trees",
+        "url": "https://ipm.missouri.edu/MEG/2009/2/Collecting-and-Handling-Scion-Wood-for-Grafting-Apple-and-Nut-Trees/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/payvand-qalamchasi-qish.jpg",
+      "alt": "Payvandlangan olma shoxida yangi kurtak va bargchalar chiqib, ip bilan mahkamlangan",
+      "muallif": "Guillaume22",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Grafting-apple-tree.JPG"
+    }
+  },
+  {
     "id": "anor-saqlash-chirishi",
     "tur": "kasallik",
     "sana": "3-dekabr, 2026",
