@@ -1,5 +1,83 @@
 [
   {
+    "id": "issiqxona-ikki-qavat-plyonka",
+    "tur": "layfxak",
+    "sana": "5-dekabr, 2026",
+    "sarlavha": "Issiqxona isitishini tejang: ikki qavat plyonka va kechki parda issiqni ushlaydi",
+    "qisqa": "Virginia Tech (AQSh) ma'lumotiga ko'ra, orasida havo bo'lgan ikki qavat plyonka bir qavatliga nisbatan isitish xarajatini taxminan 50% ga kamaytiradi. Tirqishlarni berkitish va kechasi parda tortish ham issiqni saqlaydi.",
+    "matn": [
+      "Qishda issiqxonaning eng katta xarajati — isitish. Virginia Tech universiteti kengaytma xizmati (Virginia Cooperative Extension, AQSh) qo'llanmasida bu xarajatni kamaytirishning bir nechta oddiy yo'li keltirilgan (Virginia Tech).",
+      "1. Ikki qavat plyonka. Ikki qavat polietilen plyonka orasiga havo puflab, \"yostiq\" hosil qilinsa, isitish xarajati bir qavatli plyonkaga nisbatan taxminan 50% kamayadi. Qo'llanmada qavatlar orasidagi havo bosimini doim bir xil ushlab turish izolyatsiya uchun juda muhim ekani ta'kidlanadi. Eski shishali issiqxonani shisha ustidan bir qavat plyonka bilan qoplash yillik isitish xarajatini 5-40%, ikki qavat (havo puflangan) plyonka esa 40-60% kamaytirishi mumkin; lekin har qo'shimcha qavat yorug'likni biroz kamaytiradi (Virginia Tech).",
+      "2. Tirqishlarni berkiting. Ventilyator, darcha va eshik atrofida tirqish kam bo'lgan issiqxonani isitish arzonroq tushadi. Plyonka yoki shishadagi teshiklarni yamang, eshikni yopiq tuting, rom va teshiklarni germetik yoki zichlagich lenta bilan berkiting. Qishda ishlatilmaydigan qo'shimcha ventilyator va darchalarni yopsa bo'ladi, lekin hammasini berkitib tashlamang: qishda ham namlik va karbonat angidridni (CO2) muvozanatlash uchun shamollatish kerak (Virginia Tech).",
+      "3. Kechasi parda torting. Qo'llanmaga ko'ra, issiqxona issiqligining 85% gacha qismi kechasi yo'qotiladi. Kechasi tortiladigan issiqlik pardasi energiya sarfini 50% gacha kamaytirishi mumkin. Parda suv o'tkazadigan (g'ovakli) bo'lishi tavsiya etiladi — aks holda tomdan tushgan kondensat suvi parda ustida to'planib qoladi. Sovuq kechada pardani birdaniga emas, asta-sekin ochish kerak (Virginia Tech).",
+      "4. Shimoliy devorni izolyatsiya qiling. Ayniqsa shimol tomondagi yon devorni izolyatsiya qilish foydali; folga qoplamali qattiq izolyatsiya taxtasini yaltiroq tomoni ichkariga qaratib qo'yish yaxshi natija beradi. Tashqaridan shimol tomonga shamol to'sig'i qilish ham tavsiya etiladi (Virginia Tech).",
+      "5. Kechki haroratni ortiqcha ko'tarmang. Qo'llanmaga ko'ra, kechki haroratni 1°F (taxminan 0,5°C) ga pasaytirish isitish hisobini 2-3% kamaytiradi. Ammo har bir ekin uchun maqbul harorat chegarasini buzmang (Virginia Tech).",
+      "Eslatma: bu raqamlar AQSh, Virginia shtati sharoitidagi tijorat issiqxonalari uchun berilgan. Aniq tejash plyonka turi, iqlim va issiqxona tuzilishiga qarab farq qiladi; qo'llanmada plyonka sotuvchisidan uning issiqlik saqlash ko'rsatkichini so'rash maslahat beriladi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Virginia Cooperative Extension (Virginia Tech): Dealing with the High Cost of Energy for Greenhouse Operations",
+        "url": "https://www.pubs.ext.vt.edu/430/430-101/430-101.html"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/issiqxona-ikki-qavat-plyonka.jpg",
+      "alt": "Plyonkali issiqxona ichida o'sayotgan pomidor va boshqa sabzavotlar",
+      "muallif": "Микола Василечко",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D0%BF%D0%BB%D0%B8%D1%86%D1%8F_-_20260802_162254.jpg"
+    }
+  },
+  {
+    "id": "bodring-oq-chirish",
+    "tur": "kasallik",
+    "sana": "5-dekabr, 2026",
+    "sarlavha": "Qishki issiqxona bodringida oq chirish: poyada paxtasimon oq mog'or va qora donachalar",
+    "qisqa": "Oq chirish (Sclerotinia sclerotiorum) issiqxonada daladagiga qaraganda ko'proq uchraydi va salqin, nam sharoitda kuchayadi. Poya va mevada oq paxtasimon mog'or, ichida qora qattiq donachalar paydo bo'ladi.",
+    "matn": [
+      "Oq chirish (sklerotinioz) — Sclerotinia sclerotiorum zamburug'i qo'zg'atadigan kasallik. Tinch okeani shimoli-g'arbi qo'llanmasiga (PNW Handbook, AQSh) ko'ra, ochiq dalada bodringda u katta zarar keltirmaydi, ammo issiqxonalarda poya va mevalarning jiddiy nobud bo'lishiga sabab bo'lgan. Purdue universiteti ham bu kasallik issiqxonada daladagiga qaraganda ko'proq uchrashini qayd etadi (PNW Handbook, Purdue).",
+      "Belgilari:",
+      [
+        "Poyada (ko'pincha eski, kattaroq palaklarda) oq, paxtaga o'xshash mog'or paydo bo'ladi, poya quriydi va so'liydi (PNW Handbook).",
+        "Chirigan to'qima ichida va ustida mayda, qattiq, qora donachalar — sklerotsiylar hosil bo'ladi (PNW Handbook).",
+        "Zararlangan meva suvsimon va yumshoq bo'lib qoladi, keyinroq unda ham qora donachalar paydo bo'ladi (PNW Handbook).",
+        "Poyadagi suvsimon dog'lar kattalashib, poyani aylanib o'rab oladi va o'simlik so'lib nobud bo'ladi (e-GRO)."
+      ],
+      "Qachon xavfli: Michigan shtat universiteti mutaxassisi tayyorlagan e-GRO qo'llanmasiga ko'ra, salqin va nam sharoit kasallikni kuchaytiradi. Taxminan 12-15°C salqinda va nam tuproqda sklerotsiylar mayda qo'ziqorinsimon tanachalar chiqarib, spora tarqatadi. Uzoq bulutli kunlarda barglar ho'l tursa va havo nam, harorat taxminan 13-24°C bo'lsa, sporalar o'simlikni zararlaydi. Zich o'sgan ekin va tez-tez sug'orish ham xavfni oshiradi (e-GRO).",
+      "Sklerotsiylar tuproqda, shag'al yoki to'shama ostida bir necha yil saqlanib qolishi mumkin. Kasallik issiqxonaga ko'pincha zararlangan dala tuprog'i orqali kiradi (e-GRO).",
+      "Nima qilish kerak:",
+      [
+        "Zararlangan palak va mevalarni olib, issiqxonadan chiqarib yo'q qiling — sklerotsiylar yerga to'kilib qolmasin (PNW Handbook, e-GRO).",
+        "Issiqxonani shamollating, havo aylanishini kuchaytiring — barg va o'simlik ichki qismi qurisin (e-GRO).",
+        "Yuqoridan sug'ormang, imkon bo'lsa tomchilatib sug'oring. Sug'orishni ertalabga o'tkazing, shunda barg kechgacha quriydi (e-GRO).",
+        "Issiqxonaga dala tuprog'i olib kirsangiz, avval bug' bilan zararsizlantiring yoki tayyor substratdan foydalaning. Issiqxonani toza va begona o'tsiz saqlang — begona o'tlar ham kasallikni tashiydi (e-GRO).",
+        "Ochiq dalada almashlab ekish qiling: loviya, kartoshka yoki pomidordan keyin bodring ekmang (PNW Handbook)."
+      ],
+      "Kimyoviy ishlov: manbalarda ayrim fungitsidlar keltirilgan, lekin ular AQSh ro'yxatiga tegishli. Aniq tashxis uchun namunani laboratoriyaga yuboring; preparat va me'yorni faqat mahalliy agronom yoki o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlov paytida qo'lqop, niqob va boshqa himoya vositalaridan foydalaning va yorliqdagi kutish muddatiga amal qiling."
+    ],
+    "manbalar": [
+      {
+        "nom": "PNW Plant Disease Handbook: Cucumber — Sclerotinia Stem Rot (White Mold)",
+        "url": "https://pnwhandbooks.org/plantdisease/host-disease/cucumber-cucumis-sativus-sclerotinia-stem-rot-white-mold"
+      },
+      {
+        "nom": "Purdue University: White Mold of Cucumber",
+        "url": "https://ag.purdue.edu/department/arge/swpap/white-mold-cucumber.html"
+      },
+      {
+        "nom": "e-GRO Alert (W. G. Owen, Michigan State University): Preventing and Controlling White Mold (Sclerotinia) during Greenhouse Crop Production",
+        "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/2022-03/Preventing%20and%20Controlling%20Sclerotinia.pdf"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bodring-oq-chirish.jpg",
+      "alt": "Oq chirish (Sclerotinia) bilan zararlangan, sarg'aygan va mog'orlagan bodring bargi",
+      "muallif": "Dr. Jan Hinrichs-Berger, Landwirtschaftliches Technologiezentrum Augustenberg, Karlsruhe.",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_-_Sclerotinia_sclerotiorum-2-Hinrichs-Berger.jpg"
+    }
+  },
+  {
     "id": "limon-fitoftoroz-gummoz",
     "tur": "kasallik",
     "sana": "4-dekabr, 2026",
