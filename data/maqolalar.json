@@ -1,5 +1,94 @@
 [
   {
+    "id": "tok-qalamcha-ildiz",
+    "tur": "layfxak",
+    "sana": "6-dekabr, 2026",
+    "sarlavha": "Tokni ko'paytirmoqchimisiz? Ildiz oldiradigan qalamchani qishda kesib, nam saqlang",
+    "qisqa": "Nyu-Meksiko universiteti (AQSh) qo'llanmasiga ko'ra, tok qalamchasini dekabr-yanvarda bir yillik novdadan kesib, bahorgacha sovuq va nam joyda saqlash mumkin. Asosiy xavf: qalamchaning qurib qolishi.",
+    "matn": [
+      "Tokni qalamchadan ko'paytirish arzon usul. Nyu-Meksiko shtat universiteti (NMSU) qo'llanmasida yozilishicha, qalamchani tok uyqu holatida bo'lgan butun qish davomida kesish mumkin, lekin quruq va sovuq qishli Nyu-Meksikoda eng yaxshi payt dekabr yoki yanvar: keyinroq sovuq va quruq havo novdani quritib, ildiz olishni ancha kamaytiradi. Bu tavsiya Nyu-Meksikoning quruq iqlimi uchun yozilgan, aniq muddatni o'z hududingiz sharoitiga qarab tanlang.",
+      "Qanday qalamcha olinadi (NMSU):",
+      [
+        "O'tgan yili o'sgan bir yillik novdadan, sog'lom tupdan oling. Haddan tashqari baquvvat novdani va novda uchidagi yaxshi pishmagan qismni olmang",
+        "Hamma qalamchani bir xil uzunlikda kesing: taxminan 35-40 sm (14-16 dyum) yaxshi hisoblanadi",
+        "Har qalamchada kamida 3 ta, lekin 6-7 tadan ko'p bo'lmagan kurtak qolsin. Mo'ylov va yon novdalarni olib tashlang",
+        "Yuqori uchini qiya, pastki uchini to'g'ri kesing: bahorda qaysi tomoni tepaga ekilishi adashmaydi"
+      ],
+      "Bahorgacha qanday saqlanadi:",
+      [
+        "Qalamchalarni bog'lab, navini yozib qo'ying",
+        "Nam qipiq, yog'och qirindisi yoki torf bilan qatlab, plyonkaga o'rang. Namlik me'yori: bir hovuch qipiqni siqsangiz, qo'l nam bo'lsin-u, ho'l bo'lmasin",
+        "Muzlash nuqtasidan sal yuqori sovuq joyda saqlang: muzlatkichda yoki bino shimol tomonida, suv to'planmaydigan joyda tuproqqa ko'mib. Ko'milganda ustiga bir necha santimetr tuproq va sovuqdan bo'sh somon tashlanadi",
+        "Vaqti-vaqti bilan tekshiring: qipiq ham, qalamcha ham qurib qolmasin"
+      ],
+      "Bahorda ekish: NMSU tuproq harorati 13 gradusdan (55°F) oshib, isiy boshlagach qalamchani chiqarib, ekishdan oldin bir necha soat suvda ivitishni, ko'chatzorda qiya uchini tepaga qilib, taxminan 10 sm (4 dyum) oraliqda ekishni yozadi. Qalamcha hech qachon qurimasin. Qo'llanmaga ko'ra, tok qalamchasiga ildiz hosil qiluvchi vosita shart emas, u hatto ildiz olishni kamaytirishi mumkin. Ko'chat bir yil ko'chatzorda o'sib, keyingi yili tokzorga ko'chiriladi.",
+      "Britaniya Qirollik bog'dorchilik jamiyati (RHS) ham qattiq novdali (yog'ochlangan) qalamchalar barg to'kilgandan qish oxirigacha, qattiq sovuqli kunlardan qochib olinishini yozadi; shu usul bilan qoraqat, anjir va tut kabi mevalar ham ko'paytiriladi.",
+      "Eslatma: qalamchani faqat kasalliksiz tupdan oling, aks holda kasallik ham yangi ko'chatga o'tadi. Ildiz olish darajasi nav va sharoitga qarab farq qiladi."
+    ],
+    "manbalar": [
+      {
+        "nom": "New Mexico State University: Propagation of Grape Vine Cuttings: A Practical Guide (H-322)",
+        "url": "https://pubs.nmsu.edu/_h/H322/"
+      },
+      {
+        "nom": "Royal Horticultural Society (RHS): Cuttings: hardwood",
+        "url": "https://www.rhs.org.uk/propagation/hardwood-cuttings"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/tok-qalamcha-ildiz.jpg",
+      "alt": "Qishda bargsiz tok novdalari va ularni kesayotgan bog' qaychisi",
+      "muallif": "Joe Wise",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pruning_Shears.jpg"
+    }
+  },
+  {
+    "id": "kartoshka-hol-chirish",
+    "tur": "kasallik",
+    "sana": "6-dekabr, 2026",
+    "sarlavha": "Ombordagi kartoshkada ho'l chirish: tuganak suvlanib, yumshab oqsa, bakteriya aybdor",
+    "qisqa": "Kartoshkaning bakterial ho'l chirishi nam, havosiz va iliq omborda tez tarqaladi. Uni davolab bo'lmaydi, shuning uchun omborni quruq, salqin va shamollatilgan tuting, chiriganini darhol ajrating.",
+    "matn": [
+      "Ho'l (yumshoq) chirishni Pectobacterium bakteriyasi qo'zg'atadi. Meyn universiteti (AQSh) ma'lumotiga ko'ra, bu bakteriya tuproqda keng tarqalgan va tuganakka asosan jarohatlar orqali, nam tuproqda bo'rtib ketgan po'st teshikchalari (lentisellar) orqali ham kiradi. Quruq chirishdan farqi: tuganak ichi suyulib ketadi.",
+      "Qanday bilish mumkin:",
+      [
+        "Avval po'st ustida mayda, och jigarrang, suv shimgandek dog'lar paydo bo'ladi, keyin ular yumshoq pufakka aylanadi",
+        "Yorilgan joydan shilimshiq, suvsimon suyuqlik oqadi; chirigan to'qima oq yoki krem rangda bo'lib, havoda jigarrang yoki qoraga aylanadi",
+        "Nebraska universiteti yozishicha, chirish tuganak ichida kengayib, uni asta suyultiradi",
+        "Bakterial chirishning o'zi deyarli hidsiz; qattiq badbo'y hid ustiga boshqa mikroblar tushganda paydo bo'ladi"
+      ],
+      "Nima chirishni kuchaytiradi: Meyn universiteti iliq tuganak va iliq omborni, tuganak ustidagi erkin suvni va kislorod yetishmasligini sanaydi. Tuganak ustidagi suv pardasi uni havosiz qoldiradi. Shu manbaga ko'ra, harorat 21°C (70°F) dan oshganda chirish keskin ko'payadi.",
+      "Hozir, omborda nima qilish kerak:",
+      [
+        "Chirigan tuganakni darhol olib tashlang, muammoli partiyani alohida joyga ajrating (Meyn universiteti)",
+        "Tuganak ustida tomchi (kondensat) hosil bo'lishiga yo'l qo'ymang, kartoshkani quruq saqlang, omborni yaxshi shamollating (Nebraska universiteti)",
+        "Omborni salqin tuting: Meyn universiteti 10°C (50°F) dan past haroratda chirish sekinlashishini, Nebraska universiteti oshxona kartoshkasini taxminan 3°C (38°F) da saqlashni yozadi",
+        "Kartoshkani yuvib omborga qo'ymang: Meyn va Nebraska universitetlari yuvishni tavsiya qilmaydi. Ho'l bo'lib qolgan kartoshkani to'liq quriguncha shamollating",
+        "Saralash va tashishda tuganakni urmang, yangi jarohat bakteriyaga yo'l ochadi"
+      ],
+      "Keyingi mavsum uchun: Nebraska universiteti bakteriya qoldiqlarda yildan-yilga saqlanishini aytib, omborni tozalab, zararsizlantirishni tavsiya qiladi. Kartoshkani ho'l, loy daladan kavlamang, po'sti qotgach yig'ing. Yangi kavlangan kartoshkaning yarasi bitishi uchun Nebraska universiteti uni 10-16°C (50-60°F) da kamida ikki hafta saqlashni yozadi.",
+      "Ikkala manbada ham ho'l chirishga qarshi preparat tavsiya qilinmagan. Biror vosita ishlatmoqchi bo'lsangiz, uni va me'yorini tuman o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlovda qo'lqop va niqob taqing. Chirigan tuganakni ovqatga ham, urug'likka ham ishlatmang."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Maine Extension: Potato Facts: Blackleg and Bacterial Soft Rot (Bulletin #2493)",
+        "url": "https://extension.umaine.edu/publications/2493e/"
+      },
+      {
+        "nom": "University of Nebraska-Lincoln Extension: Wet Rots of Potato in Storage (G2203)",
+        "url": "https://extensionpubs.unl.edu/publication/g2203/2013/html/view"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kartoshka-hol-chirish.jpg",
+      "alt": "Bakterial ho'l chirish tushgan ikki kartoshka tuganagi: po'stida suvli, qoramtir yumshoq dog'lar",
+      "muallif": "Scot Nelson",
+      "litsenziya": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Potato_soft_rot_(5684245277).jpg"
+    }
+  },
+  {
     "id": "issiqxona-ikki-qavat-plyonka",
     "tur": "layfxak",
     "sana": "5-dekabr, 2026",
