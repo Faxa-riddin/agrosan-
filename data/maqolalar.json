@@ -1,5 +1,92 @@
 [
   {
+    "id": "bodring-askoxitoz",
+    "tur": "kasallik",
+    "sana": "7-dekabr, 2026",
+    "sarlavha": "Issiqxona bodringida askoxitoz: poyadan qizg'ish saqich oqsa, namlikni pasaytiring",
+    "qisqa": "Askoxitoz (poya saqichli kuyishi) bodringga asosan butash jarohatlari orqali kiradi va nam, kam yorug' issiqxonada tez tarqaladi. Havoni quruqroq tuting, toza butang, kasal qismni darhol chiqaring.",
+    "matn": [
+      "Askoxitozni (inglizcha gummy stem blight) Didymella bryoniae zamburug'i qo'zg'atadi. Britaniya Kolumbiyasi (Kanada) qishloq xo'jaligi vazirligi varaqasiga ko'ra, u bodringning ildizidan boshqa hamma qismini zararlaydi va ko'pincha butalgan yoki hosil uzilgan joydagi jarohatdan kiradi. Qish-bahorda qorong'i, nam issiqxonada bu xavf oshadi.",
+      "Qanday bilish mumkin:",
+      [
+        "Poyada: barg yoki yon novda kesilgan bo'g'imda och jigarrang dog' paydo bo'ladi, keyin u qo'ng'ir-qora yaraga aylanib yoriladi va qizg'ish-sariq (qahrabo rang) saqich oqizadi",
+        "Yara ustida mayda qora nuqtalar ko'rinadi, bular zamburug'ning spora hosil qiluvchi tanachalari",
+        "Poya asosidagi yara poyani o'rab olsa, o'simlik so'liydi va quriydi",
+        "Bargda: chetidan boshlanib ichkariga kiradigan V shaklidagi sarg'ish-qo'ng'ir dog'lar",
+        "Mevada: gul tomoni sezilar-sezilmas ingichkalashadi, ichi chiriydi; bu ko'pincha uzilgandan keyin bilinadi"
+      ],
+      "Nima kuchaytiradi: shu varaqaga ko'ra, sporalar sachragan suv tomchisi, havo oqimi, butash pichog'i, ho'l qo'l va kiyim bilan tarqaladi. Ular barg yuzasi bir soat va undan ko'p ho'l tursa unadi. Yuqori namlik, kam yorug'lik va 20-28°C harorat kasallikni tezlashtiradi, belgilar 4-8 kunda chiqadi. Kechki kondensat, ortiqcha sug'orishdan bo'ladigan tomchilash (guttatsiya) va ustdan sug'orish xavfni oshiradi.",
+      "Hozir nima qilish kerak (Britaniya Kolumbiyasi varaqasi asosida):",
+      [
+        "Issiqxona havosini quruqroq tuting: varaqa nisbiy namlikni 80% dan past ushlashni va namlik, haroratni keskin o'zgartirmaslikni tavsiya qiladi",
+        "Sovuq havoni birdan kiritib yubormang: ortiqcha shamollatish ham kasallikka yo'l ochadi",
+        "Erta tongda va yarim tundan keyin sug'ormang; varaqa sug'orishni quyosh chiqqandan 2 soat keyin boshlashni yozadi",
+        "Butaganda kesimni poyaga tekis qiling, dumcha qoldirmang; bulutli, qorong'i kunlarda butamang",
+        "Butash pichog'ini vaqti-vaqti bilan zararsizlantiring (varaqada 70% spirtga 2 daqiqa botirish yozilgan)",
+        "Kasal barg, poya va mevani darhol issiqxonadan chiqarib, uzoqroqqa ko'ming yoki kompostlang",
+        "Kechqurun purkamang: barg tun bo'yi ho'l qolib, sporalar unishi mumkin"
+      ],
+      "Mavsum oxirida: Utah universiteti zamburug' o'simlik qoldig'ida 2 yilgacha saqlanishini va urug' orqali ham yuqishini yozadi. Shuning uchun hosildan keyin barcha qoldiqni chiqaring, yashik, tuvak, stellaj va asboblarni zararsizlantiring, sog'lom yoki ishlov berilgan urug' ishlating.",
+      "Fungitsidlar haqida: Britaniya Kolumbiyasi varaqasi ularni oldini olish uchun yoki birinchi belgida ishlatishni yozadi, ikkala manba ham qarshilik paydo bo'lmasligi uchun turli guruhdagi preparatlarni almashtirib turishni maslahat beradi. Varaqadagi preparatlar Kanada uchun ro'yxatga olingan. O'zbekistonda ruxsat etilgan vosita va uning me'yorini tuman o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlovda qo'lqop, niqob va ko'zoynak taqing."
+    ],
+    "manbalar": [
+      {
+        "nom": "British Columbia Ministry of Agriculture: Gummy Stem Blight of Greenhouse Cucumber (2024)",
+        "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/disease-factsheets/greenhouse-vegetables/gummy_stem_blight_of_greenhouse_cucumber.pdf"
+      },
+      {
+        "nom": "Utah State University Extension: Gummy Stem Blight (Black Rot)",
+        "url": "https://extension.usu.edu/vegetableguide/cucurbits/gummy-stem-blight"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bodring-askoxitoz.jpg",
+      "alt": "Didymella bryoniae zararlagan qovoqdosh o'simlik poyasi: qo'ng'ir yara va qoramtir saqich izlari",
+      "muallif": "Clemson University - USDA",
+      "litsenziya": "CC BY 3.0 us",
+      "url": "https://commons.wikimedia.org/wiki/File:Didymella_bryoniae_Stem_Lesion.jpg"
+    }
+  },
+  {
+    "id": "archa-yangi-saqlash",
+    "tur": "layfxak",
+    "sana": "7-dekabr, 2026",
+    "sarlavha": "Yangi yil archasi tez to'kilmasin: tanasini qayta kesib, suvini har kuni tekshiring",
+    "qisqa": "Kesilgan tirik archa uzoq turishi uchun eng muhimi suv. Tanasining tagidan yupqa qatlam kesib, suvli idishga qo'ying va suv sathi tana tagidan pastga tushmasin.",
+    "matn": [
+      "Yangi yilga tirik (kesilgan) archa olsangiz, u uyda tez qurib, ignalari to'kilishi mumkin. AQShning Pensilvaniya va Illinoys universitetlari tavsiyasi oddiy: archani suv bilan to'g'ri ta'minlasangiz, u ancha uzoq yangi turadi. Illinoys universiteti to'g'ri qaralgan archa kamida besh hafta turishini yozadi.",
+      "Nima qilish kerak:",
+      [
+        "Uyga kiritishdan oldin tana tagidan taxminan 6 mm (¼ dyuym) qalinlikdagi disk kesing. Pensilvaniya universitetiga ko'ra, archa kesilganiga 12 soatdan oshgan bo'lsa, bu kerak",
+        "Kesimni tekis, tanaga ko'ndalang qiling; tanani tirnab ingichkalashtirmang, chunki suvni eng yaxshi tashqi qatlam tortadi",
+        "Darhol suvli idish yoki tagkursiga qo'ying: Illinoys universiteti tana tagi qurisa, kesim smola bilan yopilib qolishini va archa endi suv icholmasligini yozadi",
+        "Archa tana diametrining har 2,5 sm (1 dyuym)iga kuniga taxminan 1 litr (1 kvarta) suv ichadi, shuning uchun idish kamida 4 litr (1 gallon) sig'imli bo'lsin",
+        "Suvni har kuni tekshirib, to'ldiring: suv sathi doim tana tagidan yuqori tursin",
+        "Oddiy toza suv yetarli: ikkala universitet ham shakar, aspirin va tayyor qo'shimchalar kerak emasligini yozadi",
+        "Archani pechka, isitgich, issiq havo chiqadigan joy va to'g'ridan-to'g'ri quyoshdan uzoqroq qo'ying; salqin xonada u sekinroq quriydi"
+      ],
+      "Uyga darhol kiritmasangiz: Illinoys universiteti archani isitilmaydigan, shamol va sovuq tegmaydigan joyda (masalan, garajda), tagini yangidan kesib, suvli chelakda saqlashni tavsiya qiladi.",
+      "Qachon olib chiqish kerak: Pensilvaniya universitetiga ko'ra, ignalarni barmoq bilan siypalaganda ular oson sinsa yoki qo'lda qolsa, archa qurigan, uni uydan olib chiqish vaqti keldi. Illinoys universiteti archa chiroqlarini kechasi o'chirib qo'yishni ham maslahat beradi: mayda chiroqlar kamroq qizib, archani kamroq quritadi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Penn State Extension: Caring for Your Cut Christmas Tree",
+        "url": "https://extension.psu.edu/caring-for-your-cut-christmas-tree"
+      },
+      {
+        "nom": "University of Illinois Extension: Caring for Live Christmas Trees",
+        "url": "https://extension.illinois.edu/christmas-trees/caring-live-christmas-trees"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/archa-yangi-saqlash.jpg",
+      "alt": "To'rga o'ralib, sotuvga tayyorlangan kesilgan Nordman archalari",
+      "muallif": "4028mdk09",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Geschlagene_Nordmanntannen.JPG"
+    }
+  },
+  {
     "id": "tok-qalamcha-ildiz",
     "tur": "layfxak",
     "sana": "6-dekabr, 2026",
