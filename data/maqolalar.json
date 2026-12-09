@@ -1,5 +1,94 @@
 [
   {
+    "id": "urug-stratifikatsiya",
+    "tur": "layfxak",
+    "sana": "9-dekabr, 2026",
+    "sarlavha": "Payvandtagni o'zingiz yetishtiring: shaftoli danagini hozirdan nam qumda sovuting",
+    "qisqa": "Olma, o'rik, shaftoli, olcha va nok urug'i unib chiqishi uchun avval bir necha oy sovuqda nam turishi kerak. Shaftoli danagiga bu davr eng uzun, shuning uchun uni qishning boshida boshlash qulay.",
+    "matn": [
+      "Penn State universiteti (AQSh) qo'llanmasiga ko'ra, olma, nok, shaftoli va olcha kabi mevali daraxtlarning urug'i darhol unmaydi: avval sovuqda nam turib \"pishib yetilishi\" kerak. Bu davrda urug' ichidagi murtak yetiladi. Bu usulni stratifikatsiya deyishadi.",
+      "Muhim ogohlantirish: urug'dan o'sgan ko'chat ona daraxtga o'xshamaydi, mevasi boshqacha bo'lishi mumkin. Shuning uchun qo'llanma bunday ko'chatlarni payvandtag (podvoy) sifatida o'stirib, ustiga yaxshi navni payvand qilishni yozadi.",
+      "Muzlatgichda (sovutish bo'limida) qilish tartibi, qo'llanma asosida:",
+      [
+        "Danak yoki urug'ni mevadan ajratib, et qoldig'ini tozalang va havoda quriting",
+        "Urug'ni nam (lekin ho'l emas) qum, torf yoki maydalangan qog'oz sochiq bilan aralashtiring",
+        "Aralashmani idishga solib, qopqog'ini yoping va muzlatgichning sovutish qismiga qo'ying",
+        "Idishni olma, nok, o'rik, shaftoli, banan kabi etilen chiqaradigan mevalar yonida saqlamang",
+        "Kuchli bahorgi sovuqlar o'tgach (qo'llanmada aprel boshi) tayyor egatga eking, tuproqni nam tuting, o'g'it solmang"
+      ],
+      "Qancha kun sovuqda turishi kerak (qo'llanma jadvalidan, Farengeyt darajalari Selsiyga aylantirildi):",
+      [
+        "Shaftoli: 120-130 kun, 0,5-10°C, eng yaxshisi taxminan 7°C",
+        "Olcha va gilos turidagilar: 90-140 kun, 0,5-10°C, eng yaxshisi taxminan 5°C",
+        "Olma: 70-80 kun, 4-10°C, eng yaxshisi taxminan 4-5°C",
+        "O'rik: 60-70 kun, 4-10°C, eng yaxshisi taxminan 7°C",
+        "Nok: 60-90 kun, 0,5-5°C, eng yaxshisi taxminan 4°C"
+      ],
+      "Hisoblab ko'rsak: aprel boshida ekish uchun shaftoliga 120-130 kun kerak bo'lgani sabab uni hozir, dekabr boshida boshlash mos keladi. O'rik va olmaga esa yanvarda boshlash yetadi. Idishni vaqti-vaqti bilan tekshirib turing: aralashma qurib qolmasin va ortiqcha ho'llanib mog'orlamasin.",
+      "Ikkinchi yo'l, ochiq dalada: qo'llanmaga ko'ra urug'ni kuzda tayyorlangan egatga, urug' uzunligidan 1-2 barobar chuqurlikda ekib, ustiga yupqa tuproq va bir-ikki dyuym (taxminan 2,5-5 sm) qum sepiladi. Kemiruvchilar kovlamasligi uchun ustiga chekkalari tuproqqa botirilgan sim to'r yopiladi va aprelda unib chiqishi kuzatiladi.",
+      "Keyingi qadam: qo'llanmaga ko'ra shaftoli va o'rik ko'chatlari birinchi yozning o'zida (iyul oxiri - avgust boshida) kurtak payvand qilinishi mumkin, olma, olcha, nok va olxo'ri esa ikkinchi yili."
+    ],
+    "manbalar": [
+      {
+        "nom": "Penn State Extension: Growing Fruit Plants from Seed (R. Crassweller)",
+        "url": "https://extension.psu.edu/growing-fruit-plants-from-seed"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/urug-stratifikatsiya.jpg",
+      "alt": "Chaqilgan o'rik danagi: qattiq po'choq va ichidagi oq urug'",
+      "muallif": "Horcrux at Italian Wikipedia",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Apricot_kernel_(endocarp_%2B_seed).jpg"
+    }
+  },
+  {
+    "id": "pomidor-un-shudring",
+    "tur": "kasallik",
+    "sana": "9-dekabr, 2026",
+    "sarlavha": "Qishki issiqxona pomidorida un-shudring: bargdagi oq g'ubor kam yorug'likda tez yoyiladi",
+    "qisqa": "Issiqxona pomidorining un-shudringi barg ustida och sarg'ish dog' va siyrak oq g'ubor bilan boshlanadi, barg tez qurib qoladi. U bargning ho'l bo'lishini talab qilmaydi, shuning uchun issiqxonada oson tarqaladi.",
+    "matn": [
+      "Issiqxona pomidoridagi un-shudringni asosan Oidium neolycopersici zamburug'i qo'zg'atadi. Konnektikut universiteti (UConn) varaqasiga ko'ra, kasallik uchun eng qulay sharoit kam yorug'lik, 20-27°C harorat va 85-95% havo namligi. Lekin u 50% namlikda ham yuqishi mumkin va sporalari unishi uchun barg ho'l bo'lishi shart emas. Qishki bulutli kunlar va yopiq issiqxona shu sababli xavfli.",
+      "Qanday bilish mumkin:",
+      [
+        "Barg ustida avval och yashil yoki sarg'ish, chegarasi xira dog'lar paydo bo'ladi",
+        "Keyin barg ustida (ba'zan ostida ham) oq, kukunsimon g'ubor ko'rinadi; u boshqa o'simliklardagi un-shudringdek qalin va momiq emas",
+        "Kasallik kuchaysa butun barg oq bo'lib, tez qo'ng'irlashadi va qurib qoladi",
+        "Barg va barg bandi zararlanadi, mevaning o'zida belgi bo'lmaydi"
+      ],
+      "Adashtirmang: kladosporioz (barg mog'ori) bargda aniq sariq dog' beradi va dog' ostida qo'ng'ir g'ubor bo'ladi. Purkalgan dori qoldig'i ham oq ko'rinishi mumkin, lekin u tomchi shaklida bo'ladi. UConn 10 marta kattalashtiradigan lupa bilan bir nuqtadan taraladigan oq iplarni qidirishni maslahat beradi.",
+      "Qanday tarqaladi: sporalar havo oqimi bilan va ishchilarning kiyimi, qo'li orqali issiqxona bo'ylab yoyiladi. Zamburug' faqat tirik o'simlikda yashaydi, lekin ko'p o'simlik turida, ayniqsa ituzumdoshlar va qovoqdoshlarda, begona o'tlarda va o'zi o'sib chiqqan pomidorda saqlanib qolishi mumkin. Nyu-Xempshir universiteti (UNH) yil bo'yi uzluksiz ekiladigan issiqxonalarda xavf eng yuqori ekanini, ekinlar orasida bo'sh davr bo'lsa kasallik zanjiri uzilishini yozadi.",
+      "Nima qilish kerak (UConn va UNH asosida):",
+      [
+        "Barglarni muntazam ko'zdan kechiring: boshida zamburug' iplari siyrak bo'lgani uchun kasallik oson e'tibordan chetda qoladi",
+        "Issiqxona ichidagi va atrofidagi begona o'tlarni yo'qoting",
+        "Havo namligini pasaytiring, o'simliklar orasida yetarli joy qoldiring",
+        "Ortiqcha barg va novdalarni butab, havo aylanishini yaxshilang",
+        "Kasallikka kamroq beriluvchan nav tanlang",
+        "Imkon bo'lsa, ekinlar orasida pomidor va boshqa beriluvchan o'simliklarsiz bo'sh davr qoldiring"
+      ],
+      "Fungitsidlar haqida: ikkala manba ham ularni birinchi belgi ko'ringanda ishlatishni yozadi; UNH ko'p preparatlar takroriy ishlov talab qilishini qo'shadi. Manbalardagi preparatlar AQSh uchun ro'yxatga olingan. O'zbekistonda ruxsat etilgan vosita va uning me'yorini tuman o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlovda qo'lqop, niqob va ko'zoynak taqing."
+    ],
+    "manbalar": [
+      {
+        "nom": "UConn Extension: Powdery Mildew on Greenhouse Tomatoes (L. Pundt, 2020)",
+        "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2022/12/2020powderymildewongreenhousetomatoesfinal.pdf"
+      },
+      {
+        "nom": "UNH Extension: Powdery mildew of greenhouse & high tunnel tomato (2018)",
+        "url": "https://extension.unh.edu/node/3336"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-un-shudring.jpg",
+      "alt": "Pomidor bargi: chapda sog'lom, o'ngda un-shudringdan oq g'ubor bosgan barg",
+      "muallif": "Schlaghecken Josef",
+      "litsenziya": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-3.jpg"
+    }
+  },
+  {
     "id": "bodring-askoxitoz",
     "tur": "kasallik",
     "sana": "7-dekabr, 2026",
