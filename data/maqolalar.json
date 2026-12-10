@@ -1,5 +1,147 @@
 [
   {
+    "id": "sariq-tuzoq",
+    "tur": "layfxak",
+    "sana": "10-dekabr, 2026",
+    "sarlavha": "Issiqxonaga sariq yopishqoq tuzoq iling: zararkunandani ertaroq payqaysiz",
+    "qisqa": "Oqqanot, trips va mayda chivinlar sariq rangga uchib keladi. Haftada bir marta sanaladigan arzon yopishqoq karta zararkunanda ko'payayotganini vaqtida ko'rsatadi.",
+    "matn": [
+      "Issiqxonada zararkunanda ko'pincha ko'payib ketgandan keyin seziladi. Konnektikut universiteti (UConn) qo'llanmasiga ko'ra, yopishqoq kartalar hasharot paydo bo'lganini o'simliklarni birma-bir ko'zdan kechirishdan ham ertaroq ko'rsatishi mumkin.",
+      "Muhim: tuzoq zararkunandani yo'qotmaydi, u xabar beradi. Kaliforniya universiteti (UC IPM) bunday tuzoqlar to'g'ridan-to'g'ri kurash vositasi sifatida odatda samara bermasligini yozadi. Faqat tuzoqqa qarab dori sepishga qaror qilmang, bargni ham tekshiring.",
+      "Nimani tutadi, nimani tutmaydi:",
+      [
+        "Tutadi: oqqanot, trips, tuproq chivinlari va qanotli shiraning uchadigan katta yoshdagilari",
+        "Tutmaydi: kanalar, qalqondorlar, unsimon qurtlar, qanotsiz shira va hasharotlarning lichinkalari. Ularni faqat bargni ko'rib topasiz"
+      ],
+      "Qanday ilinadi (UConn va UC IPM asosida):",
+      [
+        "Umumiy kuzatuv uchun sariq karta oling, odatdagi o'lchami taxminan 7,5 x 12,5 sm. Ko'k karta tripsni ko'proq jalb qilishi mumkin",
+        "Har 90 kvadrat metrga (1000 kvadrat fut) kamida 1 ta karta qo'ying, UConn 3-4 ta tavsiya qiladi",
+        "Eshik va shamollatish tuynuklari yoniga qo'shimcha karta iling: tashqaridan kirgani ko'rinadi",
+        "Kartani o'simlik uchidan 10-15 sm balandda qoziqqa qisqich bilan mahkamlang, o'simlik o'sgani sari ko'taring",
+        "Tuproq chivinlari uchun kartani tuproq ustiga yotiq qo'ygan ma'qul"
+      ],
+      "Qanday sanaladi: har kartaga raqam qo'ying va haftada bir marta tekshirib, sonini daftarga yozing. Hasharot juda ko'p bo'lsa, kartaning o'rtasidan 2,5 sm kenglikdagi tik yo'lakni sanash kifoya: UC IPM buni karta kengligiga (dyuymda) ko'paytirishni yozadi. Son haftadan haftaga oshsa, o'sha joydagi barglarni, ayniqsa ostini sinchiklab qarang.",
+      "Kartani har hafta almashtirish tavsiya qilinadi, chunki chang bosgan karta yaxshi tutmaydi. Qishda hasharot sekin rivojlanadi, shuning uchun UConn kamroq almashtirsa ham bo'lishini aytadi.",
+      "Foydali hasharot qo'yib yuborayotgan bo'lsangiz, ehtiyot bo'ling: qanotli foydali arilar ham yopishib qoladi, kartalar sonini kamaytiring. Pomidorni changlatish uchun qovoqari ishlatilsa, ko'k kartadan voz keching: u qovoqarini o'ziga tortadi."
+    ],
+    "manbalar": [
+      {
+        "nom": "UConn Extension: Using Sticky Cards to Monitor for Greenhouse Insects (L. Pundt, 2019)",
+        "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2022/12/2019stickycardsfactsheet-1.pdf"
+      },
+      {
+        "nom": "UC IPM: Monitoring with Sticky Traps",
+        "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/monitoring-with-sticky-traps/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/sariq-tuzoq.jpg",
+      "alt": "Sariq yopishqoq tuzoqqa yopishib qolgan mayda hasharotlar",
+      "muallif": "MEH Bergmann",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tote_Zikaden_auf_Gelbtafel_Aufnahme_2015_Copyright_MEH_Bergmann.JPG"
+    }
+  },
+  {
+    "id": "piyoz-tub-chirishi",
+    "tur": "kasallik",
+    "sana": "10-dekabr, 2026",
+    "sarlavha": "Ombordagi piyozda tub chirishi: ildiz tomoni qo'ng'irlashsa, bu fuzarioz belgisi",
+    "qisqa": "Fuzarioz tub chirishi piyozni ildiz tomonidan chiritadi. Dalada bilinmay, omborda chiqishi mumkin. Salqin va quruq joy chirishni sekinlashtiradi, almashlab ekish esa keyingi yil uchun zarur.",
+    "matn": [
+      "Bu kasallikni asosan tuproqda yashaydigan Fusarium oxysporum f. sp. cepae zamburug'i qo'zg'atadi. U piyoz va sarimsoqqa ildiz tomonidagi yara va eski ildiz izlari orqali kiradi. Yuta universiteti (USU) yozishicha, belgilar dalada ko'rinmasligi va ko'pincha omborda chiqishi mumkin.",
+      "Qanday bilish mumkin:",
+      [
+        "Piyozning ildiz chiqadigan tubida qizg'ish-qo'ng'ir chirish paydo bo'ladi",
+        "Kesib ko'rilsa, tubi va undan yuqoridagi qatlamlar qo'ng'ir va suvli bo'ladi",
+        "Tubida yoki qatlamlar orasida ba'zan oq mog'or ko'rinadi",
+        "Quruq sharoitda tubi quruq chirib, yorilib ketishi mumkin",
+        "Dalada: barg uchidan sarg'ayib qurib boradi, o'simlik zaif o'sadi"
+      ],
+      "Adashtirmang: bo'yin chirishi yuqoridan, bo'yin tomondan boshlanadi. Oq chirishda esa mayda qora sharchalar bo'ladi, fuzariozda ular yo'q. Fuzarioz ba'zan yon yoki bo'yin tomondan ham boshlanishi, ustiga bakteriya qo'shilib ketishi mumkin, shuning uchun shubha bo'lsa laboratoriyaga ko'rsatgan ma'qul.",
+      "Hozir omborda nima qilish kerak:",
+      [
+        "Haroratni pasaytiring: USU va PNW qo'llanmasi taxminan 4°C ni, Kaliforniya universiteti undan ham pastroqni tavsiya qiladi, lekin piyozni muzlatib qo'ymang",
+        "Havo quruqroq bo'lsin: USU taxminan 70% namlikni aytadi",
+        "Piyozni ko'zdan kechirib, tubi yumshagan yoki mog'orlaganini ajratib oling",
+        "Kasal uyumdan urug'lik uchun ona piyoz tanlamang: zamburug' ona piyozda saqlanib, urug'lik dalada ko'p chirishga olib keladi"
+      ],
+      "Nega salqin? Zamburug' iliqni yoqtiradi: Kaliforniya universiteti ma'lumotiga ko'ra u 25-28°C atrofida eng tez rivojlanadi, umuman esa tuproq 15-32°C bo'lganda uchraydi.",
+      "Keyingi ekish uchun (bahorni hozirdan rejalang):",
+      [
+        "Piyoz, sarimsoq va porey ekilgan dalaga ularni kamida 3-4 yil qayta ekmang. Zamburug' tuproqda juda uzoq yashaydi",
+        "Shu kasallik bo'lgan dalani imkon qadar tanlamang",
+        "Chidamliroq nav so'rang",
+        "Ildiz va piyozni hasharot, o'g'it kuydirishi va asbobdan shikastlamang",
+        "Kasal daladan chiqqan texnikani tuproq va qoldiqdan yuvib tozalang"
+      ],
+      "Ombordagi chirigan piyozni tuzatadigan dori yo'q deb hisoblang: bu manbalarda omborda qo'llanadigan preparat ko'rsatilmagan. Ekishdan oldingi tuproq ishlovi haqida tuman o'simliklarni himoya qilish mutaxassisi bilan maslahatlashing."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM: Fusarium Basal Rot, Onion and Garlic",
+        "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/basal-rot/"
+      },
+      {
+        "nom": "Utah State University Extension: Fusarium Basal Rot",
+        "url": "https://extension.usu.edu/vegetableguide/onion/fusarium-basal-rot"
+      },
+      {
+        "nom": "PNW Plant Disease Handbook: Onion, Fusarium Basal Rot (2026)",
+        "url": "https://pnwhandbooks.org/plantdisease/host-disease/onion-allium-cepa-fusarium-basal-rot"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/piyoz-tub-chirishi.jpg",
+      "alt": "Piyozning ildiz tomonidagi chirish va oq-ko'kimtir mog'or (fuzarioz)",
+      "muallif": "Jochen Kreiselmaier, DLR Rheinpfalz",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Zwiebeln_Fusarium_oxysporium-Befall-3-DLR-NW-jk.jpg"
+    }
+  },
+  {
+    "id": "yer-xususiylashtirish",
+    "tur": "yangilik",
+    "sana": "10-dekabr, 2026",
+    "sarlavha": "Ekin yerini xususiylashtirish: qonun loyihasi 2 oyda, sinov Sirdaryoda 2027-yildan",
+    "qisqa": "Prezident qishloq xo'jaligi yerlarini xususiylashtirish bo'yicha qonun loyihasini ikki oyda kiritishni topshirdi. Bu hali qonun emas: yerni kim va qancha narxda olishi e'lon qilinmagan.",
+    "matn": [
+      "Spot nashrining 8-dekabrdagi xabariga ko'ra, prezident Adliya va Qishloq xo'jaligi vazirliklariga ilg'or tajribani o'rganib, qishloq xo'jaligi yerlarini xususiylashtirish bo'yicha qonun loyihasini ikki oy ichida kiritishni topshirdi. Bu haqda 7-dekabr kuni qishloq va suv xo'jaligi vakillari bilan uchrashuvda so'z borgan edi.",
+      "Nima rejalashtirilmoqda:",
+      [
+        "Yangi tartib 2027-yildan tajriba sifatida Sirdaryo viloyatida sinab ko'riladi",
+        "Sinov uch yil davom etadi va 365 ming gektar qishloq xo'jaligi yerini qamrab oladi",
+        "Natijasi tahlil qilinib, samarali chiqqan tartiblar boshqa viloyatlarda ham joriy etilishi ko'zda tutilgan"
+      ],
+      "Nima hali noma'lum: Gazeta.uz yozishicha, xususiylashtirishning aniq shartlari, yer narxi qanday belgilanishi, uni kim sotib olishi mumkinligi va keyin sotishda cheklov bo'lish-bo'lmasligi hozircha ochiqlanmagan.",
+      "Hozirgi holat: qishloq xo'jaligi yerlari davlat mulki hisoblanadi. 2024-yil martidan ular ijaraga elektron onlayn-auksion orqali beriladi. Qonun qabul qilinmaguncha bu tartib o'zgargani yo'q.",
+      "Shu uchrashuvda fermerlar uchun boshqa yengilliklar ham e'lon qilindi: yer, mulk va qo'shilgan qiymat solig'idan qarzni to'lash muddatini yana ikki yilga uzaytirish, shu qarz bo'yicha penya va jarimalardan voz kechish, 2024-2025-yillardagi imtiyozli kreditlarni qaytarish muddatini 2029-yilgacha cho'zish. Bular qachondan va qanday qo'llanishini soliq idorangiz va bankingizdan aniqlab oling.",
+      "Fermer uchun amaliy xulosa: shartlar hali e'lon qilinmagan. Kimdir \"yeringizni xususiylashtirib beraman\" deb pul so'rasa, ehtiyot bo'ling va rasmiy hujjat chiqishini lex.uz saytida kuzating."
+    ],
+    "manbalar": [
+      {
+        "nom": "Spot.uz: Qishloq xo'jaligi yerlarini xususiylashtirish bo'yicha qonun loyihasi ikki oyda ishlab chiqiladi (8-dekabr, 2026)",
+        "url": "https://www.spot.uz/oz/2026/12/08/land-privatization"
+      },
+      {
+        "nom": "Gazeta.uz: O'zbekistonda qishloq xo'jaligi yerlarini xususiylashtirish boshlanadi (7-dekabr, 2026)",
+        "url": "https://www.gazeta.uz/oz/2026/12/07/the-privatization-of-agricultural-land-uzb/"
+      },
+      {
+        "nom": "Gazeta.uz: Fermerlarning qarzlari 2 yilga kechiktiriladi (7-dekabr, 2026)",
+        "url": "https://www.gazeta.uz/oz/2026/12/07/fermerlar/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/yer-xususiylashtirish.jpg",
+      "alt": "O'zbekistondagi makkajo'xori va paxta dalasi",
+      "muallif": "Shuhrataxmedov",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Maize_and_cotton_field_(Uzbekistan).jpg"
+    }
+  },
+  {
     "id": "urug-stratifikatsiya",
     "tur": "layfxak",
     "sana": "9-dekabr, 2026",
