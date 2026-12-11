@@ -1,5 +1,102 @@
 [
   {
+    "id": "yongoq-muzlatib-saqlash",
+    "tur": "layfxak",
+    "sana": "11-dekabr, 2026",
+    "sarlavha": "Yong'oqqa qurt tushmasin: uyda saqlashdan oldin 48 soat muzlating",
+    "qisqa": "O'z bog'ingiz yong'og'ini xona haroratida saqlasangiz, avval muzlatkichda -18°C da 48 soat tuting: hasharot va tuxumi nobud bo'ladi. Muzlatkichda mag'iz 2 yil va undan ko'p turadi.",
+    "matn": [
+      "Kuzda terilgan yong'oqning ikki dushmani bor: qurt va taxir ta'm. Kaliforniya universiteti (UC ANR) qo'llanmasiga ko'ra, xona harorati hasharot ko'payishiga qulay, yong'oq moyi ham iliqda tezroq achiydi.",
+      "Oddiy yechim:",
+      [
+        "Yong'oq yaxshi quriganini tekshiring: mag'zi va ichki pardasi mo'rt bo'lib sinsin. Rezinadek egilsa, hali quritish kerak, aks holda mog'orlaydi va tez achiydi",
+        "Muzlatkichni -18°C ga qo'yib, yong'oqni 48 soat tuting. Bu hasharot va uning tuxumini yo'qotadi",
+        "Keyin xona haroratida saqlashingiz mumkin, lekin bir necha oydan oshirmang. Iliq xonada bu muddat yanada qisqa",
+        "Yong'oqni darrov sovitkichga (4°C yoki undan sovuq) qo'ymoqchi bo'lsangiz, oldindan muzlatish shart emas"
+      ],
+      "Qancha turadi (yaxshi quritilgan yong'oq, po'chog'i bilan ham, chaqilgani ham):",
+      [
+        "Sovitkichda, 4°C da: taxminan 1 yil",
+        "Muzlatkichda, -18°C da: 2 yil va undan ko'p"
+      ],
+      "Chaqilgan mag'iz namlik va begona hidni o'ziga tortadi. Uni qopqog'i zich shisha banka yoki plastik idishda saqlang. Nyu-Meksiko universiteti (NMSU) xuddi shunga o'xshash pekan yong'og'i sabzavot, meva va hatto bo'yoq hidini ham tortishini yozadi, shuning uchun piyoz-sarimsoq yonida turmasin.",
+      "Yodda tuting: muzlatish hasharotni yo'qotadi, lekin salmonella kabi zararli bakteriyalarni o'ldirmaydi. Yong'oqni toza qo'l va toza idishda tuting. UC ANR achigan yong'oq xavfli emas, lekin ta'mi yoqimsiz bo'lishini yozadi; mog'orlaganini esa ajratib tashlang.",
+      "Yong'oqni duxovkada quritmang: UC ANR quritish harorati 43°C dan past bo'lishi kerakligini aytadi, qattiq issiqda sifati buziladi."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC ANR 8407: Nuts, Safe Methods for Home Gardeners to Harvest, Store, and Enjoy",
+        "url": "https://ucfoodsafety.ucdavis.edu/files/48870.pdf"
+      },
+      {
+        "nom": "NMSU Guide H-620: pekan yong'og'ini saqlash",
+        "url": "https://pubs.nmsu.edu/_h/H620/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/yongoq-muzlatib-saqlash.jpg",
+      "alt": "Butun va chaqilgan yong'oq, yonida mag'zi",
+      "muallif": "Ivar Leidus",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg"
+    }
+  },
+  {
+    "id": "pomidor-tobrfv-virus",
+    "tur": "kasallik",
+    "sana": "11-dekabr, 2026",
+    "sarlavha": "Issiqxona pomidorida ToBRFV virusi: davosi yo'q, qo'l va asbob orqali yuqadi",
+    "qisqa": "Uchki barglar ola-bula bo'lib burishsa, mevada sariq yoki qo'ng'ir dog' chiqsa, virusdan shubhalaning. Dori yordam bermaydi: toza urug', gigiyena va kasal tupni ehtiyot bilan yo'qotish kerak.",
+    "matn": [
+      "ToBRFV (pomidor mevasining jigarrang burishish virusi) pomidor va qalampirni zararlaydi. O'simliklarni himoya qilish tashkiloti (EPPO) ma'lumotiga ko'ra, u O'zbekistonda birinchi marta 2020-yil oktabrda Farg'ona viloyati issiqxonalarida, 2021-yil bahorida Toshkent viloyatining Zangiota, Qibray va Chirchiq hududlarida aniqlangan. EPPO hozirgi holatni \"tarqalishi cheklangan\" deb baholaydi.",
+      "Qanday bilish mumkin:",
+      [
+        "Tepadagi yosh barglarda och va to'q yashil ola-bula naqsh paydo bo'ladi",
+        "Barg burishadi, qabaradi, ba'zan ignadek ingichkalashadi",
+        "Meva bandi va kosachabargda qo'ng'ir dog'lar chiqadi",
+        "Mevada sariq dog' yoki marmarsimon naqsh, xom mevada to'q dog'lar bo'ladi, meva notekis qizaradi. Burishgan qo'ng'ir dog' esa kam uchraydi"
+      ],
+      "Adashtirmang: tamaki mozaikasi (TMV), pomidor mozaikasi va pepino mozaikasi viruslari ham xuddi shunday ko'rinadi. Ba'zi navlarda va ko'chatda belgi umuman bilinmaydi. Aniq javobni faqat laboratoriya tahlili beradi.",
+      "Nega xavfli? EPPO keltirgan ma'lumotlarga ko'ra, u ekindagi hamma o'simlikka yuqishi va hosilni 30-70% kamaytirishi mumkin. Zararlangan o'simlikni davolaydigan dori yo'q. TMV ga chidamli navlar ham bu virusdan himoyalanmagan.",
+      "Qanday yuqadi: ish paytida qo'l, kiyim, pichoq, bog'ich ip va idishlar orqali, zararlangan urug' va ko'chatdan, changlatuvchi qovoqarilar va aylanma suv bilan. Virus teri va qo'lqopda 2 soatdan ko'p, issiqxona yuzalarida (shisha, po'lat, plyonka) kamida 4 hafta, Britaniya o'simliklar nazorati ma'lumotiga ko'ra oylab tirik turadi.",
+      "Nima qilish kerak:",
+      [
+        "ToBRFV ga tekshirilgan urug' va ko'chat oling, hujjatini so'rang",
+        "Issiqxonaga kirishda qo'lni yuving va dezinfeksiya qiling, bir martalik qo'lqop kiying, uni tez-tez almashtiring. Faqat qo'l yuvishga ishonmang: u virusni to'liq ketkazmaydi",
+        "Pichoq va asboblarni ish davomida dezinfeksiya qilib turing, begona odamni kiritmang. Boshqa issiqxonadan idish yoki asbob olib kirmang",
+        "Muntazam ravishda uchki barglarni ko'zdan kechiring. Shubhali tupga tegmang, rasmga olib, mutaxassisni chaqiring",
+        "Tasdiqlansa: qo'lqop bilan kasal tupni va unga tegib turgan qo'shnilarini olib, yoqing yoki chuqur ko'ming. Kompostga tashlamang, virus unda to'liq yo'qolmaydi",
+        "Ekin tugagach issiqxonani yuvib dezinfeksiya qiling, begona o'tni yo'qoting, kamida bir yil u yerga pomidor va qalampir ekmang"
+      ],
+      "Dezinfeksiya vositasini tanlashda yorlig'ida viruslarga ta'siri yozilganiga qarang. Me'yorini tuman o'simliklar karantini va himoyasi mutaxassisi bilan aniqlang, ishlaganda qo'lqop va niqob taqing, kasallikdan shubha bo'lsa ham o'sha yerga xabar bering."
+    ],
+    "manbalar": [
+      {
+        "nom": "EPPO Global Database: ToBRFV haqida ma'lumotnoma (2026)",
+        "url": "https://gd.eppo.int/taxon/TOBRFV/datasheet"
+      },
+      {
+        "nom": "EPPO: ToBRFV ning O'zbekistondagi holati",
+        "url": "https://gd.eppo.int/taxon/TOBRFV/distribution/UZ"
+      },
+      {
+        "nom": "Cornell universiteti: Tomato brown rugose fruit virus",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/tomato-brown-rugose-fruit-virus"
+      },
+      {
+        "nom": "Defra (Buyuk Britaniya): ToBRFV Plant Pest Factsheet (2024)",
+        "url": "https://planthealthportal.defra.gov.uk/assets/factsheets/ToBRFV-factsheet_v2024_FINAL.pdf"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-tobrfv-virus.jpg",
+      "alt": "ToBRFV virusi belgilari: pomidorning ola-bula burishgan barglari va dog'li mevalari",
+      "muallif": "Luria N, Smith E, Reingold V, Bekelman I, Lapidot M, Levin I, et al.",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ToBRFV_Tomato_Symptoms01.jpg"
+    }
+  },
+  {
     "id": "sariq-tuzoq",
     "tur": "layfxak",
     "sana": "10-dekabr, 2026",
