@@ -1,5 +1,100 @@
 [
   {
+    "id": "urug-issiq-suv",
+    "tur": "layfxak",
+    "sana": "12-dekabr, 2026",
+    "sarlavha": "Ko'chat urug'ini issiq suvda zararsizlantiring: pomidorga 50°C da 25 daqiqa",
+    "qisqa": "Ayrim kasalliklar urug'ning ichida yashaydi, ularga sirtdan dori yetmaydi. Pomidor, qalampir va karam urug'ini aniq haroratli issiq suvda tutish shu qo'zg'atuvchilarni yo'qotishga yordam beradi.",
+    "matn": [
+      "Qishda ko'chat uchun urug' tayyorlanadi. Kornell universiteti (AQSH) qo'llanmasiga ko'ra, pomidor bakterial raki, qalampir bakterial dog'lanishi, karamning qora chirishi kabi kasalliklar urug' bilan keladi. Qo'zg'atuvchi urug' ichida bo'lsa, sirtdan ishlov yoki fungitsid unga ta'sir qilmaydi, faqat issiqlik yetib boradi.",
+      "Qaysi urug'ga qancha (Kornell jadvalidan):",
+      [
+        "Pomidor: 50°C, 25 daqiqa",
+        "Qalampir: 51,5°C, 30 daqiqa",
+        "Karam va baqlajon: 50°C, 25 daqiqa",
+        "Sabzi, gulkaram, brokkoli: 50°C, 20 daqiqa",
+        "Salat: 48°C, 30 daqiqa"
+      ],
+      "Qanday qilinadi:",
+      [
+        "Urug'ni suv o'tadigan xaltachaga (kofe filtri, organza yoki deraza to'ri) soling, suvga botib tursin deb ichiga kichik yuk qo'ying. Xaltani to'ldirib yubormang, suv o'rtasigacha yetsin",
+        "Avval urug'ni 38°C atrofidagi suvda 5-10 daqiqa iliting: sovuq urug' issiq suv haroratini tushirib yuboradi",
+        "So'ng jadvaldagi haroratda aniq vaqt tuting. Haroratni oddiy oshxona termometri emas, aniq (laboratoriya) termometri bilan kuzating. Kornell plita ustida ham bo'lishini, lekin haroratni bir xil ushlaydigan suv hammomi yoki sous-vid qurilmasi qulayroq ekanini yozadi",
+        "Vaqt tugashi bilan xaltani sovuq suvga soling, keyin urug'ni qog'oz sochiqqa yoyib, issiqsiz quriting",
+        "Quritilgan urug'ni tez orada eking: keyingi mavsumgacha saqlab qo'yish tavsiya etilmaydi"
+      ],
+      "Qachon kerak emas: qobiqlangan (drajelangan), oldindan ishlov berilgan, eski urug'ga issiq suv qo'llanmaydi. Bodring, qovun, loviya, no'xat kabi yirik urug'lilarda bu usul samarasiz yoki zarar berishi mumkin. Urug' issiq suvda ishlangani-ishlanmaganini sotuvchidan so'rang: ikkinchi marta ishlash urug'ga zarar qiladi.",
+      "Kimga ko'proq foydali: urug'ni o'zi yig'adigan yoki kichik ishlab chiqaruvchidan oladiganlarga. Yirik urug' kompaniyalari ko'pincha urug'ni o'zi tekshiradi. Yodda tuting: Kornell ma'lumotiga ko'ra, sotib olgandan keyin urug'ga qilingan har qanday ishlov urug' kompaniyasi kafolatini bekor qiladi.",
+      "Bu usul kasallikka qarshi kurashning bir qismi xolos: issiqxona va asboblar tozaligi hamda almashlab ekish ham kerak bo'ladi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Cornell Vegetables: Managing Pathogens Inside Seed with Hot Water",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/managing-pathogens-inside-seed-with-hot-water/"
+      },
+      {
+        "nom": "Cornell: Hot-Water Seed Treatment Tables (harorat va vaqt jadvali)",
+        "url": "https://www.vegetables.cornell.edu/files/2021/04/Hot-Water-Seed-Treatment-Tables.pdf"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/urug-issiq-suv.jpg",
+      "alt": "Millimetrli qog'oz ustidagi pomidor urug'lari",
+      "muallif": "Salicyna",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_Bohun_2022-08-26_9218.jpg"
+    }
+  },
+  {
+    "id": "pomidor-bakterial-rak",
+    "tur": "kasallik",
+    "sana": "12-dekabr, 2026",
+    "sarlavha": "Issiqxona pomidorida bakterial rak: barg cheti kuysa va bir tomoni so'lsa, tekshiring",
+    "qisqa": "Bakterial rak pomidorning eng xavfli bakterial kasalliklaridan biri. U urug', ko'chat, butash pichog'i va qo'l orqali yuqadi; o'rnashib olsa, yo'qotish juda qiyin, shuning uchun oldini olish asosiy yo'l.",
+    "matn": [
+      "Kasallikni Clavibacter michiganensis bakteriyasi qo'zg'atadi. Kornell universiteti uni dunyo bo'yicha pomidorning eng vayronkor bakterial kasalliklaridan biri deydi. Bakteriya o'simlikning suv o'tkazuvchi tomirlarida ko'payadi, so'lish, barg qurishi, poyada yara va hosil kamayishiga, oxiri o'simlik nobud bo'lishiga olib keladi. Qishki issiqxonada pomidor parvarishlayotgan va bahorgi ko'chat tayyorlayotganlar uchun bu mavzu dolzarb.",
+      "Belgilari (issiqxonada):",
+      [
+        "Barg bo'lakchalarining chetlari kuygandek qo'ng'irlashadi; so'lish ko'pincha pastki, yetilgan barglardan boshlanadi",
+        "Barg bo'lakchasining bir tomoni so'liydi, ikkinchisi tetik turadi",
+        "Poyada och sariq-qo'ng'ir chiziq va yaralar paydo bo'ladi, vaqt o'tib qorayadi",
+        "Poya uzunasiga kesilsa, tomirlar sarg'ish yoki qizg'ish-qo'ng'ir, o'zak qo'ng'ir, quruq va unsimon bo'ladi",
+        "Ko'chatda barg va poyada krem-oq qavariqlar chiqishi mumkin, lekin ko'pincha ko'chat hech belgisiz yuqumli bo'ladi",
+        "Mevadagi oq hoshiyali \"qush ko'zi\" dog'i dalada ko'p uchraydi, issiqxonada esa kam ko'rinadi"
+      ],
+      "Belgilar boshqa kasallik va fiziologik muammolarga o'xshaydi. Kanada Britaniya Kolumbiyasi qishloq xo'jaligi vazirligi tashxisni laboratoriyada tasdiqlashni tavsiya qiladi. Shubhali o'simlikni o'simliklar himoyasi yoki karantin mutaxassisiga ko'rsating.",
+      "Qanday tarqaladi: butash pichog'i, barg olish, asboblar, ishchining qo'li va kiyimi, sug'orish suvi va urug' orqali. 24-27°C iliqlik va namlikda kasallik tez rivojlanadi. Bakteriya quruq o'simlik qoldig'ida bir necha oy saqlanadi.",
+      "Nima qilish kerak:",
+      [
+        "Kasal o'simlikni va yonidagilarini ehtiyotkorlik bilan olib tashlang: issiqxona ichida sindirmang, maydalamang, plastik qopga solib olib chiqing",
+        "Butash pichog'i va asboblarni darhol dezinfeksiya qiling, qo'lni sovun bilan yuving, kiyimni almashtiring",
+        "Kasal joydagi o'simliklar bilan eng oxirida ishlang, o'simlik ho'l bo'lganda butamang",
+        "Kasal o'simlik o'sgan substratni (qipiq, kokos tolasi) qayta ishlatmang, ustidan yomg'irlatib sug'ormang",
+        "Issiqxona ichi va atrofidagi ituzumdoshlar oilasiga mansub begona o'tlarni yo'qoting",
+        "Urug' va ko'chatni ishonchli joydan oling; Kornell urug'ni issiqlik bilan ishlashni tavsiya qiladi. Chidamli navlar hozircha yo'q",
+        "Mavsum oxirida issiqxona, asbob, idish va shpalerni tozalab, dezinfeksiya qiling. Dalada kasallik chiqqan bo'lsa, kamida 3 yil pomidor va qalampir ekmang"
+      ],
+      "Kornell mis asosidagi preparatlar sog'lom o'simlikni himoya qilishga yordam berishini yozadi, lekin kasallik o'rnashib olgach uni to'xtatish qiyin. Preparat va me'yorni mutaxassis bilan aniqlang, purkashda qo'lqop, niqob va himoya kiyimidan foydalaning."
+    ],
+    "manbalar": [
+      {
+        "nom": "Cornell Vegetables: Bacterial Canker (pomidor bakterial raki)",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/bacterial-canker/"
+      },
+      {
+        "nom": "British Columbia qishloq xo'jaligi vazirligi: Bacterial Canker of Greenhouse Tomato (2024)",
+        "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/af_bacterial_canker_of_greenhouse_tomato_june_2024.pdf"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-bakterial-rak.jpg",
+      "alt": "Yashil pomidor mevasida bakterial rakning oq hoshiyali mayda dog'lari",
+      "muallif": "Mary Ann Hansen, Virginia Polytechnic Institute and State University, Bugwood.org",
+      "litsenziya": "CC BY 3.0 US",
+      "url": "https://commons.wikimedia.org/wiki/File:Clavibacter_michiganensis_symptoms_on_tomato.jpg"
+    }
+  },
+  {
     "id": "yongoq-muzlatib-saqlash",
     "tur": "layfxak",
     "sana": "11-dekabr, 2026",
