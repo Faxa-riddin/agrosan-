@@ -1,5 +1,87 @@
 [
   {
+    "id": "kochat-yoruglik",
+    "tur": "layfxak",
+    "sana": "13-dekabr, 2026",
+    "sarlavha": "Ko'chat cho'zilib ketmasin: lampani yaqin osib, kuniga 16 soat yoqing",
+    "qisqa": "Qishda deraza yorug'ligi ko'chatga yetmaydi, u ingichka bo'lib cho'ziladi. Lampani ko'chat uchiga yaqin osish va taymer bilan kuniga 16 soat yoqish cho'zilishning oldini olishga yordam beradi.",
+    "matn": [
+      "Dekabr-yanvarda issiqxona va bahorgi ekin uchun pomidor, qalampir, baqlajon ko'chati ekiladi. Bu paytda kun qisqa, quyosh past. Yorug'lik yetmasa ko'chat poyasi uzun va ingichka bo'lib, barglar orasi ochilib ketadi. Nyu-Xempshir universiteti (AQSh) qo'llanmasiga ko'ra, kam yorug'likda o'simlik yorug'likka yetish uchun poyasini cho'zadi.",
+      "Illinoys universiteti mutaxassisi yozishicha, eng yorug' deraza ham, lampa ham quyosh yorug'ligining kuchiga teng kela olmaydi. Shuning uchun lampa bilan ishlaganda masofa va vaqt hal qiladi.",
+      "Nima qilish kerak (ikki universitet qo'llanmasi asosida):",
+      [
+        "Lampani ko'chat uchiga yaqin osing. Oddiy lyuminessent (kunduzgi) lampa ko'chat uchidan 30 sm dan uzoq bo'lmasin (Nyu-Xempshir). Illinoys mutaxassisi T5 lampani ko'chat uchidan bir necha santimetrgacha tushiradi.",
+        "Ko'chat o'sgan sari lampani ham ko'tarib boring: buning uchun balandligi o'zgaradigan osma ilgak qulay (Nyu-Xempshir).",
+        "Masofa nega muhim: Nyu-Xempshir qo'llanmasidagi misolda bitta LED lampa 20 sm balandlikda kuniga 8 soat yetarli bo'lgan, 51 sm balandlikda esa xuddi shuncha yorug'lik uchun 16 soat kerak bo'lgan. Lampa uzoqlashsa, yorug'lik keskin kamayadi.",
+        "Lampani kuniga 16 soat yoqing, ko'chat uchun eng ko'pi 18 soat (Illinoys). Har kuni yoqib-o'chirishni unutmaslik uchun oddiy rozetka taymeridan foydalaning.",
+        "Ko'chatga qizil va ko'k yorug'lik kerak (Illinoys). LED lampa olganda shuni hisobga oling: Nyu-Xempshir qo'llanmasi arzon LED lampalar juda kuchsiz bo'lishi mumkinligini ogohlantiradi.",
+        "Lyuminessent lampaning nuri ishlatgan sari susayadi, shuning uchun tajribali bog'bonlar uni har yili almashtiradi (Illinoys).",
+        "Lampa ostidagi tuproqni kuzating: Nyu-Xempshir qo'llanmasiga ko'ra, ayrim lampalarning qismi qiziydi va ko'chat tez-tez suv so'rashi yoki kuyishi mumkin."
+      ],
+      "Ko'chat cho'zilishiga faqat yorug'lik emas, boshqa sabablar ham ta'sir qilishi mumkin, lekin lampani yaqinlashtirish eng oson va arzon birinchi qadam. Elektr bilan ishlaganda lampa va uzaytirgichni suvdan uzoq tuting."
+    ],
+    "manbalar": [
+      {
+        "nom": "UNH Extension: Growing Seedlings Under Lights [Fact Sheet]",
+        "url": "https://extension.unh.edu/resource/growing-seedlings-under-lights-fact-sheet"
+      },
+      {
+        "nom": "Illinois Extension: A Primer to Supplemental Lighting for Indoor Seed Starting",
+        "url": "https://extension.illinois.edu/blogs/good-growing/2018-03-05-primer-supplemental-lighting-indoor-seed-starting"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kochat-yoruglik.jpg",
+      "alt": "Tuvakda unib chiqqan ingichka poyali pomidor ko'chatlari",
+      "muallif": "Dennis Brown",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Germinating_tomatoes.jpg"
+    }
+  },
+  {
+    "id": "bodring-fuzarioz-poya",
+    "tur": "kasallik",
+    "sana": "13-dekabr, 2026",
+    "sarlavha": "Issiqxona bodringida fuzarioz poya chirishi: salqinda poya asosi bir tomondan chiriydi",
+    "qisqa": "Qishki issiqxonada harorat 17-19°C atrofida tursa, bodringda fuzarioz ildiz va poya chirishi rivojlanishi mumkin. Poya asosida bir tomonlama qo'ng'ir chirish va pushti-oq mog'or uning belgisi.",
+    "matn": [
+      "Fuzarioz ildiz va poya chirishini Fusarium oxysporum f. sp. radicis-cucumerinum zamburug'i qo'zg'atadi. Oregon shtat universiteti va hamkorlari chiqaradigan PNW qo'llanmasiga ko'ra, bu issiqxonada bodring va qovunning nisbatan yangi kasalligi. Salqin harorat (17-19°C) va o'simlik uchun noqulay sharoit kasallikni kuchaytiradi. Qishda isitish tejalgan issiqxonalarda harorat aynan shu atrofda bo'lishi mumkin.",
+      "Belgilari (PNW qo'llanmasi):",
+      [
+        "Poyaning pastki qismida, ko'pincha bir tomonda, och yashildan qo'ng'irgacha chirish paydo bo'ladi va kattalashib boradi.",
+        "Chirigan joyda pushti-oq mog'or ko'rinadi. Poya asosini kesib ko'rsangiz, ichki naychalari rangi o'zgargan bo'lishi mumkin.",
+        "O'q ildiz va yon ildizlar chiriydi.",
+        "O'simlik o'smay qoladi, so'liydi va bir oy ichida nobud bo'lishi mumkin. Mevada chirish kuzatilmaydi.",
+        "Belgilar odatda meva tuga boshlaganda chiqadi. Yosh o'simlik zararlanadi, lekin ko'chat davrida emas."
+      ],
+      "Qanday tarqaladi: zamburug'ning chidamli sporalari o'simlik qoldig'i, tuproq va organik moddada bir yildan ortiq saqlanadi. Yaqin masofaga shamol, suv va zamburug' chivinining (mayda qora pashsha) voyaga yetgani orqali, uzoqqa esa ifloslangan tuproq, organik modda va ko'chat orqali o'tadi. Ildizga nematoda yoki ko'chirishda yetgan jarohat, poyaga esa butash jarohati yo'l ochadi.",
+      "Nima qilish kerak (PNW qo'llanmasi asosida):",
+      [
+        "Laboratoriyada tekshirilgan sog'lom urug' va toza ko'chat eking. Urug'ni issiq suv yoki bug' bilan zararsizlantirish ham tavsiya qilinadi.",
+        "Imkon bo'lsa, bodringni kasallikka chidamli qovoq payvandtagiga (Cucurbita maxima x C. moschata duragayi) payvand qiling.",
+        "Asbob-uskuna, tuvak, kaseta va sug'orish quvurlarini toza tuting.",
+        "Kasal tupni darhol olib chiqib yo'qoting, shunda kasallik issiqxona bo'ylab kamroq tarqaladi.",
+        "Hosildan keyin barcha o'simlik qoldiqlarini issiqxonadan olib chiqib yo'qoting.",
+        "Substrat (o'stirish aralashmasi)ni bug' bilan zararsizlantirmasdan qayta ishlatmang.",
+        "Zamburug' chivinlariga qarshi kurashing va butashda o'simlikni ortiqcha jarohatlamang."
+      ],
+      "Bu kasallikni ko'z bilan pitium ildiz chirishi va boshqa so'lish kasalliklaridan ajratish qiyin, shuning uchun namunani o'simliklarni himoya qilish laboratoriyasida tekshirtiring. PNW qo'llanmasida urug'ga ishlov beriladigan fungitsid va bir necha biologik preparat sanalgan, ammo biologik preparatlarning samarasi u yerda ham noma'lum deb yozilgan. Preparat O'zbekistonda ruxsat etilganini va me'yorini agronom yoki o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlov paytida qo'lqop, niqob va ko'zoynak taqing. Eslatma: manba AQSh qo'llanmasi."
+    ],
+    "manbalar": [
+      {
+        "nom": "PNW Plant Disease Handbook: Cucumber - Fusarium Root and Stem Rot",
+        "url": "https://pnwhandbooks.org/plantdisease/host-disease/cucumber-cucumis-sativus-fusarium-root-stem-rot"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bodring-fuzarioz-poya.jpg",
+      "alt": "Issiqxonada tuvaklarda o'stirilayotgan bodring tuplari",
+      "muallif": "Forest and Kim Starr",
+      "litsenziya": "CC BY 3.0 us",
+      "url": "https://commons.wikimedia.org/wiki/File:Starr-150326-0879-Cucumis_sativus-in_Hydroponics_greenhouse-Town_Sand_Island-Midway_Atoll_(24971473240).jpg"
+    }
+  },
+  {
     "id": "urug-issiq-suv",
     "tur": "layfxak",
     "sana": "12-dekabr, 2026",
