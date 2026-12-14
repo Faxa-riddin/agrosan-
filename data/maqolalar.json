@@ -1,5 +1,95 @@
 [
   {
+    "id": "idish-tozalash",
+    "tur": "layfxak",
+    "sana": "14-dekabr, 2026",
+    "sarlavha": "Eski ko'chat idishini yuvib, zararsizlantiring: qora oyoqcha xavfi kamayadi",
+    "qisqa": "O'tgan yilgi tuvak va kasetalarda kasallik qo'zg'atuvchilari qolishi mumkin. Ularni sovunli suvda yuvib, suyultirilgan oqartiruvchida ivitib, yaxshilab chayish arzon va oson himoya.",
+    "matn": [
+      "Ko'chat ekish mavsumi boshlandi va ko'pchilik o'tgan yilgi tuvak, stakan va kasetalarni qayta ishlatadi. Viskonsin universiteti o'simlik kasalliklari klinikasi yozishicha, qora oyoqcha (ko'chat chirishi) va ildiz chirishini qo'zg'atadigan organizmlar bog' tuprog'ida keng tarqalgan. Idishga ozgina tuproq yopishgan bo'lsa ham, u ifloslangan bo'lishi mumkin. Avvalgi o'simlikdan qolgan kasallik ham idish orqali o'tishi mumkin.",
+      "Qanday tozalash kerak (Ayova shtat universiteti va Kaliforniya universiteti bog'bonlar qo'llanmasi asosida):",
+      [
+        "Avval cho'tka yoki latta bilan idishning ichi va tashqarisidagi tuproqni tozalang.",
+        "Idish yuvish vositasi qo'shilgan sovunli suvda yuvib, chayib oling. Viskonsin klinikasiga ko'ra, sovunli yuvish o'simlik viruslarini ham zaiflashtirishga yordam beradi.",
+        "Oqartiruvchi eritma tayyorlang: 1 qism oddiy uy oqartiruvchisiga 9 qism suv. Kaliforniya qo'llanmasi xushbo'y hid qo'shilmagan, tarkibida 5-9% natriy gipoxlorit bo'lgan va muddati o'tmagan oqartiruvchini tavsiya qiladi.",
+        "Oqartiruvchini suvga quying, aksincha emas: shunda sachramaydi (Ayova).",
+        "Idishlarni eritmada kamida 10 daqiqa ivitib qo'ying.",
+        "So'ng toza suvda yaxshilab chayqang. Viskonsin klinikasi oqartiruvchi qoldig'i yangi o'simlikka zararli bo'lishi mumkinligini ogohlantiradi.",
+        "Eritmani tayyorlagandan keyin tez ishlating: Ayova qo'llanmasi uni 2 soat ichida ishlatishni maslahat beradi, chunki u kuchini yo'qotadi.",
+        "Toza idishlarni yerga tegmaydigan joyda saqlang (Kaliforniya)."
+      ],
+      "Qo'shimcha maslahatlar: sopol (terrakota) tuvakdagi oq tuz qatlamini po'lat jun yoki sim cho'tka bilan ishqalab tozalash mumkin (Ayova). Viskonsin klinikasiga ko'ra, oqartiruvchi sopol va keramik idishda yaxshiroq, plastikda esa kamroq samara beradi, lekin plastik idishni ham tozalash tavsiya qilinadi. Ayova qo'llanmasida muqobil sifatida 70% li izopropil spirt bilan idishning hamma joyini artib chiqish ham keltirilgan.",
+      "Oqartiruvchi bilan ishlaganda qo'lqop, ko'zoynak va eski kiyim kiying, eritma teri va ko'zga tegmasin. Bu usul toza idish uchun; ko'chat sog'lom o'sishi uchun toza tuproq, me'yorida sug'orish va yorug'lik ham kerak."
+    ],
+    "manbalar": [
+      {
+        "nom": "Iowa State University Yard and Garden: How to Clean and Disinfect Plant Containers",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/how-clean-and-disinfect-plant-containers"
+      },
+      {
+        "nom": "UC Master Gardeners of San Mateo & San Francisco Counties: Cleaning Plant Pots",
+        "url": "https://ucanr.edu/site/mgsmsf/article/cleaning-plant-pots"
+      },
+      {
+        "nom": "UW-Madison Plant Disease Diagnostics Clinic: To Reuse Pots or Not Reuse Pots",
+        "url": "https://pddc.wisc.edu/2022/03/25/to-reuse-pots-or-not-reuse-pots-that-is-the-question"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/idish-tozalash.jpg",
+      "alt": "Bo'sh qora plastik ko'chat kasetasi va yonida yosh ko'chatlar",
+      "muallif": "Judgefloro",
+      "litsenziya": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:5670Farm_Ready_Seedling_Facility_East_West_Seed_Philippines_20.jpg"
+    }
+  },
+  {
+    "id": "bodring-burchakli-dog",
+    "tur": "kasallik",
+    "sana": "14-dekabr, 2026",
+    "sarlavha": "Bodringda burchakli dog'lanish: tomirlar orasidagi suvli dog' keyin teshikka aylanadi",
+    "qisqa": "Bodringning burchakli dog'lanishini bakteriya qo'zg'atadi, yuqori namlik unga qulay. Issiqxonada havo namligini pasaytirish, ho'l bargga tegmaslik va toza urug' ekish asosiy chora.",
+    "matn": [
+      "Burchakli dog'lanish (bakterioz) Pseudomonas syringae pv. lachrymans bakteriyasi keltiradigan kasallik. U bodring, qovun, tarvuz, qovoq va kabachkini zararlaydi. Virjiniya texnika universiteti qo'llanmasiga ko'ra, bakteriya 24-28°C da eng faol va yuqori namlik unga qulay. Bargning uzoq vaqt ho'l turishi zararlanishni kuchaytiradi (Viskonsin universiteti). Qishki issiqxonada havo nam bo'lgani uchun kasallikka e'tibor bering.",
+      "Belgilari (ikki universitet qo'llanmasi asosida):",
+      [
+        "Bargda mayda, suvga to'yingandek dog'lar paydo bo'ladi, keyin qo'ng'ir yoki somon rangiga kiradi.",
+        "Dog'lar barg tomirlari bilan chegaralanadi, shuning uchun burchakli ko'rinadi.",
+        "Nam havoda dog' ustida sutsimon suyuqlik chiqadi, qurigach oq qobiq bo'lib qoladi.",
+        "Dog' markazi qurib tushadi va bargda notekis teshiklar qoladi, barg yirtiq ko'rinadi. Kuchli zararlangan barg sarg'ayadi.",
+        "Mevada dumaloq dog'lar paydo bo'lib, yorilib oqaradi. Meva avval sog'lom ko'rinib, keyin yumshab qolishi va yoriqdan ho'l chirish boshlanishi mumkin."
+      ],
+      "Qanday tarqaladi: bakteriya urug' po'sti ostida va o'simlik qoldig'ida tuproqda 2 yilgacha saqlanadi (Viskonsin). Urug' unganda u urug'palla bargga o'tadi; zararlangan ko'chat ham manba bo'ladi. Bargdan bargga suv sachrashi, ustdan sug'orish, odam ishi va asbob-uskuna orqali yuqadi (Virjiniya, Viskonsin).",
+      "Nima qilish kerak:",
+      [
+        "Issiqxonada havo namligini 80-90% gacha pasaytiring, bu kasallik tarqalishini kamaytiradi (Viskonsin).",
+        "Barg ho'l paytida o'simliklar orasida ishlamang va ustdan sug'ormang (Virjiniya).",
+        "Kasalliksiz urug' va toza ko'chat eking. Urug'ga issiq suv yoki kimyoviy ishlov berish bakteriyani to'liq yo'qotmaydi (Viskonsin).",
+        "Imkon bo'lsa, burchakli dog'lanishga chidamli bodring navini tanlang (Virjiniya, Viskonsin).",
+        "Kasallik aniqlangan joyda kamida 2 yil poliz ekinlari (bodring, qovoq, qovun) ekmang (Virjiniya, Viskonsin).",
+        "Kimyoviy ishlovni birinchi belgilar ko'ringanda boshlash va agrotexnik choralar bilan birga qo'llash samaraliroq (Virjiniya). Viskonsin qo'llanmasida mis saqlagan preparatlar 5-10 kunda bir qo'llanganda foydali bo'lishi mumkinligi aytilgan."
+      ],
+      "Mis preparatining O'zbekistonda ruxsat etilganini, me'yori va kutish muddatini agronom yoki o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlov paytida qo'lqop, niqob va ko'zoynak taqing. Bargdagi dog'lar boshqa kasalliklarga ham o'xshashi mumkin, shubha bo'lsa namunani laboratoriyada tekshirtiring. Eslatma: manbalar AQSh universitetlari qo'llanmalari, o'zbek manbasi topilmadi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Virginia Cooperative Extension: Angular Leaf Spot of Cucumber (450-700)",
+        "url": "https://pubs.ext.vt.edu/450/450-700/450-700.html"
+      },
+      {
+        "nom": "University of Wisconsin Extension: Vine Crops Disorder: Angular Leaf Spot (A3801)",
+        "url": "https://hort.extension.wisc.edu/files/2014/11/A3801.pdf"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bodring-burchakli-dog.jpg",
+      "alt": "Bodring bargida tomirlar orasidagi burchakli qo'ng'ir dog'lar",
+      "muallif": "Howard F. Schwartz, Colorado State University, Bugwood.org",
+      "litsenziya": "CC BY 3.0 us",
+      "url": "https://commons.wikimedia.org/wiki/File:Angular_leaf_spot_of_cucumber_5359665.jpg"
+    }
+  },
+  {
     "id": "kochat-yoruglik",
     "tur": "layfxak",
     "sana": "13-dekabr, 2026",
