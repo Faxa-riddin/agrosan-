@@ -1,5 +1,101 @@
 [
   {
+    "id": "pomidor-gul-silkitish",
+    "tur": "layfxak",
+    "sana": "15-dekabr, 2026",
+    "sarlavha": "Qishki issiqxonada pomidor gulini kunora silkiting: meva yaxshi tugiladi",
+    "qisqa": "Yopiq issiqxonada shamol yo'q, shuning uchun gul changi o'zi yaxshi to'kilmaydi. Gul shingilining bandini kun o'rtasida bir necha soniya titratish yetarli, bunga oddiy elektr tish cho'tkasi ham yaraydi.",
+    "matn": [
+      "Pomidor o'zini o'zi changlatadi, lekin buning uchun gul silkinishi kerak: shunda chang otalik qismidan onalik qismiga tushadi. Dalada bu ishni shamol bajaradi. Konnektikut universiteti qo'llanmasiga ko'ra, zich ekilgan yopiq issiqxonada havo harakati bunga yetmaydi. Changlanish yomon bo'lsa, meva kam tugiladi va qiyshiq, xunuk shaklli bo'lib o'sadi. Mevaning katta-kichikligi ham ichida nechta urug' hosil bo'lganiga bog'liq.",
+      "Qanday qilinadi (Konnektikut va Alyaska universitetlari qo'llanmalari asosida):",
+      [
+        "Birinchi gul ochilishi bilan boshlang va ochiq guli bor har bir shingilni silkiting.",
+        "Titratgichni gulning o'ziga emas, shingil bandiga bir necha soniya tekkizing. Gulga tegsangiz, bo'lajak mevada teshik qolishi mumkin.",
+        "Maxsus titratgich bo'lmasa, batareyali elektr tish cho'tkasi ishlatsa bo'ladi. Tup kam bo'lsa, shingilni yengil chertib silkitish ham kifoya (Alyaska).",
+        "Ishni kunora takrorlang, chunki yangi gullar ochilib turadi.",
+        "Eng qulay payt kun o'rtasi: bu vaqtda havo namligi eng past bo'ladi (Konnektikut).",
+        "Faqat simni yoki ipni silkitib qo'yish yaxshi natija bermaydi (Alyaska)."
+      ],
+      "Harorat va namlikka ham qarang. Konnektikut qo'llanmasi gullash boshlangach kunduzi 18-29°C, kechasi 13-21°C ni, havo namligini esa 50-80% atrofida tavsiya qiladi. Havo juda nam bo'lsa, chang yopishqoq bo'lib to'kilmaydi, juda quruq bo'lsa, qurib qoladi. Merilend universiteti kechasi 13°C dan sovuq bo'lsa, gul to'kilishi mumkinligini yozadi. Alyaska qo'llanmasiga ko'ra, bulutli va qorong'i kunlar ham meva tugishini kamaytiradi, shuning uchun qishda silkitishning o'zi hamma muammoni hal qilmaydi.",
+      "Issiqxona katta bo'lsa, qo'lda silkitish ko'p mehnat oladi. Bunday joyda ko'pincha tukli ari (shmel) uyalari qo'yiladi. Ari ishlatilsa, hasharotlarga qarshi dorilar unga zarar yetkazishi mumkin, dorini oldindan mutaxassis bilan kelishib oling. Eslatma: manbalar AQSh universitetlari qo'llanmalari, haroratlar Farengeytdan yaxlitlab o'girilgan."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Connecticut: Pollination of Greenhouse Tomatoes",
+        "url": "https://ipm.cahnr.uconn.edu/pollination-of-greenhouse-tomatoes/"
+      },
+      {
+        "nom": "University of Alaska Fairbanks Extension: Pollination & Fruit Development in Tomatoes",
+        "url": "https://www.uaf.edu/ces/publications/database/gardening/pollination-fruit-development-tomatoes.php"
+      },
+      {
+        "nom": "University of Maryland Extension: Problems with Pollination in High Tunnel Tomatoes",
+        "url": "https://extension.umd.edu/resource/problems-pollination-high-tunnel-tomatoes"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-gul-silkitish.jpg",
+      "alt": "Pomidor shingilidagi ochilgan sariq gullar",
+      "muallif": "Muffet",
+      "litsenziya": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomato_flower_blossom.jpg"
+    }
+  },
+  {
+    "id": "ildiz-bortma-nematoda",
+    "tur": "kasallik",
+    "sana": "15-dekabr, 2026",
+    "sarlavha": "Issiqxonada ildiz bo'rtma nematodasi: tup so'lisa, ildizida tugun bor-yo'qligini qarang",
+    "qisqa": "Pomidor va bodring ildizidagi tugunlar ko'zga ko'rinmas chuvalchang, nematoda belgisi. U ildizga kirgach, samarali davo yo'q, shuning uchun toza ko'chat, toza asbob va almashlab ekish muhim.",
+    "matn": [
+      "Bo'rtma nematoda (Meloidogyne) tuproqda yashaydigan mikroskopik chuvalchang. U ildizga kirib oziqlanadi, ildizda tugunlar paydo bo'ladi, o'simlik suv va ozuqani yomon oladi. Bu muammo O'zbekistonda ham bor: Andijon, Farg'ona va Toshkent olimlari 2026-yilda chop etgan tadqiqotda Farg'ona vodiysidagi pomidor va bodring ekinlari o'rganilgan, nematoda sabzavot hosiliga katta zarar yetkazishi yozilgan.",
+      "Nega hozir dolzarb: Shimoliy Karolina universitetiga ko'ra, nematoda 16°C atrofidagi sovuq tuproqda faol emas, 21-29°C da esa yaxshi rivojlanadi. Demak, dalada u qishda tinchiydi, isitiladigan issiqxona tuprog'ida esa zarar berishda davom etishi mumkin.",
+      "Belgilari (Shimoliy Karolina va Kvinslend qo'llanmalari asosida):",
+      [
+        "Tup o'sishdan orqada qoladi, barglari sarg'ayadi, so'liydi. Bu belgilar boshqa sabablardan ham bo'lishi mumkin.",
+        "Zararlangan tuplar ko'pincha bir joyda, to'da-to'da uchraydi.",
+        "Asosiy belgi ildizda: 1 mm dan 10 mm gacha tugunlar. Kuchli zararlansa, ildiz chirib ketadi.",
+        "Zararlangan ildizga fuzarioz kabi chirish kasalliklari ham osonroq yuqadi."
+      ],
+      "Nima qilish kerak:",
+      [
+        "Shubhali tupni ildizi bilan ehtiyotkorlik bilan kovlab oling va ildizini ko'ring. Aniq tashxis uchun tuproq va ildiz namunasini laboratoriyaga bering.",
+        "Faqat toza ko'chat va toza tuproq ishlating: nematoda yangi joyga ko'pincha shular bilan kiradi.",
+        "Asbob va poyabzaldagi tuproqni tozalang. Shimoliy Karolina qo'llanmasi asbobni 10% li uy oqartiruvchisi eritmasida yuvib, toza suvda chayib, quritishni tavsiya qiladi.",
+        "Hosil tugashi bilan ildizlarni tuproqdan to'liq yig'ib oling, keyin tuproqni 2-3 marta yumshating.",
+        "Bir joyga ketma-ket pomidor va bodring ekmang, ikkalasi ham nematodaga chidamsiz. Begona o'tlarni ham yo'qoting, nematoda ularda ham saqlanadi.",
+        "Nematodaga chidamli pomidor navi yoki duragayini so'rang (Mi geni bor navlar). Ular hamma nematoda turiga ham chidamli emas.",
+        "Tuproqqa chirigan kompost soling, bu foydali organizmlarni ko'paytiradi. Yozda bo'sh tuproqni shaffof plyonka ostida quyoshda qizdirish ham yordam beradi."
+      ],
+      "Shimoliy Karolina universiteti ogohlantiradi: nematoda ildizga kirib olgach, samarali davo yo'q, choralar ekishdan oldin ko'rilishi kerak va kamida ikkitasi birga qo'llansa, natija ishonchliroq. Farg'ona vodiysidagi tajribada ikki xil nematitsid ildizdagi tugunlarni sezilarli kamaytirgan, lekin bunday preparatlar zaharli. Ruxsat etilgan preparat, me'yor va kutish muddatini agronom yoki o'simliklarni himoya qilish mutaxassisi bilan aniqlang, ishlov paytida qo'lqop, niqob va himoya kiyimidan foydalaning."
+    ],
+    "manbalar": [
+      {
+        "nom": "Biodiversitas 27 (2), 2026: Farg'ona vodiysida pomidor va bodring nematodalari (Kambarov va b.)",
+        "url": "https://smujo.id/biodiv/article/view/25269"
+      },
+      {
+        "nom": "NC State Extension: Root-Knot Nematode of Tomato",
+        "url": "https://content.ces.ncsu.edu/root-knot-nematode-of-tomato"
+      },
+      {
+        "nom": "NC State Extension: Control of Root-Knot Nematodes in the Home Vegetable Garden",
+        "url": "https://content.ces.ncsu.edu/control-of-root-knot-nematodes-in-the-home-vegetable-garden"
+      },
+      {
+        "nom": "Business Queensland: Root-knot nematode",
+        "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/diseases/horticultural/root-knot-nematode"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/ildiz-bortma-nematoda.jpg",
+      "alt": "Pomidor ildizidagi bo'rtma nematoda keltirgan tugunlar",
+      "muallif": "Plant pests and diseases",
+      "litsenziya": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomato_(Solanum_lycopersicum)-_Root-knot_nematodes_-_38850656495.jpg"
+    }
+  },
+  {
     "id": "idish-tozalash",
     "tur": "layfxak",
     "sana": "14-dekabr, 2026",
