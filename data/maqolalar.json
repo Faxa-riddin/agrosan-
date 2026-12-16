@@ -1,5 +1,142 @@
 [
   {
+    "id": "kartoshka-tilim-chivin",
+    "tur": "layfxak",
+    "sana": "16-dekabr, 2026",
+    "sarlavha": "Ko'chat tuprog'ida chivin qurti bormi? Bir tilim xom kartoshka ko'rsatib beradi",
+    "qisqa": "Gultuvak va ko'chat ustida mayda qora chivin uchsa, uning qurti tuproqda ildiz yeyishi mumkin. Tuproqqa xom kartoshka tilimi qo'ying, qurtlar unga yig'iladi. Asosiy chora esa kamroq sug'orish.",
+    "matn": [
+      "Zamburug' chivini 3 mm atrofidagi mayda qora pashsha, nam tuproqli gultuvak va issiqxonada ko'payadi. Uchib yurgani o'simlikni yemaydi va odamni chaqmaydi. Zararni tuproqdagi qurti keltiradi: u asosan zamburug' va chirindi bilan oziqlanadi, lekin ko'payib ketsa, ildizni ham kemiradi. Kaliforniya va Kolorado universitetlariga ko'ra, bundan eng ko'p nihol va yosh ko'chat zarar ko'radi.",
+      "Nega hozir: Kolorado universiteti bu chivin kech kuz va qishda ko'proq ko'zga tashlanishini yozadi. Kun qisqa va salqin bo'lgani uchun o'simlik suvni kam oladi, sug'orish esa kamaytirilmasa, tuproq doim nam turadi.",
+      "Kartoshka bilan tekshirish:",
+      [
+        "Xom kartoshkani archib, 6 mm atrofida qalinlikda tilimlang.",
+        "Tilimni nam tuproq ustiga, kesilgan tomoni tuproqqa tegib turadigan qilib qo'ying yoki tuproqqa biroz botiring.",
+        "Kolorado qo'llanmasi 1-2 kunda, Viskonsin qo'llanmasi 3-4 kunda ko'tarib qarashni aytadi. Oq-shaffof, boshi qora mayda qurtlar ko'rinsa, tuproq zararlangan.",
+        "Qurt yig'ilgan tilimni tashlab, yangisini qo'ying. Shunda bir qism qurt ildizdan chalg'itib ham olinadi (Kaliforniya).",
+        "Ko'chat idishida bir tilimda 3-5 ta qurt chiqsa, Kolorado universiteti buni sezilarli zarar kutiladigan chegara deb hisoblaydi."
+      ],
+      "Ko'paymasligi uchun:",
+      [
+        "Eng muhimi namlik: sug'orishlar orasida tuproqning ustki 2,5 sm qatlami qurib tursin. Mayda nihol so'lib qolmasligini kuzatib boring.",
+        "Iloji bo'lsa, suvni idish tagidan bering, shunda tuproq usti quruq qoladi.",
+        "Tuproq ustiga 1-2,5 sm yirik qum yoki mayda shag'al soling: chivin tuxum qo'yishi qiyinlashadi (Viskonsin).",
+        "Turib qolgan suv va chirigan barglarni yig'ishtiring, chala chirigan kompostni ko'chat tuprog'iga qo'shmang.",
+        "Uchib yurganlarini sariq yopishqoq tuzoq bilan kuzating. Kolorado universiteti ogohlantiradi: tuzoqning o'zi chivinni sezilarli kamaytirmaydi."
+      ],
+      "Viskonsin qo'llanmasiga ko'ra, sug'orish o'zgartirilgach, natija ko'rinishiga 3-4 hafta ketishi mumkin. Kartoshka tilimi asosan tekshirish usuli, to'liq davo emas. O'simlik so'lishining boshqa sabablari ham ko'p, masalan ortiqcha suv va ildiz chirishi. Qurt juda ko'paysa, biologik vositalar (Bti bakteriyasi asosidagi) haqida mutaxassisdan so'rang."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Wisconsin Extension: Fungus Gnats on Houseplants",
+        "url": "https://hort.extension.wisc.edu/articles/fungus-gnats-on-houseplants"
+      },
+      {
+        "nom": "Colorado State University: Fungus gnats",
+        "url": "https://agsci.colostate.edu/agbio/ipm-pests/fungus-gnats"
+      },
+      {
+        "nom": "University of California IPM: Fungus Gnats",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/fungus-gnats/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kartoshka-tilim-chivin.jpg",
+      "alt": "Zamburug' chivini (Bradysia) yaqindan",
+      "muallif": "AfroBrazilian",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bradysia_sp._02.JPG"
+    }
+  },
+  {
+    "id": "pomidor-poya-ozagi",
+    "tur": "kasallik",
+    "sana": "16-dekabr, 2026",
+    "sarlavha": "Issiqxona pomidorida poya o'zagi chirishi: ortiqcha azot va nam havo xavfni oshiradi",
+    "qisqa": "Pomidor tupi so'lib, poyasida qoramtir yo'llar chiqsa, poyani uzunasiga kesib ko'ring. O'zagi qoraygan yoki ichi bo'sh bo'lsa, bu o'zak nekrozi bo'lishi mumkin. Davolaydigan dori yo'q.",
+    "matn": [
+      "Poya o'zagi nekrozini Pseudomonas turkumidagi tuproq bakteriyalari keltirib chiqaradi, eng ma'lumi Pseudomonas corrugata. Shimoliy Karolina universitetiga ko'ra, ular sog'lom to'qimaga qiyin kiradi va odatda yara orqali yuqadi. Kasallik asosan nam va o'simlik zo'riqadigan joyda, ya'ni issiqxona va plyonka ostida uchraydi.",
+      "Nega qishda ehtiyot bo'lish kerak: Shimoliy Karolina va Merilend universitetlari salqin va bulutli kunlar cho'zilishi, salqin kecha, nam havo va ortiqcha azotni xavf omili deb ko'rsatadi. AgroAtlas ma'lumotnomasi kunduzgi va kechki harorat keskin farq qilishini ham qo'shadi. Qishki issiqxonada bu sharoitlar birga kelishi oson. Bu kasallikning O'zbekistonda qancha tarqalgani haqida ochiq ma'lumot topmadik.",
+      "Belgilari:",
+      [
+        "Barglar sarg'ayadi, tupning yuqori novdalari so'liydi. Ko'pincha bu birinchi shingildagi meva yirik, lekin hali yashil paytda seziladi.",
+        "Poya va barg bandida to'q qo'ng'ir yoki qora cho'ziq yo'llar chiqadi, poya yorilishi mumkin.",
+        "Poya uzunasiga kesilsa, o'zagi qoraygan, kovak yoki bo'lma-bo'lma bo'lib qolgan bo'ladi.",
+        "Poyada ko'plab qo'shimcha ildizchalar o'sib chiqadi, poya shishgandek ko'rinadi.",
+        "Kasal tuplar ko'pincha issiqxonada tarqoq uchraydi."
+      ],
+      "Nima qilish kerak:",
+      [
+        "Azotli o'g'itni oshirib yubormang, ayniqsa tup yosh va kechalar salqin paytda. Me'yorni tuproq tahliliga qarab agronom bilan belgilang.",
+        "Issiqxonani shamollating, tuproqda suv turib qolmasin, ortiqcha sug'ormang, bargni ho'llamang.",
+        "Kunduzgi va kechki haroratni keskin o'zgartirmaslikka harakat qiling.",
+        "Bachki olish va bog'lashda tupni kamroq yaralang. Pichoq, qaychi, idish va qo'lni zararsizlantirib turing.",
+        "Kasal tupni olib chiqib yo'qoting, o'simlik qoldiqlari va begona o'tlarni tozalang.",
+        "Keyingi ekishga toza, sog'lom urug' oling: bakteriya urug' va qoldiqlarda saqlanishi mumkin."
+      ],
+      "Shimoliy Karolina universiteti bu kasallikka qarshi kimyoviy vosita ham, chidamli nav ham yo'qligini yozadi, shuning uchun bekorga dori sepib pul sarflamang. Yaxshi tomoni ham bor: tup o'sgan sari kasallik ko'pincha yengillashadi. Lekin poyaning pastki qismi kuchli zararlansa, tup qurib qolishi mumkin. So'lish bakterial rak, fuzarioz va boshqa kasalliklarda ham bo'ladi, aniq tashxis uchun poya namunasini laboratoriyaga yoki o'simliklarni himoya qilish mutaxassisiga ko'rsating."
+    ],
+    "manbalar": [
+      {
+        "nom": "NC State Extension: Tomato Pith Necrosis",
+        "url": "https://content.ces.ncsu.edu/tomato-pith-necrosis"
+      },
+      {
+        "nom": "University of Maryland Extension: Tomato Pith Necrosis",
+        "url": "https://extension.umd.edu/resource/tomato-pith-necrosis"
+      },
+      {
+        "nom": "AgroAtlas: Pseudomonas corrugata",
+        "url": "https://agroatlas.ru/en/content/diseases/Lycopersici/Lycopersici_Pseudomonas_corrugata/index.html"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-poya-ozagi.jpg",
+      "alt": "Issiqxonada o'sayotgan sog'lom pomidor va bodring tuplari",
+      "muallif": "Michael Garlick",
+      "litsenziya": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Swafield_Hall_Open_Day,_Tomato_and_cucumber_plants_in_the_greenhouse_-_geograph.org.uk_-_7806450.jpg"
+    }
+  },
+  {
+    "id": "nasldor-chorva-qqs",
+    "tur": "yangilik",
+    "sana": "16-dekabr, 2026",
+    "sarlavha": "Chetdan nasldor mol, qo'y va echki olib kirish 2029-yilgacha QQSdan ozod",
+    "qisqa": "Spot nashriga ko'ra, 11-dekabrda imzolangan 1205-son qonun nasldor chorva importiga QQS imtiyozini belgilagan. Pillachilik klasterlari ham ayrim soliqlardan ozod qilinadi.",
+    "matn": [
+      "Spot nashrining 15-dekabrdagi xabariga ko'ra, prezident 11-dekabrda ayrim tadbirkorlarga soliq imtiyozlari beradigan 1205-son qonunni imzolagan. Undagi ikki band qishloq xo'jaligiga bevosita tegishli.",
+      [
+        "Nasldor chorva: xorijdan nasldor qoramol, qo'y va echki olib kirish 2026-yil 1-iyundan 2029-yil 1-yanvargacha qo'shilgan qiymat solig'idan (QQS) ozod qilinadi.",
+        "Pillachilik: klasterlarning pilla yetishtirish va saqlash uchun ishlatiladigan bino-inshootlari mol-mulk solig'idan, ular egallagan yer esa yer solig'idan ozod etiladi. Xabarda bu imtiyoz 2029-yilgacha amal qilishi aytilgan."
+      ],
+      "Chorva bo'yicha imtiyoz mutlaqo yangi emas: Zamin.uz may oyida xuddi shu muddatlar chorvachilikni rivojlantirish haqidagi prezident farmonida belgilanganini yozgan edi. O'sha xabarga ko'ra, farmonda nasldor mollar ulushini 90 foizga yetkazish maqsad qilingan.",
+      "Fermer uchun muhim jihati: xabarlarda gap faqat nasldor mollar haqida ketmoqda, har qanday tirik mol haqida emas. Mol olib kirishni rejalashtirsangiz, qaysi hujjatlar naslni tasdiqlashini, veterinariya talablarini va boshqa to'lovlarni shartnoma tuzishdan oldin soliq va bojxona organlaridan aniqlab oling.",
+      "Eslatma: bu maqola matbuot xabarlari asosida tayyorlandi, qonunning to'liq matnini ko'rib chiqmadik. Qaror qabul qilishdan oldin rasmiy matnni lex.uz saytidan tekshiring."
+    ],
+    "manbalar": [
+      {
+        "nom": "Spot: Ayrim tadbirkorlar uchun soliq imtiyozlari joriy etiladi (15.12.2026)",
+        "url": "https://www.spot.uz/oz/2026/12/15/tax-exemption/"
+      },
+      {
+        "nom": "Zamin.uz: Import of Pedigree Cattle Exempted from VAT (21.05.2026)",
+        "url": "https://zamin.uz/en/economy/202568-import-of-pedigree-cattle-exempted-from-vat.html"
+      },
+      {
+        "nom": "AgroWorld Uzbekistan: Import of breeding cattle, sheep and goats will be exempt from VAT until 2029",
+        "url": "https://agroworld.uz/en/news/import-of-breeding-cattle-sheep-and-goats-will-be-exempt-from-vat-until-2029"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/nasldor-chorva-qqs.jpg",
+      "alt": "Fermadagi golshtin zotli sigir",
+      "muallif": "Hayden Soloviev",
+      "litsenziya": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Holstein_cow_walking_on_farm_in_La_Petite_Gaspesie_2025.jpg"
+    }
+  },
+  {
     "id": "pomidor-gul-silkitish",
     "tur": "layfxak",
     "sana": "15-dekabr, 2026",
