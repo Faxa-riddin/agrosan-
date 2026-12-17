@@ -1,5 +1,105 @@
 [
   {
+    "id": "kartoshka-yashillanish",
+    "tur": "layfxak",
+    "sana": "17-dekabr, 2026",
+    "sarlavha": "Kartoshkani yorug'da qoldirmang: yashil joyida achchiq solanin to'planishi mumkin",
+    "qisqa": "Kartoshka yorug'da tursa, po'sti yashillanadi va zaharli solanin ko'payishi mumkin. Chorasi bepul: qorong'i, salqin va havo aylanadigan joy.",
+    "matn": [
+      "Yashil rangni xlorofill beradi, uning o'zi zararsiz. Muammo shuki, yorug'lik solanin va shunga o'xshash zaharli moddalar hosil bo'lishini ham kuchaytiradi. Alyaska universiteti bu ikki jarayon alohida kechishini yozadi: yashil rang solanin miqdorini aniq ko'rsatmaydi, lekin ogohlantiruvchi belgi bo'la oladi. Achchiq ta'm esa solanin borligini bildiradi.",
+      "Farqi qancha: Oregon universiteti ma'lumotida yorug' tushmagan oddiy tuganakning bir kilogrammida 12-20 mg, yashillanganida 250-280 mg shunday modda ko'rsatilgan. Sotuvdagi kartoshkada u 200 mg dan kam bo'lishi kerak.",
+      "Qishda qanday saqlash kerak:",
+      [
+        "Yorug' tushmasin: yerto'la yoki omborda derazani to'sing, chiroqni keraksiz yoqib qo'ymang. Lampa yorug'i ham yashillantiradi.",
+        "Shaffof xalta yorug'ni o'tkazadi. Uyda oz miqdorni qisqa muddatga qog'oz xaltada yoki yopiq javonda saqlasa bo'ladi.",
+        "Uzoq saqlash uchun Oregon universiteti 5-8°C, Shimoliy Dakota universiteti 7-10°C atrofini tavsiya qiladi. Havo namligi 90% atrofida yoki undan yuqori, havo esa aylanib tursin.",
+        "Pechka va boshqa issiq joydan uzoq tuting: 20°C da kartoshka 5°C dagiga qaraganda kuchliroq yashillanadi.",
+        "Tuganakni urib, tilib yubormang: shikast ham solaninni ko'paytiradi."
+      ],
+      "Yashillanganini nima qilish kerak:",
+      [
+        "Faqat kichik joyi yashil bo'lsa, o'sha joyni kesib tashlang va po'stini arching: solanin asosan po'stda va uning ostida to'planadi.",
+        "Ko'p yashillangan, po'st ostidagi eti ham yashil yoki achchiq kartoshkani yemang.",
+        "O'simtasini ham yemang, pishirishdan oldin olib tashlang: solanin unda ayniqsa ko'p.",
+        "Qaynatish yoki qovurishga ishonmang. Solanin issiqqa chidamli, pishirish uni to'liq yo'qotmaydi."
+      ],
+      "Oq po'stli navlar tezroq yashillanadi. Qizil va qo'ng'ir po'stlisi ham yashillanadi, faqat ko'zga kamroq tashlanadi, shuning uchun po'stini ozgina tirnab ko'ring. Bahorda eksangiz, tup tagiga tuproq tortishni unutmang: yer ustiga chiqib qolgan tuganak dalaning o'zidayoq yashillanadi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Oregon State University Extension: Glycoalkaloids in Potato Tubers (EM 9407)",
+        "url": "https://extension.oregonstate.edu/catalog/pub/em-9407-glycoalkaloids-potato-tubers"
+      },
+      {
+        "nom": "University of Alaska Fairbanks: Green Potatoes Causes and Concerns",
+        "url": "https://uaf.edu/ces/publications/database/food/greening-of-potatoes.php"
+      },
+      {
+        "nom": "North Dakota State University: My Potatoes Turned Green, Now What?",
+        "url": "https://ndsu.edu/agriculture/node/5220"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kartoshka-yashillanish.jpg",
+      "alt": "Idishga solingan yangi kovlangan kartoshka tuganaklari",
+      "muallif": "Ruslan V. Albitsky aka pauk",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Potato_tubers_in_pail.jpg"
+    }
+  },
+  {
+    "id": "pomidor-ildiz-boyni",
+    "tur": "kasallik",
+    "sana": "17-dekabr, 2026",
+    "sarlavha": "Issiqxona pomidorida fuzarioz ildiz bo'yni chirishi: sovuq tuproq kasallikka qo'l keladi",
+    "qisqa": "Pastki barglar chetidan sarg'ayib, tup issiq paytda so'lsa, poyaning tuproqqa yaqin joyini va ildizini qarang. Quruq jigarrang yara bo'lsa, bu fuzarioz chirishi bo'lishi mumkin.",
+    "matn": [
+      "Kasallikni tuproqda yashaydigan Fusarium oxysporum f. sp. radicis-lycopersici zamburug'i qo'zg'atadi. Delaver universiteti nashriga ko'ra, u ko'proq issiqxonada uchraydi, dalada ham bo'lishi mumkin. Kaliforniya universiteti zamburug' tuproqda ko'p yil saqlanishini, issiqxonada sporasi havo orqali ham tarqalishini yozadi.",
+      "Nega hozir: Kaliforniya qo'llanmasida salqin tuproq bu kasallikka qulay sharoit deb ko'rsatilgan. Qishda yaxshi isitilmagan issiqxonada tuproq aynan shunday bo'ladi. Bu kasallikning O'zbekistonda qancha tarqalgani haqida aniq ma'lumot topmadik.",
+      "Belgilari:",
+      [
+        "Eng pastki, qari barglar chetidan sarg'ayadi, keyin quriydi.",
+        "Tup kunning issiq paytida so'lib, salqinda o'ziga kelishi mumkin. O'sishdan orqada qoladi, kuchli zararlansa quriydi.",
+        "Poyada tuproq yuzasidan yuqoriga qarab quruq, jigarrang yara ko'tariladi. Odatda balandligi 10-30 sm atrofida bo'ladi.",
+        "Tup sug'urib olinsa, ildizi chirigan, asosiy ildizida quruq jigarrang yaralar ko'rinadi.",
+        "Ba'zan poyadan qo'shimcha ildizchalar o'sib chiqadi."
+      ],
+      "Oddiy fuzarioz so'lishdan farqi: Yuta universiteti so'lishda poya ichidagi tomirlar qorayishini, lekin ildiz va ildiz bo'yni chirimasligini yozadi. Bu kasallikda esa aksincha, ildiz va poyaning pastki qismi chiriydi.",
+      "Nima qilish kerak:",
+      [
+        "Eng yaxshi chora chidamli nav. Urug' olayotganda aynan ildiz bo'yni chirishiga chidamlilikni so'rang: fuzarioz so'lishga chidamli nav bunga chidamli degani emas.",
+        "Chidamli payvandtagga ulangan ko'chat ham yordam beradi.",
+        "Faqat sog'lom ko'chat eking va ekayotganda ildizini yaralamang: zamburug' yaradan oson kiradi.",
+        "Ekinlar orasida issiqxona va jihozlarni zararsizlantiring. Asbob va texnikaga yopishgan tuproqni boshqa issiqxonaga olib o'tmang.",
+        "Kaliforniya qo'llanmasi issiqxonada bug'lab zararsizlantirilgan tuproqqa ekishni maslahat beradi. Delaver nashri esa kasallik sterillangan tuproqda ham ko'p uchrashini eslatadi, demak bug'lashning o'zi yetarli emas.",
+        "Tuproq kislotali bo'lsa va ammoniyli azot ko'p berilsa, xavf oshadi. Tuproqni tahlil qildirib, o'g'itni agronom bilan tanlang.",
+        "Almashlab ekishda dukkakli, karam, sabzi, piyoz va ayrim qovoqdoshlarga ehtiyot bo'ling: zamburug' ularga ham o'tishi mumkin."
+      ],
+      "Yuta universiteti bu kasallikka qarshi choralar cheklanganini yozadi, shuning uchun asosiy kuchni oldini olishga qarating. Delaver nashriga ko'ra, Trichoderma harzianum asosidagi biologik vositalar kasallikni qisman bosadi, lekin to'liq davo emas. Qaysi vosita ro'yxatdan o'tgani va me'yorini mutaxassisdan so'rang. So'lish bakterial rak, poya o'zagi chirishi va nematodada ham bo'ladi, aniq tashxis uchun ildizi bilan olingan tupni laboratoriyaga ko'rsating."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of California IPM: Fusarium Crown and Root Rot (Tomato)",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/Fusarium-Crown-and-Root-Rot"
+      },
+      {
+        "nom": "Utah State University Extension: Fusarium Diseases in Tomato (30.11.2026)",
+        "url": "https://extension.usu.edu/planthealth/newsletter/2026-fall/fusarium-diseases-in-tomato"
+      },
+      {
+        "nom": "University of Delaware: Fusarium Crown and Root Rot in Tomato",
+        "url": "https://sites.udel.edu/weeklycropupdate/?p=8103"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-ildiz-boyni.jpg",
+      "alt": "Issiqxonada o'sayotgan sog'lom pomidor tuplari, poyalarining pastki qismi ko'rinib turibdi",
+      "muallif": "Petro Stelte",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cherry-Tomatoes-Greenhouse-Sitia-Crete-Greece-8.jpg"
+    }
+  },
+  {
     "id": "kartoshka-tilim-chivin",
     "tur": "layfxak",
     "sana": "16-dekabr, 2026",
