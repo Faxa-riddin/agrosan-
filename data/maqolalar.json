@@ -1,5 +1,84 @@
 [
   {
+    "id": "kochat-tuproq-pech",
+    "tur": "layfxak",
+    "sana": "18-dekabr, 2026",
+    "sarlavha": "Ko'chat uchun bog' tuprog'ini pechda zararsizlantiring: 82°C da 30 daqiqa",
+    "qisqa": "Bog' tuprog'i yoki kompostni ko'chat aralashmasiga qo'shmoqchi bo'lsangiz, avval uni pechda qizdiring. Bu ko'chatni qora oyoqcha qo'zg'atuvchilari va begona o't urug'idan asrashga yordam beradi.",
+    "matn": [
+      "Qish oxirida pomidor, qalampir va bodring ko'chatiga urug' sepiladi. Oregon shtat universiteti maslahatiga ko'ra, oddiy bog' tuprog'i zich bo'ladi, unda begona o't urug'i ko'p va u zararsizlantirilmagan, shuning uchun ko'chat kasallanib nobud bo'lishi mumkin.",
+      "Pensilvaniya shtat universiteti ko'chatning qora oyoqcha kasalligini asosan Pythium, ba'zan Fusarium va Rhizoctonia zamburug'lari qo'zg'atishini yozadi. Urug' unmay chirishi yoki ko'chat tuproq yuzasidan sal pastdan chirib yiqilishi mumkin. Ortiqcha nam, zich ekilgan idish va unib chiqqungacha sovuq tuproq (20°C dan past) bunga qulay.",
+      "Oz miqdordagi tuproqni pechda qanday zararsizlantirish (Oregon universiteti tartibi):",
+      [
+        "Tuproq yoki kompostni ozgina namlang.",
+        "Issiqqa chidamli idishga solib, qopqoq yoki folga bilan yoping.",
+        "Pechni taxminan 120°C (250°F) ga qo'ying.",
+        "Tuproq ichiga oshxona termometrini qo'yib, haroratini kuzating.",
+        "Tuproq 82°C (180°F) ga yetgach, shu haroratda 30 daqiqa ushlang.",
+        "Ortiqcha qizdirmang: bu tuproq tuzilishini buzadi."
+      ],
+      "Pensilvaniya universiteti ham tuproqni taxminan 82°C da 30 daqiqa ushlashni tavsiya qiladi. U do'kondagi tayyor tuproqsiz aralashmalarda odatda bu zamburug'lar bo'lmasligini, ularni qizdirish shart emasligini ham eslatadi.",
+      "Oregon universiteti ko'chat aralashmasi uchun oddiy nisbat beradi: uchdan bir qism zararsizlantirilgan tuproq yoki kompost, uchdan bir qism qum, vermikulit yoki perlit, uchdan bir qism torf yoki kokos tolasi.",
+      "Tuproq toza bo'lsa-yu idish iflos bo'lsa, foydasi kam. Ikkala universitet ham idish va asbobni toza tutishni, ko'chat idishini iflos pol yoki stolga qo'ymaslikni maslahat beradi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Oregon State University Extension: Make your own seed-starting mix for winter prep",
+        "url": "https://extension.oregonstate.edu/news/make-your-own-seed-starting-mix-winter-prep"
+      },
+      {
+        "nom": "Penn State Extension: Damping Off",
+        "url": "https://extension.psu.edu/damping-off"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kochat-tuproq-pech.jpg",
+      "alt": "Kassetalarda o'sayotgan yosh ko'chatlar, tuproq ko'rinib turibdi",
+      "muallif": "Pascal Kings",
+      "litsenziya": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Plants_in_seed_tray_2.jpg"
+    }
+  },
+  {
+    "id": "salat-soxta-unshudring",
+    "tur": "kasallik",
+    "sana": "18-dekabr, 2026",
+    "sarlavha": "Issiqxona salatida soxta un-shudring: barg ustida sariq dog', ostida oq g'ubor",
+    "qisqa": "Salat bargida burchakli och yashil yoki sariq dog'lar paydo bo'lib, ularning orqa tomonida oq paxtasimon g'ubor bo'lsa, bu soxta un-shudring belgisi. Kasallik salqin va nam sharoitda, barg ho'l turganda yuqadi.",
+    "matn": [
+      "Kasallikni Bremia lactucae qo'zg'atadi. Kaliforniya universiteti IPM qo'llanmasiga ko'ra, u faqat salqin va nam sharoitda, barg yuzasida nam bo'lganda yuqadi va belgi beradi. Sporalari nam paytda shamol bilan tarqaladi, qo'zg'atuvchi tuproqda yashamaydi deb hisoblanadi.",
+      "Nega hozir: qishda yaxshi shamollatilmagan issiqxonada havo salqin va nam bo'ladi, barglarda tomchi uzoq turadi. Bu kasallikning O'zbekistonda qancha tarqalgani haqida aniq ma'lumot topmadik, shuning uchun tashxisni mutaxassis bilan tasdiqlang.",
+      "Belgilari:",
+      [
+        "Barg ustida och yashil yoki sariq, tomirlar bilan chegaralangan burchakli dog'lar paydo bo'ladi.",
+        "Shu dog'larning barg ostidagi tomonida oq, paxtasimon g'ubor ko'rinadi.",
+        "Keyin dog'lar qo'ng'ir tusga kirib quriydi. Avval pastki, qari barglar zararlanadi, kuchli zararlangan barg nobud bo'ladi.",
+        "Ko'chatning urug'palla bargi zararlansa, ko'chat butunlay nobud bo'lishi mumkin."
+      ],
+      "Nima qilish kerak:",
+      [
+        "Eng samarali chora chidamli nav. Lekin qo'zg'atuvchining yangi irqlari paydo bo'lib turadi, shuning uchun chidamlilik vaqt o'tib susayishi mumkin.",
+        "Tomchilatib sug'orish kabi bargni ho'llamaydigan usullar kasallikni kamaytirishi mumkin, lekin qulay sharoitda uni to'liq to'xtatmaydi.",
+        "Ko'chatni kasallikdan asrang: zararlangan ko'chat kasallikni yangi joyga olib o'tadi.",
+        "Fungitsidlar asosan himoya qiluvchi, ya'ni kasallik boshlanishidan oldin ishlatilganda yaxshi ta'sir qiladi. Qo'llanmaga ko'ra, mis preparatlari bu kasallikka qarshi faqat qisman samarali."
+      ],
+      "Qaysi preparat O'zbekistonda ro'yxatdan o'tgani va uning me'yorini agronom yoki o'simliklarni himoya qilish mutaxassisi bilan aniqlang. Ko'kat tez uziladigan ekin, shuning uchun preparat yorlig'idagi hosil yig'ishgacha kutish muddatiga albatta rioya qiling. Ishlov berganda qo'lqop, niqob va himoya kiyimini kiying."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM Pest Management Guidelines: Lettuce, Downy Mildew",
+        "url": "https://ipm.ucanr.edu/agriculture/lettuce/downy-mildew/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/salat-soxta-unshudring.jpg",
+      "alt": "Issiqxonada kassetada o'sayotgan yosh salat ko'chatlari",
+      "muallif": "Dwight Sipler from Stow, MA, USA",
+      "litsenziya": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lettuce_in_the_greenhouse_(5596426676).jpg"
+    }
+  },
+  {
     "id": "kartoshka-yashillanish",
     "tur": "layfxak",
     "sana": "17-dekabr, 2026",
