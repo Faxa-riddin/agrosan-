@@ -1,5 +1,93 @@
 [
   {
+    "id": "issiqxona-tomida-qor",
+    "tur": "layfxak",
+    "sana": "19-dekabr, 2026",
+    "sarlavha": "Issiqxona tomidagi qorni yog'ayotgan paytdayoq tushiring: ho'l qor juda og'ir",
+    "qisqa": "Plyonkali issiqxona qor og'irligidan egilib qolishi mumkin. Qorni kutmasdan, ikki tomondan teng va plyonkani qirmasdan tushirish usullari.",
+    "matn": [
+      "Qish qorli kelsa, plyonkali issiqxonaning eng katta xavfi qor og'irligidir. Vermont universiteti hisobiga ko'ra, ho'l qorning 8–10 sm qatlami 2,5 sm yomg'ir suviga teng keladi. Bu har kvadrat metrga taxminan 25 kg yuk degani: 7,6×29 metrli issiqxona tomida qariyb 6 tonna bo'ladi.",
+      "AQSh universitetlari tavsiyalari asosida qisqa qoidalar:",
+      [
+        "Qor to'xtashini kutmang. Illinoys universiteti 3–5 sm qor odatda zarar qilmasligini, undan ko'pi esa xavfli bo'lishini yozadi va qorni yog'ayotgan paytdayoq tushirib turishni maslahat beradi.",
+        "Isitiladigan issiqxonada qor yog'ayotganda ichkari issiqroq tutilsa, qor tomda erib sirpanadi. Vermont universiteti termostatni 21°C va undan yuqori qo'yishni tavsiya qiladi.",
+        "Qorni o'rtadan boshlab, ikki tomondan navbat bilan teng tushiring. Faqat bir tomon tozalansa, karkas qovurg'alari bir tomonga qiyshayadi.",
+        "Uzun arqonni tom ustidan o'tkazib, ikki kishi ikki tomondan oldinga-orqaga yurgizsa, tepadagi qor sirpanib tushadi.",
+        "Ichkaridan uchiga yumshoq mato yoki gilam bo'lagi o'ralgan tayoq yoki yumshoq supurgi bilan plyonkani ohista turting: plyonka silkinib, qor tushadi. Qattiq asbob bilan qirmang: plyonka teshilishi yoki tirnalishi mumkin, tirnalgan plyonkadan qor keyin yomon sirpanadi.",
+        "Kuchli qor kutilsa, har ikkinchi qovurg'a tagiga vaqtincha tirgak qo'ying. Missuri universiteti tirgak tuproqqa botib ketmasligi uchun tagiga beton blok qo'yishni yozadi.",
+        "Issiqxona yon devori va burchaklari yonidan uskuna va narsalarni oldinroq olib qo'ying."
+      ],
+      "Agar qorni tushirishning iloji bo'lmasa va karkas egilayotgan bo'lsa, Missuri universiteti oxirgi chora sifatida plyonkani ichkaridan kesib, qorni ichkariga tushirishni yozadi: plyonka yaroqsiz bo'ladi, lekin temir karkas saqlanib qoladi.",
+      "Kelajak uchun: Missuri universiteti ma'lumotiga ko'ra, uchli (gotik) tomli issiqxonadan qor yumaloq tomlisiga qaraganda yaxshiroq tushadi, qovurg'alar orasi 1,2 metr bo'lsa, 1,8 metrlikdan ancha mustahkam bo'ladi."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Vermont Extension: Prevent Greenhouse Collapse",
+        "url": "https://uvm.edu/vtvegandberry/factsheets/PreventGreenhouseCollapse.html"
+      },
+      {
+        "nom": "University of Missouri IPM: Snow Removal From High Tunnels",
+        "url": "https://ipm.missouri.edu/MPG/2011/3/Snow-Removal-From-High-Tunnels/"
+      },
+      {
+        "nom": "University of Illinois Extension: Be diligent in snow and ice removal on high tunnels",
+        "url": "https://extension.illinois.edu/blogs/commercial-fruit-and-vegetable-growers/2025-01-23-be-diligent-snow-and-ice-removal-high"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/issiqxona-tomida-qor.jpg",
+      "alt": "Tomi va atrofi qor bilan qoplangan kichik issiqxona",
+      "muallif": "Dave Pickersgill",
+      "litsenziya": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Greenhouse_in_the_snow_-_geograph.org.uk_-_4291625.jpg"
+    }
+  },
+  {
+    "id": "pomidor-bakterial-dog",
+    "tur": "kasallik",
+    "sana": "19-dekabr, 2026",
+    "sarlavha": "Issiqxona pomidorida bakterial dog'lanish: barg va mevada mayda qora nuqtalar",
+    "qisqa": "Salqin va nam issiqxonada pomidor bargi va mevasida mayda qora dog'lar paydo bo'lsa, bu bakterial dog'lanish bo'lishi mumkin. Belgilari va oldini olish choralari.",
+    "matn": [
+      "Pomidorning bakterial dog'lanishini (bakterial speck) Pseudomonas syringae pv. tomato bakteriyasi qo'zg'atadi. Kaliforniya universiteti (UC IPM) ma'lumotiga ko'ra, kasallik salqin va nam havoda rivojlanadi, issiq kunlarda esa to'xtaydi. Viskonsin universiteti qulay haroratni 17–24°C deb ko'rsatadi. Qishda issiqxona salqin va nam bo'lsa, pomidorni tekshirib turish kerak.",
+      "Belgilari:",
+      [
+        "Bargda 3–6 mm li mayda qora dog'lar, ko'pincha barg ostida yaqqolroq ko'rinadi. Dog' eskirgach atrofida sariq hoshiya paydo bo'lishi mumkin.",
+        "Dog'lar barg chetida ko'p bo'lsa, barg cheti quriydi. Poyada ham qo'ng'ir-qora dog'lar bo'lishi mumkin.",
+        "Mevada igna uchidek, 3 mm gacha bo'lgan mayda, biroz bo'rtgan qora nuqtalar. Ular sayoz, faqat po'stda bo'ladi.",
+        "Bakterial dog' (bakterial spot) va ba'zi viruslar ham shunga o'xshash belgi beradi. Aniqlash uchun laboratoriya tahlili kerak bo'lishi mumkin."
+      ],
+      "Qanday tarqaladi: bakteriya urug' yoki zararlangan ko'chat bilan kiradi, tomchi suv sachrashi, qo'l va asbob orqali o'simlikdan o'simlikka o'tadi. U o'simlik qoldig'ida, tuproqda, yog'och qoziq va so'rilarda qishlab qoladi.",
+      "Nima qilish kerak (UC IPM va Viskonsin universiteti tavsiyalari):",
+      [
+        "Tepadan yomg'irlatib sug'ormang. Suvni tomchilatib yoki tup tagiga bering, barg ho'l bo'lmasin.",
+        "O'simliklar orasida faqat barglar quruq bo'lganda ishlang.",
+        "Qaychi va pichoqni 70% li spirt yoki 10% li oqartiruvchi eritmada zararsizlantirib turing.",
+        "Davosi yo'q. Dog'li barglarni kesib tashlash deyarli foyda bermaydi va kasallikni tarqatishi ham mumkin. Dog'siz mevani terib olish mumkin, dog'li mevani esa iste'mol qilmang.",
+        "Keyingi ekin uchun sog'lom, ishonchli urug' va ko'chat oling. Urug' zararlangan bo'lishi mumkin bo'lsa, issiq suvda zararsizlantirish tavsiya qilinadi.",
+        "Mavsum oxirida o'simlik qoldiqlarini yig'ib, ko'mib yoki yaxshi qiziydigan kompostga solib yo'qoting va keyingi mavsum shu joyga yana pomidor ekmang."
+      ],
+      "Mis saqlovchi preparatlar faqat himoya qiladi, kasal joyni davolamaydi: ular belgilar chiqishidan oldin qo'llanadi, salqin va nam davrda 10–14 kunda takrorlanadi. UC IPM ma'lumotiga ko'ra, ular kasallikni qisman to'xtatadi va bakteriyaning misga chidamliligi keng tarqalgan. Preparat va me'yorni yorlig'iga qarab, mutaxassis bilan aniqlang. Ishlov berishda qo'lqop, niqob va ko'zoynak taqing."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM: Bacterial Speck of Tomato",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/bacterial-speck/"
+      },
+      {
+        "nom": "University of Wisconsin–Madison Extension: Bacterial Speck of Tomato",
+        "url": "https://hort.extension.wisc.edu/articles/bacterial-speck/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-bakterial-dog.jpg",
+      "alt": "Bakterial dog'lanish: yashil pomidor mevasida mayda qora nuqtalar",
+      "muallif": "Chris Smart, NYSAES, Geneva NY",
+      "litsenziya": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Smart-tomato-speck.JPG"
+    }
+  },
+  {
     "id": "kochat-tuproq-pech",
     "tur": "layfxak",
     "sana": "18-dekabr, 2026",
