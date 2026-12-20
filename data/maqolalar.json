@@ -1,5 +1,108 @@
 [
   {
+    "id": "bodring-antraknoz",
+    "tur": "kasallik",
+    "sana": "20-dekabr, 2026",
+    "sarlavha": "Issiqxona bodringida antraknoz: bargda dumaloq qo'ng'ir dog', mevada botiq yara",
+    "qisqa": "Bodring bargida dumaloq qo'ng'ir dog'lar, mevasida botiq va suvli yaralar paydo bo'lsa, bu antraknoz bo'lishi mumkin. Belgilari, qanday tarqalishi va oldini olish choralari.",
+    "matn": [
+      "Bodring antraknozini Colletotrichum orbiculare zamburug'i qo'zg'atadi. Toshkent davlat agrar universiteti (TDAU) olimlarining 2025-yilgi sharhida antraknoz bodringning asosiy zamburug' kasalliklari qatorida ko'rsatilgan: u bodring bilan birga tarvuz, qovun va qovoqni ham zararlaydi va ayrim sharoitda hosilning 60 foizigacha yo'qotilishiga olib kelishi mumkin. Shimoliy Karolina universiteti (NC State) ma'lumotiga ko'ra, kasallik rivojlanishi uchun iliq va nam havo, tez-tez ho'llanish kerak. Shuning uchun issiqxonada havo nam bo'lib, barglar uzoq ho'l tursa, bodringni tekshirib turing.",
+      "Belgilari:",
+      [
+        "Bargdagi dog' avval suvli bo'lib boshlanadi, keyin kattalashib, 0,6–1,3 sm li dumaloqqa yaqin qo'ng'ir dog'ga aylanadi. TDAU sharhiga ko'ra, dog' atrofida sariq halqa ko'rinishi mumkin.",
+        "Yosh barglar qiyshayib qoladi, dog' ko'p bo'lsa butun barg quriydi.",
+        "Barg bandi va poyadagi yaralar sayoz, cho'ziq va och qo'ng'ir-sarg'ish bo'ladi.",
+        "Mevada dumaloq, botiq, suvli dog'lar paydo bo'ladi. Nam havoda ularda pushti rangli spora to'plami ko'rinadi.",
+        "NC State ta'kidlashicha, antraknozni burchakli dog'lanish, soxta un-shudring va alternarioz bilan adashtirish oson. Aniq bilish uchun o'simlik himoyasi mutaxassisi yoki laboratoriyaga ko'rsating."
+      ],
+      "Qanday tarqaladi: zamburug' urug' bilan yuqishi mumkin va ko'pincha birinchi kasallik manbai shu bo'ladi. U mos o'simlik bo'lmasa ham 2 yilgacha yashay oladi. Sporalar suv bilan tarqaladi: tomchi sachrashi, sug'orish suvi, shuningdek barglar ho'l paytida ishlagan odam va asbob orqali.",
+      "Nima qilish kerak (NC State va TDAU tavsiyalari):",
+      [
+        "Sog'lom, ishonchli urug' va ko'chat oling. Urug'ni ekishdan oldin dorilash tavsiya qilinadi.",
+        "Barglar ho'l bo'lganda o'simliklar orasida ishlamang.",
+        "Tepadan sug'ormang. Agar bunga to'g'ri kelsa, ertalab sug'oring, shunda barglar kechgacha quriydi.",
+        "Kasallangan barg va o'simlik qismlarini issiqxonadan chiqarib, yo'q qiling.",
+        "Bodringni kamida 1 yil, yaxshisi 2–3 yil poliz ekinlari (bodring, qovun, tarvuz, qovoq) bo'lmagan ekin bilan almashlab eking.",
+        "Imkon bo'lsa, antraknozga chidamli nav tanlang. NC State ma'lumotiga ko'ra, bu chidamlilik to'liq emas, shuning uchun boshqa choralar ham kerak."
+      ],
+      "TDAU sharhida kasallik belgilari chiqqanda Abiga-Pik, Oksixom, Ridomil Gold kabi preparatlar bilan ishlov berish tilga olingan, lekin fungitsidlarning samarasi kasallik kuchli tarqalganda cheklangani ham aytilgan. Preparat O'zbekistonda bodring uchun ruxsat etilganini, me'yori va kutish muddatini yorlig'idan va o'simlik himoyasi mutaxassisidan aniqlang. Ishlov berishda qo'lqop, niqob va ko'zoynak taqing."
+    ],
+    "manbalar": [
+      {
+        "nom": "NC State Extension: Anthracnose of Cucurbits",
+        "url": "https://content.ces.ncsu.edu/anthracnose-of-cucurbits"
+      },
+      {
+        "nom": "B. Sodiqov, D. Normatova (TDAU): Bodring zamburug' kasalliklari va ularni nazorat qilish (sharh), 2025",
+        "url": "https://inscience.uz/index.php/socinov/article/view/6410"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/bodring-antraknoz.jpg",
+      "alt": "Antraknoz (Colletotrichum orbiculare): poliz mevasi po'stida botiq, halqasimon qo'ng'ir dog'lar",
+      "muallif": "David B. Langston, University of Georgia, Bugwood.org",
+      "litsenziya": "CC BY 3.0 us",
+      "url": "https://commons.wikimedia.org/wiki/File:Colletotrichum_orbiculare_1.jpg"
+    }
+  },
+  {
+    "id": "qogoz-kochat-tuvak",
+    "tur": "layfxak",
+    "sana": "20-dekabr, 2026",
+    "sarlavha": "Ko'chat tuvagini gazetadan yasang: tuvagi bilan ekiladi, ildiz bezovta bo'lmaydi",
+    "qisqa": "Bahorgi ko'chat uchun plastik stakan sotib olish shart emas. Eski gazeta yoki tualet qog'ozi o'ramidan bepul tuvakcha yasab, ko'chatni tuvagi bilan birga eksa bo'ladi.",
+    "matn": [
+      "Bahorgi ko'chat uchun urug' sepish vaqti yaqinlashmoqda. Hozirdan eski gazeta va tualet qog'ozi o'ramlarini yig'ib qo'ysangiz, tuvakcha uchun pul sarflamaysiz. Ayova shtat universiteti (Iowa State) ma'lumotiga ko'ra, qog'oz tuvakcha torf tuvak kabi ishlatiladi: ko'chat chiniqtirilgach, uni qog'ozi bilan birga ekish mumkin, qog'oz tuproqda chirib ketadi.",
+      "Dumaloq gazeta tuvak (Meyn universiteti va NC State usuli):",
+      [
+        "Kerak bo'ladi: gazeta, oddiy konserva bankasi, qog'oz yopishqoq lenta, suv o'tkazmaydigan patnis va ko'chat tuprog'i.",
+        "Gazetani 4 qavat qilib, taxminan 10 sm enli, iloji boricha uzun tasmalarga kesing.",
+        "Tasmani banka atrofiga o'rang, banka tagidan 5 sm chamasi ortiqcha qoldiring.",
+        "Ortiqcha qismini banka tagiga bukib, bankani qattiq joyga urib, tuvak tagini tekislang.",
+        "Bankani sug'urib oling va tuvakni lenta bilan mahkamlang.",
+        "NC State rangli rasmli sahifadan ko'ra ko'proq matnli, oq-qora bo'yoqli gazeta sahifasini tanlashni maslahat beradi."
+      ],
+      "Tualet qog'ozi o'ramidan (Jorjiya universiteti, UGA):",
+      [
+        "Tualet qog'ozi o'ramini teng ikkiga, qog'oz sochiq o'ramini esa 10–13 sm li bo'laklarga kesing.",
+        "Bir uchidan 2,5–4 sm chuqurlikda, taxminan 1,3 sm oraliqda kesiklar qilib, ularni ichkariga bukib tag hosil qiling.",
+        "Tuvakchalarni patnisga zich tering. Yiqilib ketsa, hammasini birga ip bilan aylantirib bog'lang.",
+        "UGA ma'lumotiga ko'ra, bunday tuvakcha bodring, loviya, makkajo'xori kabi yirik urug'lilar uchun ham qulay: tuvagi bilan ekilgani uchun ildiz bezovta bo'lmaydi."
+      ],
+      "Muhim:",
+      [
+        "Qog'oz tuvakchalarni albatta suv o'tkazmaydigan patnisga qo'ying: Meyn universiteti ogohlantirishicha, ko'chat ekishga tayyor bo'lguncha ularning tagi chiriy boshlaydi.",
+        "Tuproqni har kuni tekshiring: u nam tursin, lekin botqoq bo'lmasin (NC State, UGA).",
+        "Yopishqoq lenta chirimaydi, shuning uchun ko'chatni ekishdan oldin uni olib tashlang (NC State)."
+      ]
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Maine Extension: Newspaper Pots for Seedlings (Bulletin #2763)",
+        "url": "https://extension.umaine.edu/publications/2763e/"
+      },
+      {
+        "nom": "NC State, Natural Learning Initiative: Making Newspaper Seedling Pots",
+        "url": "https://naturalearning.org/download/18612"
+      },
+      {
+        "nom": "UGA Cooperative Extension: Reuse Your Trash To Start Seeds",
+        "url": "https://site.extension.uga.edu/paulding/2021/03/reuse-your-trash-to-start-seeds/"
+      },
+      {
+        "nom": "Iowa State University Extension: Containers for Starting Seeds",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/containers-starting-seeds"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/qogoz-kochat-tuvak.jpg",
+      "alt": "Tualet qog'ozi o'ramidan yasalgan tuvakchalarda o'sayotgan ko'chatlar",
+      "muallif": "Stacie / girlingearstudio",
+      "litsenziya": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Toilet_paper_seedlings_cup_3.jpg"
+    }
+  },
+  {
     "id": "issiqxona-tomida-qor",
     "tur": "layfxak",
     "sana": "19-dekabr, 2026",
