@@ -1,5 +1,98 @@
 [
   {
+    "id": "salat-oq-chirish",
+    "tur": "kasallik",
+    "sana": "21-dekabr, 2026",
+    "sarlavha": "Salatda oq chirish (sklerotiniya): pastki barglar so'lib, tup yerga yotib qoladi",
+    "qisqa": "Salatning pastki barglari so'lib, tupi to'satdan yiqilsa va ildiz bo'g'zida oq paxtasimon mog'or ko'rinsa, bu oq chirish bo'lishi mumkin. Belgilari, sababi va oldini olish choralari.",
+    "matn": [
+      "Salatda oq chirishni (inglizcha \"lettuce drop\") Sclerotinia sclerotiorum va Sclerotinia minor zamburug'lari qo'zg'atadi. Shimoliy Karolina universiteti (NC State) va Yuta shtat universiteti (USU) ma'lumotiga ko'ra, kasallik salqin va nam havoni, ho'l tuproqni yaxshi ko'radi. Qishda issiqxonada yoki plyonka ostida salat yetishtirsangiz va tuproq doim nam tursa, tuplarni tekshirib turing.",
+      "Belgilari:",
+      [
+        "Avval tashqi, pastki barglar so'liydi va yerga yotib qoladi, ichki barglar esa hali yashil turadi (USU).",
+        "USU ma'lumotiga ko'ra, salqin havo va ho'l tuproqda kasal tup 2 kun ichida butunlay yiqilib tushishi mumkin.",
+        "Ildiz bo'g'zi va pastki poya qo'ng'ir, yumshoq bo'lib chiriydi (Kaliforniya universiteti, UC IPM).",
+        "Nam sharoitda chirigan joyda oq paxtasimon mog'or, unda esa qattiq qora donachalar (sklerotsiylar) paydo bo'ladi. S. minor donachalari 3 mm gacha, S. sclerotiorum donachalari kattaroq: taxminan 0,6–1,3 sm (UC IPM).",
+        "S. sclerotiorum havodagi sporalar orqali yuqoridagi barglarni ham zararlab, suvli yumshoq chirish qilishi mumkin (UC IPM, NC State)."
+      ],
+      "Qanday tarqaladi: zamburug' tuproqda qattiq qora donachalar shaklida saqlanadi. UC IPM ma'lumotiga ko'ra, ular mos o'simlik bo'lmasa ham 2–3 yil yashay oladi. S. sclerotiorum donachalaridan kichik qo'ziqorinchalar o'sib chiqib, havoga spora chiqaradi. USU ta'kidlashicha, kasallik ildiz yoki yerga tegib yotgan barg orqali yuqadi, chirigan qoldiqlarda ham saqlanadi.",
+      "Nima qilish kerak (UC IPM, NC State va USU tavsiyalari):",
+      [
+        "Tuproqni ortiqcha ho'llamang. Sug'orishni ehtiyotkor qiling, tuproq ustini iloji boricha quruq saqlang.",
+        "Imkon bo'lsa, tomchilatib sug'oring: NC State va USU tuproq ostidan tomchilatib sug'orishni tavsiya qiladi, shunda tuproqning ustki qatlami quruq qoladi.",
+        "Suv to'planib qolmasin: yerni tekislang, zovur va suv chiqishini ta'minlang, pushtani balandroq qiling (UC IPM).",
+        "Kasal tuplarni topishingiz bilan ildizi va atrofidagi oq mog'ori bilan birga yig'ib, chiqarib tashlang. Bu tuproqdagi kasallik manbasini kamaytiradi (UC IPM).",
+        "Chuqur shudgorlash donachalarni tuproq yuzasidan pastga tushiradi (UC IPM, NC State).",
+        "Almashlab ekishda ehtiyot bo'ling: zamburug' ko'p ekinni zararlaydi, jumladan loviya, pomidor, qalampir, gulkaram va selderey (UC IPM). Shuning uchun almashlab ekishning foydasi cheklangan. NC State ma'lumotiga ko'ra, makkajo'xori, bug'doy va jo'xori kabi boshoqli ekinlar kamroq zararlanadi."
+      ],
+      "Fungitsidlar haqida: UC IPM va NC State fungitsidni kasallik ko'rinmasdan oldin, S. minor uchun yosh tup davrida, S. sclerotiorum uchun esa tup barg yozganda boshlashni aytadi. Ammo bu tavsiyalar AQSh uchun. Preparat O'zbekistonda salat uchun ruxsat etilganini, me'yori va kutish muddatini yorlig'idan va o'simlik himoyasi mutaxassisidan aniqlang. Ishlov berishda qo'lqop, niqob va ko'zoynak taqing. Kasallikni boshqa chirishlardan aniq ajratish uchun namunani mutaxassisga ko'rsating."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM (University of California): Lettuce Drop",
+        "url": "https://ipm.ucanr.edu/agriculture/lettuce/lettuce-drop/"
+      },
+      {
+        "nom": "NC State Extension: Lettuce Drop",
+        "url": "https://content.ces.ncsu.edu/lettuce-drop"
+      },
+      {
+        "nom": "Utah State University Extension: Drop (Sclerotinia Rot)",
+        "url": "https://extension.usu.edu/vegetableguide/leafy-greens/drop"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/salat-oq-chirish.jpg",
+      "alt": "Sclerotinia sclerotiorum: o'simlik poyasidagi oq paxtasimon mog'or",
+      "muallif": "Jymm",
+      "litsenziya": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Sclerotinia_sclerotiorum.jpg"
+    }
+  },
+  {
+    "id": "kochat-urug-vaqti",
+    "tur": "layfxak",
+    "sana": "21-dekabr, 2026",
+    "sarlavha": "Ko'chat urug'ini erta sepmang: pomidorga 6 hafta, qalampirga 8 hafta yetarli",
+    "qisqa": "Ko'chat urug'ini juda erta seksangiz, ko'chat cho'zilib, ildizi idishga sig'may qoladi. Ekish kunidan orqaga sanab, har ekin uchun to'g'ri sepish kunini toping.",
+    "matn": [
+      "Qishda ko'pchilik bahorgi ko'chat uchun urug' sepishga shoshiladi. Merilend universiteti (UMD) ogohlantirishicha, eng ko'p uchraydigan xato urug'ni juda erta sepish: ko'chat cho'zilib ketadi, ildizi idishga sig'may qoladi va dalada yaxshi o'smaydi. Shuning uchun sepish kunini taxminiy emas, hisoblab tanlang.",
+      "Qanday hisoblanadi: ko'chatni qachon ochiq yerga ekmoqchi ekaningizni belgilang (issiqsevar ekinlar uchun bu bahorgi oxirgi sovuqdan keyin). Shu kundan ekin uchun kerakli hafta sonini orqaga sanang. Masalan, pomidorni 1-mayda ekmoqchi bo'lsangiz, 6 hafta orqaga sanasangiz, urug' 20-mart atrofida sepiladi. Bu faqat misol: o'z hududingizdagi oxirgi sovuq sanasini mahalliy agronomdan aniqlang.",
+      "Ko'chatni xonada necha hafta o'stirish kerak (UMD va Klemson universiteti ma'lumoti):",
+      [
+        "Pomidor: UMD bo'yicha ekishdan 5–6 hafta oldin, Klemson bo'yicha oxirgi sovuqdan 6 hafta oldin.",
+        "Qalampir va baqlajon: UMD bo'yicha 8–10 hafta, Klemson bo'yicha 8 hafta.",
+        "Karam, brokkoli, gulkaram: 4–6 hafta (UMD).",
+        "Bodring, qovoq, qovun: 3–5 hafta (UMD), Klemson bo'yicha 4 hafta yoki undan kam.",
+        "Bargli ko'katlar: 2–4 hafta (UMD)."
+      ],
+      "Yana bir necha foydali qoida:",
+      [
+        "Ko'pchilik sabzavot urug'i tuproq harorati taxminan 18–24°C bo'lganda yaxshi unadi (UMD, Klemson).",
+        "Unib chiqqach, UMD kechasi 13–16°C, kunduzi 18–21°C atrofida saqlashni maslahat beradi: issiq xonada ko'chat tezroq cho'ziladi.",
+        "Klemson ma'lumotiga ko'ra, ekishdan 2 hafta oldin ko'chatni tashqi havoga asta-sekin o'rgatish (chiniqtirish) kerak. Kechasi harorat 10°C dan pastga tushmay qolguncha, kechqurun ichkariga olib kiring."
+      ],
+      "Esda tuting: ikki universitet hisobni biroz boshqacha yuritadi. UMD haftalarni ko'chatni ekish kunidan, Klemson esa oxirgi sovuq sanasidan sanaydi. Shuning uchun raqamlar taxminiy, xona harorati va yorug'lik sharoitingizga qarab bir hafta oldin yoki keyin sepish mumkin."
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Maryland Extension: Starting Vegetable Seeds Indoors",
+        "url": "https://extension.umd.edu/resource/starting-seeds-indoors"
+      },
+      {
+        "nom": "Clemson HGIC: FAQs about Starting Vegetable Seeds Indoors",
+        "url": "https://hgic.clemson.edu/faqs-about-starting-vegetable-seeds-indoors/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kochat-urug-vaqti.jpg",
+      "alt": "Ko'chat kassetalarida o'sayotgan yosh pomidor ko'chatlari",
+      "muallif": "Jonathan Billinger",
+      "litsenziya": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomato_seedlings_2025_-_geograph.org.uk_-_7958071.jpg"
+    }
+  },
+  {
     "id": "bodring-antraknoz",
     "tur": "kasallik",
     "sana": "20-dekabr, 2026",
