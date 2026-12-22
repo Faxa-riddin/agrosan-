@@ -1,5 +1,95 @@
 [
   {
+    "id": "kartoshka-kumush-parsha",
+    "tur": "kasallik",
+    "sana": "22-dekabr, 2026",
+    "sarlavha": "Ombordagi kartoshkada kumush parsha: po'stdagi dog' nam havoda qo'shni tuganakka o'tadi",
+    "qisqa": "Kumush parsha faqat kartoshka po'stini zararlaydi, lekin omborda havo nam bo'lib, harorat o'zgarib tursa, qo'shni tuganaklarga tarqaladi. Omborni salqin va quruqroq tuting, dog'li kartoshkani ajrating.",
+    "matn": [
+      "Kumush parshani Helminthosporium solani zamburug'i keltirib chiqaradi. Kornel universiteti ma'lumotiga ko'ra, tuganak dalada zararlanadi, lekin hosil yig'ilganda dog' ko'rinmasligi mumkin: belgilar ko'pincha omborda, saqlash davomida chiqadi. Zamburug' faqat po'stni zararlaydi, eti chirimaydi. Ammo dog'li tuganak suvni ko'p yo'qotib burishadi va boshqa chirishlarga moyilroq bo'ladi (Kornel, Kaliforniya universiteti UC IPM).",
+      "Belgilari (Kornel):",
+      [
+        "Odatda tuganakning kindik (stolon) tomonida mayda, och jigarrang dog'lar paydo bo'ladi.",
+        "Dog'lar dumaloq, cheti aniq; vaqt o'tib bir-biriga qo'shilib ketadi.",
+        "Eski dog'lar kumushrang yaltiraydi, ayniqsa tuganak ho'l bo'lganda yaqqol ko'rinadi.",
+        "Qizil po'stli navlarda dog' juda bilinadi; po'stning ustki qatlami ko'chib tushishi mumkin.",
+        "Nam sharoitda dog' ustida qoramtir g'ubor (zamburug' sporasi) hosil bo'ladi, uzoq saqlangan tuganak burishib qoladi."
+      ],
+      "Nega omborda tarqaladi: Kornel ma'lumotiga ko'ra, havo namligi 90% dan yuqori va harorat taxminan 3°C dan issiq bo'lsa, zamburug' tuganak ustida spora hosil qiladi. Sporalar havo oqimi bilan sog'lom tuganaklarga o'tadi. Harorat o'zgarib turganda yoki sovuq burchakda tuganak ustida nam (kondensat, tomchi) paydo bo'lsa, yangi zararlanish kuchayadi. Kartoshka qancha uzoq saqlansa, kasallik shuncha ko'payadi.",
+      "Hozir nima qilish kerak:",
+      [
+        "Ombor haroratini past va bir xil tuting. Kornel ma'lumotiga ko'ra, 4–7°C va 85–90% namlikda spora hosil bo'lishi sekinlashadi, namlik 90% dan past bo'lsa, tuganakdan tuganakka o'tish to'xtaydi.",
+        "Tuganak ustida suv tomchisi bo'lmasin: shiftdan tomchi tushadigan va sovuq burchaklarni bartaraf qiling, havoni almashtirib turing.",
+        "Omborga tez-tez kirib, kartoshkani titavermang. UC IPM ma'lumotiga ko'ra, ombordagi harakat sporalarni havoga ko'taradi.",
+        "Turli partiyalarni aralashtirmang, ayniqsa urug'likni dog'li kartoshkadan alohida saqlang.",
+        "Dog'li tuganaklarni ajratib, birinchi navbatda ishlating."
+      ],
+      "Bahorga tayyorgarlik: kasallik asosan urug'lik tuganak orqali yuqadi. Kornel va UC IPM sertifikatlangan sog'lom urug'lik ekishni, urug'likni olganda tekshirishni, kamida 2–3 yil almashlab ekishni, o'zidan unib chiqqan kartoshkani yo'qotishni va yangi hosildan oldin omborni tozalab, zararsizlantirishni tavsiya qiladi.",
+      "Kimyoviy ishlov haqida: xorijda urug'lik va saqlashdan oldingi ishlov uchun fungitsidlar ishlatiladi, lekin preparat va me'yor mamlakatga qarab farq qiladi. O'zbekistonda ruxsat etilgan vosita va me'yorni agronom bilan aniqlang, ishlovda qo'lqop va niqob taqing. UC IPM qayd etishicha, ombor havo tizimiga kimyoviy vosita yuborish kumush parsha yo'qotishini kamaytirishi isbotlanmagan."
+    ],
+    "manbalar": [
+      {
+        "nom": "Cornell Vegetables: Silver Scurf of Potato",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/silver-scurf-of-potato/"
+      },
+      {
+        "nom": "UC IPM: Potato Pest Management Guidelines — Silver Scurf",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/silver-scurf/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kartoshka-kumush-parsha.jpg",
+      "alt": "Po'stida kumush parsha dog'lari bor kartoshka tuganaklari",
+      "muallif": "Scot Nelson",
+      "litsenziya": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_Helminthosporium_solani_(01).jpg"
+    }
+  },
+  {
+    "id": "kochat-silash",
+    "tur": "layfxak",
+    "sana": "22-dekabr, 2026",
+    "sarlavha": "Pomidor ko'chati cho'zilmasin: uchini har kuni penoplast bilan 10–20 marta silang",
+    "qisqa": "Ko'chat uchini har kuni yengil silash poyaning cho'zilishini sekinlashtiradi va uni baquvvat qiladi. Usul pomidor va bodringda sinalgan, qalampirga esa zarar berishi mumkin.",
+    "matn": [
+      "Qishda xonada yoki issiqxonada o'sayotgan ko'chat kam yorug'lik, ortiqcha sug'orish va ortiqcha o'g'itdan cho'zilib, ingichka bo'lib qoladi. Konnektikut universiteti (UConn) qo'llanmasiga ko'ra, shamol, silkitish yoki silash kabi mexanik ta'sir poyaning cho'zilishini sekinlashtiradi va uni mustahkamlaydi. Shular ichida silash eng samaralisi.",
+      "Qanday qilinadi:",
+      [
+        "Asbob sifatida tekis penoplast bo'lagi yoki plastik quvur bo'lagini oling va uni ko'chat uchlari ustidan bir tomonga yengil yurgizing. Bir o'tish bir marta silash hisoblanadi.",
+        "Pomidor: Kornel tadqiqotchilari kuniga 10–40 marta silashni tavsiya qilgan (UConn). Garner va Byorkman tajribasida kuniga 10 martadan ortig'i deyarli qo'shimcha foyda bermagan.",
+        "Pomidorni taxminan 6 sm bo'lganda boshlang. UConn ma'lumotiga ko'ra, juda kichik ko'chat oson shikastlanadi, bargi kattalashib qolgan ko'chatning bargi esa yirtilishi mumkin.",
+        "Bodring: urug'palla ochilishi bilan boshlab, taxminan 5 kun silang (UConn).",
+        "Barg quruq paytda silang: ho'l bargda kasallik tarqalishi osonroq.",
+        "Ertalab yoki kechqurun silash bir xil natija bergan (Garner va Byorkman)."
+      ],
+      "Natija: UConn ma'lumotiga ko'ra, silash ko'chat bo'yini 20–50% gacha kamaytirishi mumkin, ko'chat to'q yashil, kalta va bir tekis bo'ladi, hosilga esa deyarli ta'sir qilmaydi. Garner va Byorkman tajribasida silanmagan pomidor ko'chati kuniga taxminan 6 mm, silangani 3 mm o'sgan.",
+      "Ehtiyot bo'ling:",
+      [
+        "UConn ma'lumotiga ko'ra, silash qalampir kabi nozik ekinlarga zarar berishi mumkin, navlar ham har xil javob beradi. Avval bir nechta tupda sinab ko'ring.",
+        "Barg yirtilsa yoki shikast ko'rinsa, silash sonini kamaytiring.",
+        "Silash to'xtatilgach, ko'chat taxminan 3 kunda odatdagi o'sishiga qaytadi.",
+        "Silash yorug'lik o'rnini bosmaydi: UConn ko'chatga yorug'likni ko'paytirish va haroratni to'g'ri ushlash bilan birga qo'llashni maslahat beradi."
+      ]
+    ],
+    "manbalar": [
+      {
+        "nom": "UConn Extension: Managing Plant Height of Vegetable Transplants",
+        "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/"
+      },
+      {
+        "nom": "Garner & Björkman (1996): Mechanical Conditioning for Controlling Excessive Elongation in Tomato Transplants",
+        "url": "https://digitalcommons.calpoly.edu/hcs_fac/54"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kochat-silash.jpg",
+      "alt": "Tuvaklarda o'sayotgan yosh pomidor ko'chatlari",
+      "muallif": "DenesFeri",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_1001.jpg"
+    }
+  },
+  {
     "id": "salat-oq-chirish",
     "tur": "kasallik",
     "sana": "21-dekabr, 2026",
