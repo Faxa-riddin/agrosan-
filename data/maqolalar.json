@@ -1,5 +1,156 @@
 [
   {
+    "id": "qalampir-un-shudring",
+    "tur": "kasallik",
+    "sana": "23-dekabr, 2026",
+    "sarlavha": "Issiqxona qalampirida un-shudring: oq g'ubor asosan barg ostida chiqadi",
+    "qisqa": "Qalampirda un-shudring 3 haftagacha barg ichida ko'rinmay o'sadi, keyin barg ostida oq g'ubor chiqadi. Pastki barglarning orqasini muntazam tekshiring, birinchi kasal bargni xaltaga solib olib chiqing.",
+    "matn": [
+      "Bu kasallikni Leveillula taurica zamburug'i keltirib chiqaradi. U bodring un-shudringidan farq qiladi: avval barg ichida o'sadi, sporasini esa barg ostida hosil qiladi (Kornel universiteti). Kanadaning Britaniya Kolumbiyasi (BC) qishloq xo'jaligi vazirligi qo'llanmasiga ko'ra, yashirin davr 18–21 kun davom etadi. Shuning uchun birinchi dog' ko'ringanda ko'p barg allaqachon zararlangan bo'ladi.",
+      "Belgilari:",
+      [
+        "Avval pastki, qari barglar zararlanadi (BC, UC IPM).",
+        "Barg ostida oq, unsimon dog'lar chiqadi, keyin ular jigarrang tusga kirishi mumkin (Kornel, BC).",
+        "Barg ustida aynan shu joylar xira sarg'ayadi. Bargni yorug'likka tutsangiz, dog' ertaroq bilinadi (BC).",
+        "Barg cheti yuqoriga buraladi, kasal barg to'kiladi. Ochilib qolgan mevani oftob kuydirishi mumkin (UC IPM)."
+      ],
+      "Qachon xavfli: Kaliforniya universiteti (UC IPM) ma'lumotiga ko'ra, kasallik 18–33°C da, havo nam bo'lsa ham, quruq bo'lsa ham yuqadi. Isitiladigan issiqxona harorati qishda ham shu oraliqqa tushishi mumkin. Sporani havo oqimi, begona o'tlar va ishchilarning kiyimi tarqatadi (BC). BC qo'llanmasida Shimoliy Amerika issiqxonalarida hosil yo'qotish odatda 10–15% bo'lgani, erta va kuchli zararlanishda esa taxminan 30% ga yetgani yozilgan.",
+      "Hozir nima qilish kerak:",
+      [
+        "Muntazam tekshiring: pastki va o'rta barglarning orqasini qarang. Konnektikut tajriba stansiyasi issiqxonada un-shudring uchun har hafta 30 tupdan bittasini, kasallik topilsa 10 tupdan bittasini ko'rishni tavsiya qiladi.",
+        "Shubhali bargni nam qog'oz bilan yopiq xaltaga solib, 1–2 kun iliq joyda qoldiring: kasallik bo'lsa, oq g'ubor aniqroq chiqadi (BC).",
+        "Birinchi kasal barglarni uzib, darhol xaltaga soling va issiqxonadan olib chiqib yo'q qiling (BC, INRAE).",
+        "Shamollatib, namlikni pasaytiring, havo aylanishini yaxshilang va tuplarni zich ekmang.",
+        "Begona o'tlarni yo'qoting, issiqxonaga ortiqcha odam kiritmang. Mavsum oxirida o'simlik qoldiqlarini to'liq chiqarib tashlang."
+      ],
+      "Kimyoviy ishlov: UC IPM ma'lumotiga ko'ra, fungitsid kasallikning boshida qo'llansa yaxshi natija beradi, eritma esa barglarni to'liq qoplashi kerak. INRAE shu zamburug' bo'yicha pomidor uchun pastki barglar va barg ostini yaxshi ho'llashni hamda ta'sir usuli turlicha preparatlarni almashlab qo'llashni tavsiya qiladi. O'zbekistonda qalampirga ruxsat etilgan preparat, me'yor va kutish muddatini agronom bilan aniqlang. Ishlovda qo'lqop, niqob va ko'zoynak taqing."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM: Peppers — Powdery Mildew",
+        "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/"
+      },
+      {
+        "nom": "Cornell Vegetables: Powdery Mildew of Pepper",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/powdery-mildew-of-pepper"
+      },
+      {
+        "nom": "B.C. Ministry of Agriculture: Powdery Mildew in Greenhouse Peppers (arxiv nusxa)",
+        "url": "https://web.archive.org/web/2009/http://www.agf.gov.bc.ca/cropprot/peppermildew.htm"
+      },
+      {
+        "nom": "Connecticut Agricultural Experiment Station: Powdery and Downy Mildews on Greenhouse Crops",
+        "url": "https://portal.ct.gov/-/media/caes/documents/publications/fact_sheets/plant_pathology_and_ecology/powderyanddownymildewsongreenhousecropspdf.pdf"
+      },
+      {
+        "nom": "INRAE Ephytia: Leveillula taurica — Protection methods",
+        "url": "https://ephytia.inrae.fr/en/C/5209/Tomato-Protection-methods"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/qalampir-un-shudring.jpg",
+      "alt": "Qalampir bargi ostidagi un-shudring dog'lari",
+      "muallif": "Dr. Parthasarathy Seethapathy, Amrita School of Agricultural Sciences, Bugwood.org",
+      "litsenziya": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:5573619-PPT-powdery_mildew_(Leveillula_taurica).jpg"
+    }
+  },
+  {
+    "id": "deraza-kok-piyoz",
+    "tur": "layfxak",
+    "sana": "23-dekabr, 2026",
+    "sarlavha": "Ko'k piyozning ildizli uchini tashlamang: deraza oldida qayta ko'karadi",
+    "qisqa": "Ko'k piyozning ildizli uchini 2–3 sm suvga qo'ysangiz, yana ildiz va barg chiqaradi, keyin tuvakka ekasiz. Sarimsoq bo'lagidan ham qishda xushbo'y ko'kat olish mumkin.",
+    "matn": [
+      "Kentukki universiteti bog'dorchilik mutaxassisi Richard Durham qishda uyda yetishtirish oson bo'lgan ekinlar qatorida ko'k piyoz va sarimsoq ko'katini tilga oladi. Buning uchun yangi urug' shart emas: oshxonada qolgan piyoz uchi va bir bo'lak sarimsoq yetadi.",
+      "Ko'k piyoz:",
+      [
+        "Piyozning ildizli uchini kesib oling va stakanga soling. Stakanda taxminan 2–3 sm suv bo'lsin (Kentukki universiteti).",
+        "Ildizi 5–7 sm ga yetgach, sayozroq idishdagi gul tuprog'iga eking.",
+        "Yashil bargini kesib ishlating, tup o'sishda davom etadi. Xohlasangiz, butunlay sug'urib olish ham mumkin."
+      ],
+      "Suvsiz ham bo'ladi: Kaliforniya universiteti ko'ngilli bog'boni Mishel Shlegel piyoz uchlarini qishda to'g'ridan-to'g'ri tuvakka ekkan. Salqin issiqxonada 6 kunda kurtak ko'ringan, ikki oyga yetmay piyoz yaxshi o'sib olgan. Bu bitta kishining tajribasi, sizda muddat boshqacha bo'lishi mumkin.",
+      "Sarimsoq ko'kati:",
+      [
+        "Yirik, qattiq bo'lakni tanlang, po'stini archmang (Merilend universiteti).",
+        "Yassi tomonini pastga qilib, taxminan 5 sm chuqurlikka eking, oralari 7–8 sm bo'lsin.",
+        "Sarimsoq ortiqcha suvni yoqtirmaydi: tuproq qurigach sug'oring.",
+        "Uyda bosh sarimsoq kutmang, lekin yashil bargi sarimsoq ta'mini beradi (Kentukki universiteti)."
+      ],
+      "Yaxshi o'sishi uchun:",
+      [
+        "Tuvakning tagida teshik bo'lsin, bog' tuprog'i o'rniga suvni yaxshi o'tkazadigan gul tuprog'ini oling.",
+        "Idishni janubiy yoki g'arbiy deraza oldiga, sovuq yelvizak va isitgichdan uzoqroqqa qo'ying (Vermont universiteti).",
+        "Qishda yorug'lik yetishmasligi eng ko'p uchraydigan muammo. Ko'kat cho'zilsa yoki sarg'aysa, o'simlik chirog'i yordam beradi."
+      ]
+    ],
+    "manbalar": [
+      {
+        "nom": "University of Kentucky: Bring your garden inside",
+        "url": "https://exclusives.mgcafe.uky.edu/2020/hort/bring-your-garden-inside"
+      },
+      {
+        "nom": "UC Master Gardeners, Solano: Regrowing Green Onions from Scraps",
+        "url": "https://ucanr.edu/blog/under-solano-sun/article/regrowing-green-onions-scraps"
+      },
+      {
+        "nom": "University of Maryland Extension: Gardening — More Than Seeds (PDF)",
+        "url": "https://extension.umd.edu/sites/extension.umd.edu/files/2021-04/GARDENING_2.pdf"
+      },
+      {
+        "nom": "University of Vermont Extension: Growing Greens in Winter",
+        "url": "https://www.uvm.edu/extension/news/growing-greens-winter"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/deraza-kok-piyoz.jpg",
+      "alt": "Uy ichida idishdagi tuproqda o'sayotgan ko'k piyoz",
+      "muallif": "Dennis Brown",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Onions_reach_for_light.jpg"
+    }
+  },
+  {
+    "id": "suv-soligi-2027",
+    "tur": "yangilik",
+    "sana": "23-dekabr, 2026",
+    "sarlavha": "2027-yilda ekin suvi solig'i 1 m³ uchun 107 so'mdan 113 so'mga oshishi mumkin",
+    "qisqa": "Gazeta nashriga ko'ra, soliq o'zgarishlari haqidagi qonunni 22-dekabrda Senat ma'qullab, prezidentga yuborgan. Loyihada qishloq xo'jaligi uchun suv solig'i stavkasi taxminan 6 foizga oshadi.",
+    "matn": [
+      "Gazeta.uz nashrining 22-dekabrdagi xabariga ko'ra, Qonunchilik palatasi 2027-yilgi soliq va budjet siyosatiga oid qonunni 21-dekabrda qabul qilgan. Senat uni 22-dekabrda ma'qullab, prezidentga yuborgan. Maqola yozilgan paytda qonun imzolangani haqida ma'lumot topmadik, shuning uchun quyidagi raqamlar hali loyiha bo'yicha.",
+      "Fermerga tegishli jihatlari:",
+      [
+        "Suv solig'i: qishloq xo'jaligi va baliqchilik uchun stavka 1 kub metrga 107 so'mdan 113 so'mga oshirilishi taklif etilgan (Gazeta).",
+        "Yer solig'i: Gazeta yozishicha, 6 foizlik oshirish qishloq xo'jaligiga mo'ljallanmagan yerlarga tegishli. Daryo nashriga ko'ra, qishloq xo'jaligi yerlari uchun soliq ekinzor normativ qiymatining 0,95 foizi bo'ladi.",
+        "Dizel aksizi: 2027-yil 1-apreldan bir litr uchun 562 so'mdan 590 so'mga oshirish taklif etilgan (Gazeta).",
+        "Quduq suvi: zamonaviy suv tejovchi texnologiya joriy etilgan sanoatlashgan bog'larda burg'ilangan quduq suvi uchun stavka besh yilga 1 so'm bo'lishi rejalashtirilgan (Daryo, moliya vazirligi nashri asosida)."
+      ],
+      "Oddiy hisob: yangi stavka kuchga kirsa, har 1000 kub metr suv uchun soliq 107 ming so'mdan 113 ming so'mga chiqadi, ya'ni 6 ming so'm ko'payadi.",
+      "Bilib qo'ying: Spot nashrining 2026-yil yanvardagi xabariga ko'ra, xalq deputatlari Kengashlari lazer bilan tekislanmagan yerlar uchun suv solig'i stavkasiga 1,2 gacha oshiruvchi koeffitsiyent qo'llashi mumkin. 2027-yilda shu tartib qanday bo'lishini va o'z xo'jaligingiz hisobini soliq organidan aniqlang."
+    ],
+    "manbalar": [
+      {
+        "nom": "Gazeta.uz: 2027-yilda qaysi soliqlar oshiriladi, kamaytiriladi yoki o'zgarishsiz qoladi (22.12.2026)",
+        "url": "https://www.gazeta.uz/oz/2026/12/22/taxes-2027/"
+      },
+      {
+        "nom": "Daryo: Yer va mol-mulk soliqlarini 6 foizga indeksatsiya qilish rejalashtirilmoqda (09.12.2026)",
+        "url": "https://daryo.uz/2026/12/09/yer-va-mol-mulk-soliqlarini-6-foizga-indeksatsiya-qilish-rejalashtirilmoqda/"
+      },
+      {
+        "nom": "Spot: 2026-yilda suvdan foydalanish solig'i stavkalari qanday o'zgardi (09.01.2026)",
+        "url": "https://www.spot.uz/oz/2026/01/09/water/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/suv-soligi-2027.jpg",
+      "alt": "O'zbekistondagi sug'orish kanali",
+      "muallif": "Carpodacus",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canal_named_after_Akhunbabaev.jpg"
+    }
+  },
+  {
     "id": "kartoshka-kumush-parsha",
     "tur": "kasallik",
     "sana": "22-dekabr, 2026",
