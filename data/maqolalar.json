@@ -1,5 +1,88 @@
 [
   {
+    "id": "almashlab-ekish-rejasi",
+    "tur": "layfxak",
+    "sana": "24-dekabr, 2026",
+    "sarlavha": "Qishda ekin rejasini chizing: bir oiladagi ekinni bir joyga 3–4 yil qaytarmang",
+    "qisqa": "Bitta oilaga kiradigan ekinlar ko'pincha bir xil kasallik va zararkunandadan azob chekadi. Qishda qog'ozga chizilgan oddiy reja bahorda joyni to'g'ri taqsimlashga yordam beradi.",
+    "matn": [
+      "Ekinni har yili bir joyga ekaversangiz, tuproqda o'sha ekinning kasalligi va zararkunandasi to'planib boradi. AQShning Ayova va Viskonsin universitetlari bir oiladagi ekinni bir joyga kamida 3–4 yildan keyin qaytarishni tavsiya qiladi. Ayova qo'llanmasiga ko'ra, imkon bo'lsa 5 yil va undan ko'p kutish yanada yaxshi.",
+      "Rejani tuzishda ekinning nomiga emas, oilasiga qarang:",
+      [
+        "Ituzumdoshlar: pomidor, qalampir, baqlajon, kartoshka",
+        "Qovoqdoshlar: bodring, qovun, tarvuz, qovoq",
+        "Karamdoshlar: karam, rediska, sholg'om",
+        "Piyozdoshlar: piyoz, sarimsoq, porey",
+        "Dukkaklilar: loviya, no'xat",
+        "Soyabonguldoshlar: sabzi, selderey, petrushka"
+      ],
+      "Qanday qilinadi: tomorqani imkon qadar 3–4 bo'lakka ajrating, har bir bo'lakka bu yil qaysi oila ekilganini yozib qo'ying va kelasi mavsumda har bir oilani boshqa bo'lakka suring. Masalan, o'tgan yili pomidor o'sgan joyga bu yil qalampir yoki kartoshka ham ekmang, chunki ular bir oiladan.",
+      "Joyingiz kichik bo'lib, 3–4 yillik tartib chiqmasa ham, ekin oilasini har yili almashtirish foydadan xoli emas. Begona o'tlarni ham yo'qoting: ayrimlari sabzavotlar bilan bir oiladan bo'lib, o'sha kasallik va zararkunandaga boshpana beradi."
+    ],
+    "manbalar": [
+      {
+        "nom": "Iowa State University Extension: Crop Rotation in the Vegetable Garden",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+      },
+      {
+        "nom": "University of Wisconsin Extension: Using Crop Rotation in Home Vegetable Garden",
+        "url": "https://hort.extension.wisc.edu/articles/using-crop-rotation-home-vegetable-garden-0/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/almashlab-ekish-rejasi.jpg",
+      "alt": "Yo'lakcha bilan bo'laklarga ajratilgan sabzavot tomorqasi",
+      "muallif": "Dennis Lamczak",
+      "litsenziya": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Allotment_garden,_2024,_Germany,_NRW.jpg"
+    }
+  },
+  {
+    "id": "pomidor-sariq-bujmayish",
+    "tur": "kasallik",
+    "sana": "24-dekabr, 2026",
+    "sarlavha": "Pomidor bargi yuqoriga bujmayib sarg'ayyaptimi? Oqqanot yuqtiradigan virusni tekshiring",
+    "qisqa": "Sariq barg bujmayishi virusi (TYLCV) tupni past bo'yli va g'uj qilib qo'yadi, gullar to'kiladi. Uni yaqin masofaga Bemisia turidagi oqqanotlar tarqatadi.",
+    "matn": [
+      "Qishki issiqxonada pomidor o'sayotgan bo'lsa yoki bahorgi ko'chatga tayyorgarlik ko'rayotgan bo'lsangiz, pomidorning sariq barg bujmayishi virusini bilib qo'ying. Kaliforniya universitetining o'simlik himoyasi dasturi (UC IPM) uni pomidorning eng zararli kasalliklaridan biri deb ta'riflaydi.",
+      "Belgilari:",
+      [
+        "Barglar mayda bo'lib, yuqoriga qayriladi va kuchli g'ijimlanadi",
+        "Barg cheti va tomirlar orasi sarg'ayadi",
+        "Bo'g'im oralari qisqarib, tup past bo'yli, tik va g'uj bo'lib qoladi",
+        "Gullar ko'pincha rivojlanmay to'kiladi, hosil keskin kamayadi"
+      ],
+      "Virus yaqin masofaga asosan Bemisia turidagi oqqanotlar orqali, uzoqqa esa ko'proq kasallangan ko'chat bilan tarqaladi. Belgilar 3 haftagacha ko'rinmasligi mumkin, shuning uchun sog'lom ko'ringan ko'chat ham virusli bo'lishi ehtimoli bor. Oqqanotlar ko'proq barg ostida yuradi va o'simlik qimirlatilsa uchib ketadi.",
+      "Nima qilish kerak:",
+      [
+        "Iloji bo'lsa, shu virusga chidamli nav tanlang",
+        "Virussiz va oqqanotsiz, ishonchli ko'chat oling",
+        "O'simlikni mayda to'rli yopqich bilan oqqanotdan to'sing",
+        "Barg ostini muntazam ko'ring, sariq yopishqoq tuzoq oqqanotni erta payqashga yordam beradi",
+        "Kasal tuplar hali kam bo'lsa, ularni yulib, yo'qoting",
+        "Issiqxona ichi va atrofidagi begona o'tlarni, mavsum tugagach esa ekin qoldiqlarini tozalang"
+      ],
+      "Bunday belgilar boshqa sababdan ham bo'lishi mumkin, aniq tashxisni laboratoriya tahlili beradi. Shubha bo'lsa, agronom yoki o'simliklar karantini mutaxassisiga ko'rsating. Oqqanotga qarshi kimyoviy preparat kerak bo'lsa, uni va me'yorini mutaxassis bilan tanlang, ishlov paytida qo'lqop, niqob va yopiq kiyimdan foydalaning."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM: Tomato Yellow Leaf Curl",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"
+      },
+      {
+        "nom": "UC IPM: Whiteflies (tomato)",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/whiteflies/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/pomidor-sariq-bujmayish.jpg",
+      "alt": "Barg ustidagi oqqanotlar (Bemisia tabaci), yaqindan",
+      "muallif": "Stephen Ausmus",
+      "litsenziya": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_from_USDA_2.jpg"
+    }
+  },
+  {
     "id": "qalampir-un-shudring",
     "tur": "kasallik",
     "sana": "23-dekabr, 2026",
