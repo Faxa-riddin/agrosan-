@@ -1,5 +1,127 @@
 [
   {
+    "id": "issiqxona-gaz-uzilishi",
+    "tur": "yangilik",
+    "sana": "25-dekabr, 2026",
+    "sarlavha": "Spot: gaz, ko'mir va elektr uzilishi sabab ayrim issiqxonalarda hosilni sovuq urgan",
+    "qisqa": "Spot nashri 23-dekabrda issiqxonachilar bilan suhbat e'lon qildi. Ular isitish uzilgani sabab hosil nobud bo'layotgani va xarajat oshganini aytgan.",
+    "matn": [
+      "Spot nashri 23-dekabrda issiqxona egalari bilan suhbatini e'lon qildi. Ularning aytishicha, gaz bosimi pasaygani, ko'mir yetkazib berishdagi uzilishlar va elektr o'chishi hosilga zarar yetkazmoqda. Quyidagi raqamlar rasmiy statistika emas, tadbirkorlarning o'z so'zlari:",
+      [
+        "Bir xo'jalikda 2 gektar issiqxonaning 1 gektarida isitish to'xtatilgan, pomidor hosilining 70 foizi nobud bo'lgan",
+        "Boshqa xo'jalikda 3,1 gektardagi qulupnay hosilini sovuq urgan",
+        "Romitan tumanidagi issiqxonachining aytishicha, tashqarida -7°C bo'lganda ichkarida harorat +2–3°C gacha tushgan",
+        "Bir issiqxonachi bodringning kilogrammi 50 ming so'mga yetganini aytgan"
+      ],
+      "Romitanlik issiqxonachining so'zlariga ko'ra, bodring uchun 16°C, pomidor uchun 14°C atrofida harorat kerak.",
+      "Energetika vaziri aholi, ijtimoiy soha, sanoat, issiqlik elektr stansiyalari va metan shoxobchalari uchun mavjud gaz resurslari o'tgan yilga nisbatan 12 foizga kamayganini aytgan. Spot xabariga ko'ra, 24-dekabrda Turkmaniston tomoni O'zbekistonga qo'shimcha energiya resurslari yetkazib berishga tayyorligini bildirgan. Bu xabarda hajm va muddat ko'rsatilmagan."
+    ],
+    "manbalar": [
+      {
+        "nom": "Spot.uz: gaz va elektr uzilishlari issiqxonalarga qanday ta'sir qilmoqda (23.12.2026)",
+        "url": "https://www.spot.uz/oz/2026/12/23/greenhouse/"
+      },
+      {
+        "nom": "Spot.uz: energetika inqirozi haqida mutaxassislar fikri (21.12.2026)",
+        "url": "https://www.spot.uz/oz/2026/12/21/energycrisis/"
+      },
+      {
+        "nom": "Spot.uz: Turkmaniston qo'shimcha energiya resurslari haqida (24.12.2026)",
+        "url": "https://www.spot.uz/oz/2026/12/24/turkmenistan-gas/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/issiqxona-gaz-uzilishi.jpg",
+      "alt": "Issiqxona ichidagi o'simliklar (mavzuga oid umumiy rasm)",
+      "muallif": "Kolforn",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:-2020-07-11_Greenhouse_interior,_Trimingham,_Norfolk.JPG"
+    }
+  },
+  {
+    "id": "qulupnay-un-shudring",
+    "tur": "kasallik",
+    "sana": "25-dekabr, 2026",
+    "sarlavha": "Issiqxona qulupnayida un-shudring: barg cheti yuqoriga buralsa, ostiga qarang",
+    "qisqa": "Un-shudring issiqxona va plyonka ostidagi qulupnayda ayniqsa kuchli kechadi. Birinchi belgisi — barg chetining buralishi va ostidagi oq g'ubor.",
+    "matn": [
+      "Kaliforniya universitetining o'simlik himoyasi dasturi (UC IPM) ma'lumotiga ko'ra, qulupnay un-shudringi issiqxona va plyonkali tunnellarda ayniqsa og'ir kechadi. Uni Podosphaera aphanis zamburug'i keltirib chiqaradi.",
+      "Belgilari:",
+      [
+        "Barg ostida mayda oq g'uborli dog'lar paydo bo'lib, keyin butun ostini qoplaydi",
+        "Barg cheti yuqoriga buraladi",
+        "Bargda qizg'ish-binafsha dog'lar chiqadi",
+        "Zararlangan guldan qiyshiq meva tugiladi yoki meva umuman tugilmaydi",
+        "Yosh meva qotib quriydi, pishgan mevada oq g'ubor ko'rinadi"
+      ],
+      "Shimoliy Karolina universiteti kasallik 15–27°C issiqda va havo namligi o'rtacha yoki yuqori bo'lganda tarqalishini yozadi. Boshlanishi uchun bargda suv tomchisi bo'lishi shart emas. Sporalar havo oqimi bilan ko'chadi, kasallik yangi joyga ko'pincha ko'chat bilan keladi.",
+      "Nima qilish kerak:",
+      [
+        "Barg ostini muntazam ko'ring, oq g'ubor yaxshi ko'rinmasa, lupa ishlating",
+        "Ko'chatni ishonchli joydan oling va ekishdan oldin bargini tekshiring",
+        "Azotli o'g'itni ortiqcha bermang",
+        "Suvni ustidan sepib sug'ormang",
+        "Iloji bo'lsa, kamroq zararlanadigan nav tanlang: UC IPM Albion va San Andreas navlarini misol keltiradi"
+      ],
+      "Barg ostidagi oq qoldiq oqqanot tuxumi atrofidagi mum ham bo'lishi mumkin, shuning uchun avval aniqlab oling. Fungitsid kasallik endi ko'ringanda yaxshiroq foyda beradi. Preparat va me'yorini agronom bilan tanlang, yorlig'idagi hosilgacha kutish muddatiga amal qiling, ishlovda qo'lqop, niqob va yopiq kiyim kiying."
+    ],
+    "manbalar": [
+      {
+        "nom": "UC IPM: Powdery Mildew (strawberry)",
+        "url": "https://ipm.ucanr.edu/agriculture/strawberry/powdery-mildew/"
+      },
+      {
+        "nom": "NC State Extension: Powdery Mildew of Strawberry",
+        "url": "https://content.ces.ncsu.edu/powdery-mildew-of-strawberry"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/qulupnay-un-shudring.jpg",
+      "alt": "Un-shudring bilan zararlangan, oq g'ubor bosgan yosh qulupnay mevalari",
+      "muallif": "Dollymoon",
+      "litsenziya": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:O%C3%AFdium_du_Fraisier.JPG"
+    }
+  },
+  {
+    "id": "qishki-ekish-idish",
+    "tur": "layfxak",
+    "sana": "25-dekabr, 2026",
+    "sarlavha": "Plastik idishdan mini issiqxona yasang: yanvarda urug' ekib, hovliga qo'ying",
+    "qisqa": "Bo'sh shaffof idish, tuproq va urug' yetarli: lampa ham, isitish ham kerak emas. Sovuqqa chidamli ekinlar ob-havo isiganda o'zi unib chiqadi.",
+    "matn": [
+      "Suv yoki sutdan bo'shagan shaffof plastik idishni tashlamang. AQShning Illinoys universiteti qo'llanmasida undan kichik issiqxona yasash usuli bor: urug' qishda ekiladi, idish hovlida turadi, ko'chat esa bahorda tashqi havoga o'rganib chiqadi.",
+      "Qanday qilinadi:",
+      [
+        "Idish tagidan bir nechta teshik oching, suv turib qolmasin",
+        "Idishni tutqichidan pastroqdan aylantirib kesing, 1–1,5 sm joyini kesmay qoldiring: u qopqoqqa oshiq-moshiq bo'ladi",
+        "Ichiga 7–10 sm yumshoq, suvni yaxshi o'tkazadigan tuproq soling va namlang",
+        "Mayda urug'ni tuproq ustiga seping, yirigini o'z chuqurligida eking",
+        "Usti yopilgach, skotch bilan yopishtiring, ekin nomi va sanani yozing",
+        "Kuchli shamoldan pana, lekin quyosh, yomg'ir va qor tushadigan joyga qo'ying"
+      ],
+      "Kunlar isib, nihol ko'ringach, quyoshli kunda idishni oching, kechqurun yana yoping. Tuproq yetarlicha isiganda ko'chatni ekin joyiga o'tkazing.",
+      "Universitet yanvar yoki fevralgacha kutishni maslahat beradi: erta ekilgan urug' iliq kunda unib, keyingi sovuqda nobud bo'lishi mumkin. Erta ekishga ismaloq, brokkoli, bargli karam (keyl), petuniya va kosmeya mos. Pomidor va qovoq sovuqqa chidamsiz, ularni bu usulda mart-apreldan oldin ekmang."
+    ],
+    "manbalar": [
+      {
+        "nom": "Illinois Extension: January and February are prime time for winter sowing",
+        "url": "https://extension.illinois.edu/blogs/ilriverhort/2023-12-29-january-and-february-are-prime-time-winter-sowing"
+      },
+      {
+        "nom": "Cornell Cooperative Extension: Winter Sowing 101",
+        "url": "https://cce.cornell.edu/orleans/winter-sowing-101"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/qishki-ekish-idish.jpg",
+      "alt": "Qor ostida turgan, ichiga urug' ekilgan shaffof plastik idishlar",
+      "muallif": "Wintersown",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Winter_Sowing_Containers_under_Snow.jpg"
+    }
+  },
+  {
     "id": "almashlab-ekish-rejasi",
     "tur": "layfxak",
     "sana": "24-dekabr, 2026",
