@@ -1,5 +1,136 @@
 [
   {
+    "id": "suv-izi-tizimi",
+    "tur": "yangilik",
+    "sana": "26-dekabr, 2026",
+    "sarlavha": "Ekin joylashtirish va subsidiyada \"suv izi\" hisobga olinishi rejalashtirilmoqda",
+    "qisqa": "25-dekabrdagi murojaatnomada mahsulotga ketgan suvni hisoblaydigan milliy tizim yaratish rejasi aytildi. 2027-yilda yana 505 ming gektarda suv tejovchi texnologiya joriy etish ko'zda tutilgan.",
+    "matn": [
+      "Prezident 25-dekabrdagi murojaatnomasida \"suv izi\"ni hisoblash bo'yicha milliy tizim joriy etilishini ma'lum qildi. \"Suv izi\" — bitta mahsulotni yetishtirish va tayyorlashning barcha bosqichida jami qancha suv ketganini ko'rsatadigan hisob. Misol uchun, bitta ko'ylakka o'rtacha 2,5 tonna suv sarflanishi aytildi.",
+      "Gazeta.uz va \"Yangi O'zbekiston\" (yuz.uz) xabarlariga ko'ra, fermerga aloqador rejalar:",
+      [
+        "Qayerda qaysi ekinni ekish va kimga subsidiya berish shu hisob-kitoblarga tayanib hal qilinishi ko'zda tutilgan",
+        "2027-yilda yana 505 ming gektarda suv tejovchi texnologiya joriy etish rejalashtirilgan, shunda umumiy maydon 3,2 million gektarga yetadi",
+        "2030-yilga borib barcha sug'oriladigan yerlarni shunday texnologiya bilan qamrab olish maqsad qilingan",
+        "Nasos stansiyalarini qayta tiklanuvchi energiyaga o'tkazish bo'yicha 1 milliard dollarlik loyiha boshlanmoqda"
+      ],
+      "Murojaatnomada aytilishicha, qishloq xo'jaligi yerlarining 60 foizi, ya'ni 2,6 million gektari nasos yordamida sug'oriladi.",
+      "Bular hozircha reja. Ko'rib chiqilgan xabarlarda \"suv izi\" tizimi qachon ishga tushishi, qanday hisoblanishi va subsidiya shartlari qanday o'zgarishi ko'rsatilmagan. Aniq tartib uchun rasmiy hujjat chiqishini kuting."
+    ],
+    "manbalar": [
+      {
+        "nom": "Gazeta.uz: prezident suv resurslariga yondashuvni qayta ko'rib chiqish haqida (25.12.2026)",
+        "url": "https://www.gazeta.uz/oz/2026/12/25/water-uzbekistan/"
+      },
+      {
+        "nom": "Yuz.uz: \"virtual suv\" va \"suv izi\"ni hisoblash bo'yicha milliy tizim",
+        "url": "https://yuz.uz/uz/news/virtual-suv-va-suv-izini-hisoblash-boyicha-milliy-tizim"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/suv-izi-tizimi.jpg",
+      "alt": "Tomchilatib sug'oriladigan uzumzor (mavzuga oid umumiy rasm, Avstraliya)",
+      "muallif": "Greg Rinder, CSIRO",
+      "litsenziya": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4206_Drip_irrigation_vineyard_near_Angle_Vale_SA_2003.jpg"
+    }
+  },
+  {
+    "id": "kartoshka-qora-parsha",
+    "tur": "kasallik",
+    "sana": "26-dekabr, 2026",
+    "sarlavha": "Urug'lik kartoshkada qora parsha: yuvganda ketmaydigan qora \"tuproq\"ka qarang",
+    "qisqa": "Tuganakdagi yuvilmaydigan qora qattiq bo'lakchalar — rizoktonioz zamburug'i. Ular tuganak etini buzmaydi, lekin urug'likda bo'lsa, nihol yer ostida nobud bo'lishi mumkin.",
+    "matn": [
+      "Qishda urug'lik saralayotganda bir nechta tuganakni yuvib ko'ring. Po'stida tuproqqa o'xshash, lekin yuvganda ketmaydigan qora bo'lakchalar qolsa, bu qora parsha, ya'ni rizoktonioz bo'lishi mumkin. Uni Rhizoctonia solani zamburug'i keltirib chiqaradi.",
+      "Kornel universiteti ma'lumotiga ko'ra, bu bo'lakchalar faqat po'st ustida turadi, omborda ko'paymaydi va tuganakni chiritmaydi. Xavf ekilgandan keyin boshlanadi:",
+      [
+        "Nihol yer ustiga chiqmay nobud bo'ladi yoki kech va siyrak unib chiqadi",
+        "Poyaning yer osti qismida qizg'ish-qo'ng'ir, botiq va quruq yara paydo bo'ladi",
+        "Barg sarg'ayadi, binafsha tusga kiradi yoki yuqoriga buraladi",
+        "Tuganak mayda va qiyshiq bo'ladi, ba'zan poyada yer ustida yashil tuganakchalar chiqadi"
+      ],
+      "Sovuq va nam tuproq kasallikka qulay: nihol sekin o'sadi, zamburug' esa unga yetib oladi. Kaliforniya universiteti 13–16°C li nam tuproqni xavfli deb ko'rsatadi.",
+      "Nima qilish kerak:",
+      [
+        "Sertifikatlangan, qora bo'lakchasiz urug'lik oling. Men universiteti yuvilgan tuganakning bir tomonida 20 tadan ko'p bo'lakcha ko'rinsa, boshqa urug'lik izlashni maslahat beradi",
+        "Sovuq va botqoq yerga ekishga shoshilmang, ekishdan oldin tuganakni iliq joyda tuting",
+        "Chuqur ko'mmang: Men universiteti ustiga 5 sm dan ortiq tuproq tortmaslikni tavsiya qiladi",
+        "Kartoshkani bir yerga ketma-ket ekmang, kasallik bo'lgan dalada 2–3 yil tanaffus qiling",
+        "Palak qurigach, po'sti qotishi bilan kovlab oling: yerda qancha ko'p yotsa, qora bo'lakcha shuncha ko'payadi",
+        "Kasal tuganakni kartoshka ekiladigan dalaga tashlamang"
+      ],
+      "Urug'lik dorisi yordam beradi, lekin yomon urug'likni tuzatmaydi. Preparat va me'yorini agronom bilan tanlang, yorlig'iga amal qiling, qo'lqop, niqob va yopiq kiyimda ishlang. Dorilangan tuganakni ovqatga yoki molga bermang."
+    ],
+    "manbalar": [
+      {
+        "nom": "Cornell Vegetables: Rhizoctonia Canker and Black Scurf of Potato",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/rhizoctonia-canker-and-black-scurf-of-potato"
+      },
+      {
+        "nom": "University of Maine Extension: Rhizoctonia Diseases on Potatoes",
+        "url": "https://extension.umaine.edu/publications/2273e/"
+      },
+      {
+        "nom": "UC IPM: Stem and Stolon Canker (Black Scurf)",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/stem-and-stolon-canker/"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kartoshka-qora-parsha.jpg",
+      "alt": "Kartoshka tuganagi po'stidagi qora parsha bo'lakchalari",
+      "muallif": "Jerzy Opioła",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_scurf_of_potato_rizoktonioza_ziemniaka.jpg"
+    }
+  },
+  {
+    "id": "kartoshka-nishlatish",
+    "tur": "layfxak",
+    "sana": "26-dekabr, 2026",
+    "sarlavha": "Ertagi kartoshkani tuxum qolipida nishlating: hosil 7–14 kun erta yetilishi mumkin",
+    "qisqa": "Urug'lik kartoshkani ekishdan 4–6 hafta oldin yorug' joyda nishlatib oling. Kerak bo'ladigani — bo'sh tuxum qolipi va muzlamaydigan yorug' xona.",
+    "matn": [
+      "Erta kartoshka ekmoqchi bo'lsangiz, urug'likni oldindan nishlatib oling. Yuta universiteti ma'lumotiga ko'ra, nishlatilgan tuganak tezroq unib chiqadi. Zichroq, orasi 15 sm qilib ekilsa, hosilni 7–14 kun erta olish mumkin.",
+      "Qanday qilinadi:",
+      [
+        "Ekish kunidan 4–6 hafta orqaga sanang va shu kuni boshlang",
+        "Sog'lom, chirimagan urug'lik tuganakni tanlang, hali kesmang: kesilgani qurib qoladi",
+        "Tuxum qolipi yoki yassi qutiga bir qavat qilib, ko'zchasi ko'p tomonini yuqoriga qaratib tering",
+        "Yorug', lekin quyosh tik tushmaydigan va muzlamaydigan joyga qo'ying",
+        "Nish 1–2,5 sm bo'lganda eking, tashiganda nishini sindirmang"
+      ],
+      "Yorug'lik muhim: qorong'ida nish uzun, oq va mo'rt bo'ladi, yorug'da esa kalta va baquvvat chiqadi.",
+      "Harorat bo'yicha tavsiyalar farq qiladi: Virjiniya texnologiya universiteti 13°C atrofidagi salqin xonani, Yuta universiteti 21°C atrofidagi iliq joyni aytadi. Salqinroq joyda nish sekinroq o'sishini hisobga oling. O'zbek olimlarining maqolasida esa yorug' va issiq xonada 20–25 kun nishlatish tavsiya etilgan.",
+      "Hozir ekish muddatini belgilab, urug'likni tayyorlab qo'ying. Nishlagan kartoshkani sovuq va botqoq yerga ekmang: Yuta universiteti tuproq 10–16°C bo'lishini maslahat beradi. Yashil tortgan va nishlagan urug'lik tuganakni ovqatga ishlatmang."
+    ],
+    "manbalar": [
+      {
+        "nom": "Utah State University Extension: Potato Seed Handling and Treatment",
+        "url": "https://extension.usu.edu/vegetableguide/potato/potato-seed-handling-treament.php"
+      },
+      {
+        "nom": "Virginia Cooperative Extension: Potatoes (SPES-685)",
+        "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-685/SPES-685.html"
+      },
+      {
+        "nom": "RHS: Chit early potatoes",
+        "url": "https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/chit-early-potatoes"
+      },
+      {
+        "nom": "Science and Innovation jurnali (2022): ertapishar kartoshka urug'ligini tayyorlash",
+        "url": "https://zenodo.org/records/6634145/files/154.pdf"
+      }
+    ],
+    "rasm": {
+      "fayl": "rasmlar/maqola/kartoshka-nishlatish.jpg",
+      "alt": "Tuxum qolipiga terilgan, nish chiqargan urug'lik kartoshkalar",
+      "muallif": "Kangarooth",
+      "litsenziya": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chitted_seed_potatoes.jpg"
+    }
+  },
+  {
     "id": "issiqxona-gaz-uzilishi",
     "tur": "yangilik",
     "sana": "25-dekabr, 2026",
